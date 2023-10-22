@@ -1,3 +1,6 @@
+PF2e Party Sheet Helper 0.0.34
+-  Add Max Bulk for Party Sheet. Notify about Encumbered
+
 PF2e Action Support Engine 0.0.35
 - Hide affliction DC
 
