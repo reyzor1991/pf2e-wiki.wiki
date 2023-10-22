@@ -11,131 +11,79 @@ You could manually edit any rules or deactivate it for specific cases
 
 ### Changelog
 
-## Version 0.0.35
-
-### New feature
+Version 0.0.35
 - Hide affliction DC
 
-## Version 0.0.34
-
-### New feature
+Version 0.0.34
 - Add Discordant Voice
 
-## Version 0.0.33
-
-### New feature
+Version 0.0.33
 - Add Desert Wind
 
-## Version 0.0.32
-
-### New feature
+Version 0.0.32
 - Update afflictions
 
-## Version 0.0.31
-
-### New feature
+Version 0.0.31
 - Add new effects
 
-## Version 0.0.30
-
-### New feature
+Version 0.0.30
 - Add effect for The Oscillating Wave
 
-## Version 0.0.29
-
-### New feature
+Version 0.0.29
 - Add Root to Life
 
-## Version 0.0.28
-
-### New feature
+Version 0.0.28
 - Add Self Effects
 
-## Version 0.0.27
-
-### New feature
+Version 0.0.27
 - Add Evil Eye
 
-## Version 0.0.26
-
-### New feature
+Version 0.0.26
 - Add Brawling Critical Specialization
 
-## Version 0.0.24,25
-
-### New feature
+Version 0.0.24,25
 - Fix link for Antipode Oil Cold
 - add Virulent for afflictions
 
-## Version 0.0.23
-
-### New feature
+Version 0.0.23
 - All skill checks as blindRoll
 
-## Version 0.0.22
-
-### New feature
+Version 0.0.22
 - Handle timer for afflictions
 
-## Version 0.0.21
-
-### New feature
+Version 0.0.21
 - Handle afflictions
 
-## Version 0.0.20
-
-### New feature
+Version 0.0.20
 - Add afflictions
 
-## Version 0.0.19
-
-### New feature
+Version 0.0.19
 - Update to v311
 
-## Version 0.0.18
-
-### New feature
+Version 0.0.18
 - Add Selfish Shield
 - Add Dread Aura
 - Add Foresight
 
-## Version 0.0.17
-
-### New feature
+Version 0.0.17
 - Fix Duelist's Challenge
 
-## Version 0.0.16
-
-### New feature
+Version 0.0.16
 - Duelist's Challenge Feat (wait for pf2e fix)
 
-## Version 0.0.15
-
-### New feature
+Version 0.0.15
 - Add Protector's Sphere effect
 
-## Version 0.0.13,14
-
-### Bug fixes
+Version 0.0.13,14
 - Fix issue with spellcasting
-
-### New feature
 - Add spells
 
-## Version 0.0.12
-
-### Optimization
+Version 0.0.12
 - Improve UI
-
-### New feature
 - Add decrease frequency
 
-## Version 0.0.12
-
-### Optimization
+Version 0.0.12
 - Improve UI
-
-### New feature
 - Add decrease frequency
 - Add Shifting/Plant/Ooze Form 
 - Add Primal Summons 
@@ -144,56 +92,36 @@ You could manually edit any rules or deactivate it for specific cases
 - Add Silversheen
 - And also 113 spells 
 
-## Version 0.0.11
-
-### New feature
+Version 0.0.11
 - Add Mutagen effects
 
-## Version 0.0.10
-
-### New feature
+Version 0.0.10
 - Add Sync button
 
-## Version 0.0.9
-
-### New feature
+Version 0.0.9
 - Add Ki Rush
 
-## Version 0.0.8
-
-### New feature
+Version 0.0.8
 - Add Skipping message
 - Sleep effects
 
-## Version 0.0.7
-
-### New feature
+Version 0.0.7
 - Add Travel on mount activity
 
-## Version 0.0.6
-
-### New feature
+Version 0.0.6
 - Add UpdateActor Handler
 - Add DeleteItem Handler
 
-## Version 0.0.5
-
-### New feature
+Version 0.0.5
 - Possibility to add own handlers
 
-## Version 0.0.4
-
-### New feature
+Version 0.0.4
 - Import rules json file
 
-## Version 0.0.3
-
-### New feature
+Version 0.0.3
 - Check distance of spells
 - Add Requirement & Target Type
 
-## Version 0.0.2
-
-### New feature
+Version 0.0.2
 - Engine for handling rules
 - Export rules json file
