@@ -19,3 +19,6 @@ PF2e Summons Helper 0.0.4
 
 PF2e Gatewalkers Helper 0.0.5
 - Fix deviant feat handling
+
+PF2e Party Sheet Helper 0.0.33
+-  Avoid pregen rewriting
