@@ -32,8 +32,6 @@ Version0.0.8,9
 - handle afflictions
 
 Version0.0.7
-
-### Bug fixes
 - Fix sending origin data
 
 Version0.0.5,0.0.6
