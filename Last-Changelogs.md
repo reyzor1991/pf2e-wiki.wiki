@@ -6,3 +6,6 @@ PF2e Action Support Engine Handlers 0.0.18
 
 PF2e Action Support Engine Macros 0.0.15
 - Add support of Shuriken
+
+PF2e Measure Helper 0.0.6
+- Delete Bless
