@@ -12,3 +12,7 @@ PF2e Measure Helper 0.0.6
 
 PF2e Troops Helper 0.0.3
 - Add check to avoid deleting troop token from combat tracker
+
+PF2e Summons Helper 0.0.4
+- Notification about sustained minions
+- Dismiss minions
