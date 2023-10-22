@@ -9,3 +9,6 @@ PF2e Action Support Engine Macros 0.0.15
 
 PF2e Measure Helper 0.0.6
 - Delete Bless
+
+PF2e Troops Helper 0.0.3
+- Add check to avoid deleting troop token from combat tracker
