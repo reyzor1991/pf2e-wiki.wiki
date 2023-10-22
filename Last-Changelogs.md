@@ -16,3 +16,6 @@ PF2e Troops Helper 0.0.3
 PF2e Summons Helper 0.0.4
 - Notification about sustained minions
 - Dismiss minions
+
+PF2e Gatewalkers Helper 0.0.5
+- Fix deviant feat handling
