@@ -3,3 +3,6 @@ PF2e Action Support Engine 0.0.35
 
 PF2e Action Support Engine Handlers 0.0.18
 - Fix deleting Evil Eye
+
+PF2e Action Support Engine Macros 0.0.15
+- Add support of Shuriken
