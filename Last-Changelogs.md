@@ -22,3 +22,6 @@ PF2e Gatewalkers Helper 0.0.5
 
 PF2e Party Sheet Helper 0.0.33
 -  Avoid pregen rewriting
+
+PF2e Eidolon Helper 0.0.13
+- Fix Extend boost
