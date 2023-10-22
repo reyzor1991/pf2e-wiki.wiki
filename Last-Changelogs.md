@@ -28,3 +28,6 @@ PF2e Eidolon Helper 0.0.13
 
 PF2e Initiative Effect 0.0.1-4
 - add effect when roll 20 or 1 on initiative
+
+PF2e Reaction Checker 0.2.51
+-   Add Shield Warden
