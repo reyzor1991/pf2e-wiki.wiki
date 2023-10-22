@@ -1,5 +1,8 @@
 # Changelog
 
+Version 0.0.34
+-  Add Max Bulk for Party Sheet. Notify about Encumbered
+
 Version 0.0.33
 -  Avoid pregen rewriting
 
