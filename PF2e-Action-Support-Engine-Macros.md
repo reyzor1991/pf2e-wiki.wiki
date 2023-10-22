@@ -1,0 +1,58 @@
+
+
+
+# Changelog
+
+Version 0.0.15
+- Add support of Shuriken
+
+Version 0.0.14
+- Add support of Improved Knockdown
+
+Version 0.0.13
+- Knockdown
+
+Version 0.0.12
+- Twin Feint
+
+Version 0.0.11
+- Fix double handling damage
+
+Version 0.0.10
+- Add Root To Life
+
+Version 0.0.9
+- Fix Bow Staff - Flurry of Blows
+
+Version 0.0.8
+- Add Backswing Bonus
+
+Version 0.0.7
+- Add Scare to Death Immunity
+
+Version 0.0.6
+- Add Scare to Death
+
+Version 0.0.5
+- Fix issues with Marked for Death
+
+Version 0.0.4
+- Fix issues with macros
+
+Version 0.0.3
+- Fix issues with Accidental Shot
+
+Version 0.0.3
+- Add Accidental Shot
+
+Version 0.0.2
+- Fix issues with Flurry of Blows, Double Slice
+
+Version 0.0.1
+- Flurry of Blows
+- Hunted Shot
+- Twin Takedown
+- Double Slice
+- Ranger Link
+- Inspire Heroics
+- Paired Shots
