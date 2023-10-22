@@ -25,3 +25,6 @@ PF2e Party Sheet Helper 0.0.33
 
 PF2e Eidolon Helper 0.0.13
 - Fix Extend boost
+
+PF2e Initiative Effect 0.0.1-4
+- add effect when roll 20 or 1 on initiative
