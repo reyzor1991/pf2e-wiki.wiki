@@ -1,0 +1,67 @@
+# Changelog
+
+Version0.0.18
+
+- Fix deleting Evil Eye
+
+Version0.0.17
+- Handle damage with trait - Concussive (turn on option in settings)
+
+Version0.0.16
+- Handle The Oscillating Wave Mindshift trait
+
+Version0.0.15
+- Set correct value of affliction DC
+
+Version0.0.14
+- Handle The Oscillating Wave
+
+Version0.0.13
+- Handle Evil Eye
+
+Version0.0.12
+- Add Shield Warden
+
+Version0.0.11
+- Add Brawling Critical Specialization
+
+Version0.0.10
+- Fix link for Antipode Oil Cold
+
+Version0.0.8,9
+- handle afflictions
+
+Version0.0.7
+
+### Bug fixes
+- Fix sending origin data
+
+Version0.0.5,0.0.6
+- Issue with deleting Scout effect
+
+Version0.0.4
+- Add handling first attack
+- Add Warden's Boon
+- Add Double Prey
+- Add Shared Prey
+
+Version0.0.3
+- Handling Travel Mount activity
+
+Version0.0.2
+- Handling self-effect messages
+
+Version0.0.1
+- Hunt Prey
+- Bane Spell with roll save DC
+- Lingering Composition Spell
+- Exploration Effects
+- Bloodlines
+- Gravity Weapon
+- First Attack (Precision)
+- Ray of Enfeeblement
+- Self Effect Messages
+- Battle Medicine
+- Treat Wounds
+- Trueshape Bomb
+- Reactive Shield
