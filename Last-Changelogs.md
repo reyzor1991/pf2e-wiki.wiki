@@ -1,5 +1,5 @@
 PF2e Party Sheet Helper 0.0.35
--  Add Infiltration Sub system. Click pregen bnt to generate fields
+-  Add Infiltration Sub system. Click pregen button to generate fields
 
 PF2e Party Sheet Helper 0.0.34
 -  Add Max Bulk for Party Sheet. Notify about Encumbered
