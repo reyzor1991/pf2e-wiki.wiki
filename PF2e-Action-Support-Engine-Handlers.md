@@ -1,5 +1,8 @@
 # Changelog
 
+Version 0.0.20
+- Amped Ray of Frost - add temp hp
+
 Version 0.0.19
 - Add Stupefied when Unleash Psyche ends
 
