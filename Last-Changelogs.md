@@ -1,3 +1,6 @@
+PF2e Action Support Engine Handlers 0.0.19
+- Add Stupefied when Unleash Psyche ends
+
 PF2e Action Support Engine 0.0.36
 - Add 2 rounds Stupefied effect
 
