@@ -1,5 +1,8 @@
 # Changelog
 
+Version 0.0.19
+- Add Stupefied when Unleash Psyche ends
+
 Version0.0.18
 
 - Fix deleting Evil Eye
