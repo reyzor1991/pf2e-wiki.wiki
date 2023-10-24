@@ -1,3 +1,6 @@
+PF2e Action Support Engine Handlers 0.0.20
+- Amped Ray of Frost - add temp hp
+
 PF2e Action Support Engine Handlers 0.0.19
 - Add Stupefied when Unleash Psyche ends
 
