@@ -1,5 +1,8 @@
 # Changelog
 
+Version 0.0.37
+-  Max Encumbered. Not add items behaviour (setting option)
+
 Version 0.0.36
 -  Add Subsystems
 
