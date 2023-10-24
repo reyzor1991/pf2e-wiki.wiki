@@ -11,6 +11,9 @@ You could manually edit any rules or deactivate it for specific cases
 
 # Changelog
 
+Version 0.0.36
+- Add 2 rounds Stupefied effect
+
 Version 0.0.35
 - Hide affliction DC
 
