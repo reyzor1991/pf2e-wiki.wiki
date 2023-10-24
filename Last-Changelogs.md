@@ -1,3 +1,6 @@
+PF2e Party Sheet Helper 0.0.36
+-  Add Subsystems
+
 PF2e Party Sheet Helper 0.0.35
 -  Add Infiltration Sub system. Click pregen button to generate fields
 
