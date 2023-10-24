@@ -1,3 +1,6 @@
+PF2e Party Sheet Helper Version 0.0.37
+-  Max Encumbered. Not add items behavior (setting option)
+
 PF2e Party Sheet Helper 0.0.36
 -  Add Subsystems
 
