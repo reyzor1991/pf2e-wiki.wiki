@@ -1,3 +1,6 @@
+PF2e Action Support Engine 0.0.36
+- Add 2 rounds Stupefied effect
+
 PF2e Party Sheet Helper Version 0.0.37
 -  Max Encumbered. Not add items behavior (setting option)
 
