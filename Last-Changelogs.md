@@ -1,3 +1,6 @@
+PF2e Gatewalkers Helper 0.0.6
+- Handle custom feat with Devian trait
+
 PF2e Party Sheet Helper 0.0.38
 -  Show only used subsystems, sort subsystem records
 -  Added Party Members to Created Encounter
