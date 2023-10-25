@@ -1,3 +1,7 @@
+Apply effect from Spell Template to related actors in area
+
+Delete spell template when spell duration ends
+
 # Changelog
 
 Version 0.0.6
