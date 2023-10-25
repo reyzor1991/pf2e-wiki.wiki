@@ -9,6 +9,9 @@ Module provide feature for handling Devian Feats
 
 # Changelog
 
+Version 0.0.6
+- Handle custom feat with Devian trait
+
 Version 0.0.5
 - Fix deviant feat handling
 
