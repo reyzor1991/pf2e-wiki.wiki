@@ -1,5 +1,6 @@
 PF2e Party Sheet Helper 0.0.38
 -  Show only used subsystems, sort subsystem records
+-  Added Party Members to Created Encounter
 
 PF2e Action Support Engine Handlers 0.0.20
 - Amped Ray of Frost - add temp hp
