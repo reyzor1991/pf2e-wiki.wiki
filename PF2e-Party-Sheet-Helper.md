@@ -51,6 +51,7 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/c89e9243-b928-4a74-ac65-a
 
 Version 0.0.38
 -  Show only used subsystems, sort subsystem records
+-  Added Party Members to Created Encounter
 
 Version 0.0.37
 -  Max Encumbered. Not add items behaviour (setting option)
