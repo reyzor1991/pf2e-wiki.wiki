@@ -1,5 +1,8 @@
 # Changelog
 
+Version 0.0.21
+- Amped Ray of Frost - fix temp hp
+
 Version 0.0.20
 - Amped Ray of Frost - add temp hp
 
