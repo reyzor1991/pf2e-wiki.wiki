@@ -11,6 +11,12 @@ You could manually edit any rules or deactivate it for specific cases
 
 # Changelog
 
+Version 0.0.38
+- Add libwrapper
+
+Version 0.0.37
+- Add Fear spell
+
 Version 0.0.36
 - Add 2 rounds Stupefied effect
 
