@@ -1,3 +1,6 @@
+PF2e Gatewalkers Helper 0.0.7
+- Fix handling deviant feats
+
 PF2e Gatewalkers Helper 0.0.6
 - Handle custom feat with Devian trait
 
