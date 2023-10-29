@@ -1,3 +1,6 @@
+PF2e Action Support Engine 0.0.38
+- Add libwrapper
+
 PF2e Action Support Engine Handlers 0.0.21
 - Amped Ray of Frost - fix temp hp
 
