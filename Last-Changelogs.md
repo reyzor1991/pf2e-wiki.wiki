@@ -1,3 +1,6 @@
+PF2e Action Support Engine Handlers 0.0.21
+- Amped Ray of Frost - fix temp hp
+
 PF2e Gatewalkers Helper 0.0.7
 - Fix handling deviant feats
 
