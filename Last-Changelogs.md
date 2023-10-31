@@ -1,3 +1,6 @@
+PF2e Action Support Engine 0.0.39
+- Sustain spells
+
 PF2e Action Support Engine 0.0.38
 - Add libwrapper
 
