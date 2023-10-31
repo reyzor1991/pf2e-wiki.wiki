@@ -9,3 +9,4 @@ Version 0.0.10
 - Remove unconscious when actor is healed
 - Add wounded when dying is removed
 - Check Non-lethal damage
+- Heroic Recovery
