@@ -1,3 +1,6 @@
+PF2e Party Sheet Helper 0.0.39
+-  Avoid errors during migration
+
 PF2e Action Support Engine 0.0.39
 - Sustain spells
 
