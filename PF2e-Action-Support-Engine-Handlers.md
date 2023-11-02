@@ -1,5 +1,8 @@
 # Changelog
 
+Version 0.0.22
+- Crit success disarm - add fist attack 
+
 Version 0.0.21
 - Amped Ray of Frost - fix temp hp
 
