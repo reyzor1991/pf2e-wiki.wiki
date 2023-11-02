@@ -1,3 +1,6 @@
+PF2e Gatewalkers Helper 0.0.8
+- Fix handling titan swing
+
 PF2e Party Sheet Helper 0.0.39
 -  Avoid errors during migration
 
