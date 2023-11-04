@@ -1,3 +1,6 @@
+PF2e Action Support Engine Macros 0.0.16
+- Add Dazing Blow
+
 PF2e Action Support Engine Handlers 0.0.22
 - Crit success disarm - add fist attack 
 
