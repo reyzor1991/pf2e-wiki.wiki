@@ -1,3 +1,6 @@
+PF2e Action Support Engine Macros 0.0.17
+- Add Snagging Strike
+
 PF2e Action Support Engine Macros 0.0.16
 - Add Dazing Blow
 
