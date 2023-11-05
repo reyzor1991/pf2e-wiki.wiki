@@ -11,6 +11,9 @@ You could manually edit any rules or deactivate it for specific cases
 
 # Changelog
 
+Version 0.0.40
+- Base multiple targets damage
+
 Version 0.0.39
 - Sustain spells
 
