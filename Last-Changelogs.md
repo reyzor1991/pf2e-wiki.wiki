@@ -1,3 +1,6 @@
+PF2e Action Support Engine 0.0.40
+- Base multiple targets damage
+
 PF2e Action Support Engine Macros 0.0.17
 - Add Snagging Strike
 
