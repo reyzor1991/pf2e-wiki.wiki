@@ -1,3 +1,6 @@
+PF2e Action Support Engine 0.0.41
+- Fix multiple targets healing
+
 PF2e Action Support Engine 0.0.40
 - Base multiple targets damage
 
