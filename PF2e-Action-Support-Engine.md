@@ -11,6 +11,9 @@ You could manually edit any rules or deactivate it for specific cases
 
 # Changelog
 
+Version 0.0.42
+- Fix Sustain spells
+
 Version 0.0.41
 - Fix multiple targets healing
 
