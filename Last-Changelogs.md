@@ -1,3 +1,6 @@
+PF2e Measure Helper 0.0.7
+- Select multiple targets
+
 PF2e Summons Helper 0.0.5
 - Fix updating message
 
