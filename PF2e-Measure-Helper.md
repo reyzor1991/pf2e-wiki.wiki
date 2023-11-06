@@ -2,7 +2,17 @@ Apply effect from Spell Template to related actors in area
 
 Delete spell template when spell duration ends
 
+
+# Select multiple targets
+
+https://github.com/reyzor1991/pf2e-wiki/assets/6688366/ac3ee8df-285f-4182-a8f6-fe054a7842f3
+
+
+
 # Changelog
+
+Version 0.0.7
+- Select multiple targets
 
 Version 0.0.6
 - Delete Bless
