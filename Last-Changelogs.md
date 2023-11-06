@@ -1,3 +1,6 @@
+PF2e Summons Helper 0.0.5
+- Fix updating message
+
 PF2e Action Support Engine 0.0.42
 - Fix Sustain spells
 
