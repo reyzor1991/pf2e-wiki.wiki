@@ -1,3 +1,6 @@
+PF2e Action Support Engine 0.0.42
+- Fix Sustain spells
+
 PF2e Action Support Engine 0.0.41
 - Fix multiple targets healing
 
