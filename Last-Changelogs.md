@@ -1,3 +1,6 @@
+PF2e Measure Helper 0.0.8
+- Release targets after delete template
+
 PF2e Action Support Engine 0.0.44
 - Multiple targets - revert button
 
