@@ -1,3 +1,6 @@
+PF2e Action Support Engine 0.0.43
+- Multiple targets tips
+
 PF2e Measure Helper 0.0.7
 - Select multiple targets
 
