@@ -1,3 +1,6 @@
+PF2e Action Support Engine 0.0.44
+- Multiple targets - revert button
+
 PF2e Action Support Engine 0.0.43
 - Multiple targets tips
 
