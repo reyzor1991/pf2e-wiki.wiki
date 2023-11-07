@@ -11,6 +11,9 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/ac3ee8df-285f-4182-a8f6-f
 
 # Changelog
 
+Version 0.0.8
+- Release targets after delete template
+
 Version 0.0.7
 - Select multiple targets
 
