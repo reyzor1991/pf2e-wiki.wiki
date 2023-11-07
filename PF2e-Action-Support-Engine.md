@@ -9,6 +9,13 @@ You could manually edit any rules or deactivate it for specific cases
 <img width="754" alt="Screenshot 2023-10-21 at 11 08 49" src="https://github.com/reyzor1991/pf2e-wiki/assets/6688366/6412909e-92a2-4dd5-b7c2-f9a1a23a4fff">
 
 
+# Target Damage
+
+https://github.com/reyzor1991/pf2e-wiki/assets/6688366/6b119068-544f-4cbc-a85b-707bc6665627
+
+
+
+
 # Changelog
 
 Version 0.0.42
