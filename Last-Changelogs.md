@@ -1,3 +1,7 @@
+PF2e Action Support Engine 0.0.45
+- Multiple targets - optional tokenbar module
+- Multiple targets - select targets for roll
+
 PF2e Measure Helper 0.0.8
 - Release targets after delete template
 
