@@ -18,6 +18,9 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/6b119068-544f-4cbc-a85b-7
 
 # Changelog
 
+Version 0.0.48
+- Multiple targets - damage to all
+
 Version 0.0.47
 - Multiple targets - name is above the buttons, hide origin button
 
