@@ -1,3 +1,6 @@
+PF2e Action Support Engine 0.0.48
+- Multiple targets - damage to all
+
 PF2e Action Support Engine 0.0.47
 - Multiple targets - name is above the buttons, hide origin button
 
