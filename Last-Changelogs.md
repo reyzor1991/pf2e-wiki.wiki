@@ -1,3 +1,6 @@
+PF2e Action Support Engine 0.0.46
+- Multiple targets - handle single target
+
 PF2e Action Support Engine 0.0.45
 - Multiple targets - optional tokenbar module
 - Multiple targets - select targets for roll
