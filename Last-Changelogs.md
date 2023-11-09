@@ -1,3 +1,6 @@
+PF2e Action Support Engine 0.0.49
+- Multiple targets - adapt saving throw
+
 PF2e Action Support Engine 0.0.48
 - Multiple targets - damage to all
 
