@@ -1,3 +1,6 @@
+PF2e Action Support Engine 0.0.50
+- Multiple targets - roll all
+
 PF2e Action Support Engine 0.0.49
 - Multiple targets - adapt saving throw
 
