@@ -1,3 +1,12 @@
+PF2e Measure Helper 0.0.9
+- Select multiple targets for all templates
+
+PF2e Action Support Engine 0.0.53
+- Multiple targets - Workbench private spells
+
+PF2e Action Support Engine 0.0.52
+- Multiple targets - show only owned tokens
+
 PF2e Action Support Engine 0.0.51
 - Multiple targets - fix permissions
 
