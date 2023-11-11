@@ -1,3 +1,6 @@
+PF2e Action Support Engine Macros 0.0.18
+- Fix Dazing Blow
+
 PF2e Measure Helper 0.0.9
 - Select multiple targets for all templates
 
