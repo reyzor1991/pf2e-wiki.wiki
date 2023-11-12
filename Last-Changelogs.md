@@ -1,3 +1,7 @@
+PF2e Action Support Engine 0.0.55
+- Multiple targets - Inline rolls
+- Multiple targets - fix ToolBelt merge bnt
+
 PF2e Action Support Engine Handlers 0.0.23
 - Save runes
 
