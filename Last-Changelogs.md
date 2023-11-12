@@ -1,3 +1,6 @@
+PF2e Action Support Engine 0.0.56
+- Multiple targets - glass effect
+
 PF2e Action Support Engine 0.0.55
 - Multiple targets - Inline rolls
 - Multiple targets - fix ToolBelt merge bnt
