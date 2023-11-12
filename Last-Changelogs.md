@@ -1,3 +1,6 @@
+PF2e Action Support Engine 0.0.54
+- Multiple targets - btn for hide origin
+
 PF2e Action Support Engine Macros 0.0.18
 - Fix Dazing Blow
 
