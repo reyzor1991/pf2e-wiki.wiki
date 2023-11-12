@@ -1,3 +1,6 @@
+PF2e Measure Helper 0.0.10
+- Fix release tokens
+
 PF2e Action Support Engine 0.0.54
 - Multiple targets - btn for hide origin
 
