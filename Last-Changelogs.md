@@ -1,7 +1,7 @@
 PF2e Action Support Engine Handlers 0.0.23
 - Save runes
 
-PF2e Measure Helper 0.0.11
+PF2e Action Support Engine Measure Helper 0.0.11
 - Renaming module
 
 PF2e Measure Helper 0.0.10
