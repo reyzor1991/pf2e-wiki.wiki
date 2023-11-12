@@ -1,5 +1,8 @@
 # Changelog
 
+Version 0.0.23
+- Save runes
+
 Version 0.0.22
 - Crit success disarm - add fist attack 
 
