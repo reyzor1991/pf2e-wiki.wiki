@@ -1,3 +1,6 @@
+PF2e Party Sheet Helper 0.0.40
+-  Inline Influence checks
+
 PF2e Action Support Engine 0.0.56
 - Multiple targets - glass effect
 
