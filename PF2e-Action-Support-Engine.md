@@ -16,6 +16,11 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/6b119068-544f-4cbc-a85b-7
 
 # Changelog
 
+Version 0.0.57
+- Multiple targets - message about spell total damage
+- Multiple targets - color for saving throws
+- Hide Affliction info if unidentified
+
 Version 0.0.56
 - Multiple targets - glass effect
 
