@@ -1,3 +1,12 @@
+PF2e Weapon Trait Options 0.0.3
+- Fix traits
+
+PF2e Weapon Trait Options 0.0.2
+- Sweep trait
+
+PF2e Weapon Trait Options 0.0.1
+- Backswing trait
+
 PF2e Party Sheet Helper 0.0.40
 -  Inline Influence checks
 
