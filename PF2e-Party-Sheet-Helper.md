@@ -52,6 +52,9 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/c89e9243-b928-4a74-ac65-a
 
 # Changelog
 
+Version 0.0.41
+-  Fix reroll Influence checks
+
 Version 0.0.40
 -  Inline Influence checks
 
