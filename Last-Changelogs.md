@@ -1,3 +1,6 @@
+PF2e Action Support Engine Handlers 0.0.24
+- Handling poison affliction state
+
 PF2e Party Sheet Helper 0.0.41
 -  Fix reroll Influence checks
 
