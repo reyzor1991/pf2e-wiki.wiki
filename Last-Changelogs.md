@@ -1,3 +1,8 @@
+PF2e Action Support Engine 0.0.57
+- Multiple targets - message about spell total damage
+- Multiple targets - color for saving throws
+- Hide Affliction info if unidentified
+
 PF2e Weapon Trait Options 0.0.3
 - Fix traits
 
