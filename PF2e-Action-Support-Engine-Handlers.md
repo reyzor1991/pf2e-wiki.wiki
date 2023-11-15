@@ -1,5 +1,8 @@
 # Changelog
 
+Version 0.0.24
+- Handling poison affliction state
+
 Version 0.0.23
 - Save runes
 
