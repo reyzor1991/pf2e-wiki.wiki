@@ -16,7 +16,11 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/6b119068-544f-4cbc-a85b-7
 
 # Changelog
 
-Version 0.0.59
+Version 0.0.61
+- Recursive rules
+- Multiple targets - Fix select tokens on scene
+
+Version 0.0.59,60
 - Multiple targets - Fix spells
 
 Version 0.0.58
