@@ -1,3 +1,6 @@
+PF2e Action Support Engine 0.0.58
+- Fix issue with displaying rules 
+
 PF2e Action Support Engine Handlers 0.0.24
 - Handling poison affliction state
 
