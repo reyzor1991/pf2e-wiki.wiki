@@ -11,6 +11,9 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/ac3ee8df-285f-4182-a8f6-f
 
 # Changelog
 
+Version 0.0.13
+- Primitive respect walls (center-center (setting), center-any (default))
+
 Version 0.0.12
 - Fix select tokens on scene (scene where template was created)
 - Primitive respect walls (center-center, move type)
