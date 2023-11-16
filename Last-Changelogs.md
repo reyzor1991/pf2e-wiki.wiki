@@ -1,3 +1,7 @@
+PF2e Action Support Engine Measure Helper 0.0.12
+- Fix select tokens on scene (scene where template was created)
+- Primitive respect walls (center-center, move type)
+
 PF2e Action Support Engine Macros 0.0.19
 - Renaming feats (remaster)
 
