@@ -16,6 +16,9 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/6b119068-544f-4cbc-a85b-7
 
 # Changelog
 
+Version 0.0.58
+- Fix issue with displaying rules 
+
 Version 0.0.57
 - Multiple targets - message about spell total damage
 - Multiple targets - color for saving throws
