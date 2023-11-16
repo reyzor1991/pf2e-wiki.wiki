@@ -1,3 +1,7 @@
+PF2e Action Support Engine 0.0.61
+- Recursive rules
+- Multiple targets - Fix select tokens on scene
+
 PF2e Action Support Engine Measure Helper 0.0.12
 - Fix select tokens on scene (scene where template was created)
 - Primitive respect walls (center-center, move type)
