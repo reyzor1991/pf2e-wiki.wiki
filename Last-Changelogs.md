@@ -1,3 +1,6 @@
+PF2e Action Support Engine 0.0.59
+- Multiple targets - Fix spells
+
 PF2e Action Support Engine 0.0.58
 - Fix issue with displaying rules 
 
