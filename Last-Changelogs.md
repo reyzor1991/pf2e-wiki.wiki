@@ -1,3 +1,6 @@
+PF2e Action Support Engine Measure Helper 0.0.13
+- Primitive respect walls (center-center (setting), center-any (default))
+
 PF2e Action Support Engine 0.0.61
 - Recursive rules
 - Multiple targets - Fix select tokens on scene
