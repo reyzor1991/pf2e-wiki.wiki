@@ -1,3 +1,9 @@
+PF2e Action Support Engine Macros 0.0.19
+- Renaming feats (remaster)
+
+PF2e Action Support Engine Handlers 0.0.25
+Renaming spells (remaster)
+
 PF2e Action Support Engine 0.0.59
 - Multiple targets - Fix spells
 
