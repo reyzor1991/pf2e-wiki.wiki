@@ -1,5 +1,11 @@
+PF2e Action Support Engine 0.0.63
+- Avoid notice stealth - roll result as initiative, shown in party sheet
+
 PF2e Action Support Engine Measure Helper 0.0.13
 - Primitive respect walls (center-center (setting), center-any (default))
+
+PF2e Action Support Engine 0.0.62
+- Fix css
 
 PF2e Action Support Engine 0.0.61
 - Recursive rules
