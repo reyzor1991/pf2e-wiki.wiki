@@ -1,3 +1,6 @@
+PF2e Weapon Trait Options 0.0.4
+- Fix applying bonus
+
 PF2e Action Support Engine Handlers 0.0.26
 - The Oscillating Wave Spells - add ignition/frostbite
 
