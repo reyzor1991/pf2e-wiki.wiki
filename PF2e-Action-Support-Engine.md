@@ -13,6 +13,9 @@ You could manually edit any rules or deactivate it for specific cases
 
 https://github.com/reyzor1991/pf2e-wiki/assets/6688366/6b119068-544f-4cbc-a85b-707bc6665627
 
+# Avoid notice
+
+https://github.com/reyzor1991/pf2e-wiki/assets/6688366/44e55bb8-d9f8-4814-a4e8-db791a841fe2
 
 # Changelog
 
