@@ -1,7 +1,10 @@
 # Changelog
 
+Version 0.0.26
+- The Oscillating Wave Spells - add ignition/frostbite
+
 Version 0.0.25
-Renaming spells (remaster)
+- Renaming spells (remaster)
 
 Version 0.0.24
 - Handling poison affliction state
