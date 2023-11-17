@@ -12,6 +12,11 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/62f4b96a-ef56-4e3a-8774-0
 
 # Changelog
 
+PF2e Weapon Trait Options
+
+Version 0.0.4
+- Fix applying bonus
+
 Version 0.0.3
 - Fix traits
 
