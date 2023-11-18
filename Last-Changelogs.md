@@ -1,4 +1,7 @@
-PF2e Action Support Engine 0.0.65
+PF2e Action Support Engine 0.0.67
+- Multiple targets - Auto roll for NPC (setting option)
+
+PF2e Action Support Engine 0.0.65,66
 - Aid effects
 
 PF2e Weapon Trait Options 0.0.4
