@@ -19,7 +19,10 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/44e55bb8-d9f8-4814-a4e8-d
 
 # Changelog
 
-Version 0.0.65
+Version 0.0.67
+- Multiple targets - Auto roll for NPC (setting option)
+
+Version 0.0.65,66
 - Aid effects
 
 Version 0.0.64
