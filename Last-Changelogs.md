@@ -1,3 +1,6 @@
+PF2e Action Support Engine Macros 0.0.20
+- Aid macro
+
 PF2e Action Support Engine 0.0.67
 - Multiple targets - Auto roll for NPC (setting option)
 
