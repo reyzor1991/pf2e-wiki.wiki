@@ -3,6 +3,9 @@
 
 # Changelog
 
+Version 0.0.20
+- Aid macro
+
 Version 0.0.19
 - Renaming feats (remaster)
 
