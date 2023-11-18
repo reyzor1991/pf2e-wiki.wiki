@@ -13,6 +13,16 @@ You could manually edit any rules or deactivate it for specific cases
 
 https://github.com/reyzor1991/pf2e-wiki/assets/6688366/6b119068-544f-4cbc-a85b-707bc6665627
 
+# Multiple targets -NPC auto roll saving throws
+<img width="706" alt="Screenshot 2023-11-18 at 08 18 21" src="https://github.com/reyzor1991/pf2e-wiki/assets/6688366/7a0ab72b-566e-467c-af86-680fa0a313b6">
+
+
+https://github.com/reyzor1991/pf2e-wiki/assets/6688366/397c7048-1832-4d65-9cf6-34f9daa3c8fb
+
+
+https://github.com/reyzor1991/pf2e-wiki/assets/6688366/7ac931ae-96a3-458c-98ab-80b25af909eb
+
+
 # Avoid notice
 
 https://github.com/reyzor1991/pf2e-wiki/assets/6688366/44e55bb8-d9f8-4814-a4e8-db791a841fe2
