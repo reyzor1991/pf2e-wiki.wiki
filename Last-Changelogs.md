@@ -1,8 +1,15 @@
+PF2e Action Support Engine 0.0.65
+- Aid effects
+
 PF2e Weapon Trait Options 0.0.4
 - Fix applying bonus
 
 PF2e Action Support Engine Handlers 0.0.26
 - The Oscillating Wave Spells - add ignition/frostbite
+
+PF2e Action Support Engine 0.0.64
+- Use Stealth/Hidden/Sneak roll as initiative (setting)
+- Dialog when add combatant
 
 PF2e Action Support Engine 0.0.63
 - Avoid notice stealth - roll result as initiative, shown in party sheet
