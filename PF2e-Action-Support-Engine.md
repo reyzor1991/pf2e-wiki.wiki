@@ -19,6 +19,13 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/44e55bb8-d9f8-4814-a4e8-d
 
 # Changelog
 
+Version 0.0.65
+- Aid effects
+
+Version 0.0.64
+- Use Stealth/Hidden/Sneak roll as initiative (setting)
+- Dialog when add combatant
+
 Version 0.0.63
 - Avoid notice stealth - roll result as initiative, shown in party sheet
 
