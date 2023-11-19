@@ -1,3 +1,6 @@
+PF2e Weapon Trait Options 0.0.5
+- Fix rendering html
+
 PF2e Action Support Engine Macros 0.0.21
 - Aid macro - weapon on top (setting)
 
