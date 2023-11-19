@@ -1,3 +1,7 @@
+PF2e Action Support Engine  0.0.68
+- Fix oscilating wave
+- Bane to 10ft
+
 PF2e Party Sheet Helper 0.0.44
 -  Improve css Focus points
 
