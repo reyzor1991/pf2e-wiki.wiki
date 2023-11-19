@@ -52,6 +52,9 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/c89e9243-b928-4a74-ac65-a
 
 # Changelog
 
+Version 0.0.44
+-  Improve css Focus points
+
 Version 0.0.43
 -  Show Focus points / Spell Info in party sheet
 
