@@ -1,3 +1,6 @@
+PF2e Party Sheet Helper 0.0.44
+-  Improve css Focus points
+
 PF2e Weapon Trait Options 0.0.5
 - Fix rendering html
 
