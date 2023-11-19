@@ -1,3 +1,6 @@
+PF2e Party Sheet Helper 0.0.43
+-  Show Focus points / Spell Info in party sheet
+
 PF2e Action Support Engine Macros 0.0.20
 - Aid macro
 
