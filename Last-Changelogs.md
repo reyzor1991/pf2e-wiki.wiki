@@ -1,3 +1,14 @@
+PF2e Action Support Engine 0.0.71
+- Multiple targets - Adjust Damage
+- Multiple targets - Add damage for treat wounds and battle medicine
+- Use Monks Token Bar for rolls
+
+PF2e Action Support Engine 0.0.70
+- Exclude origin target from splash damage
+
+PF2e Action Support Engine 0.0.69
+- Fix Bless
+
 PF2e Action Support Engine  0.0.68
 - Fix oscilating wave
 - Bane to 10ft
