@@ -29,15 +29,18 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/44e55bb8-d9f8-4814-a4e8-d
 
 # Changelog
 
-## Version 0.0.71
+Version 0.0.72
+- Multiple targets - use MTB (setting option) 
+
+Version 0.0.71
 - Multiple targets - Adjust Damage
 - Multiple targets - Add damage for treat wounds and battle medicine
 - Use Monks Token Bar for rolls
 
-## Version 0.0.70
+Version 0.0.70
 - Exclude origin target from splash damage
 
-## Version 0.0.69
+Version 0.0.69
 - Fix Bless
 
 Version 0.0.68
