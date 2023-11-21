@@ -1,3 +1,6 @@
+PF2e Action Support Engine 0.0.72
+- Multiple targets - use MTB (setting option) 
+
 PF2e Action Support Engine 0.0.71
 - Multiple targets - Adjust Damage
 - Multiple targets - Add damage for treat wounds and battle medicine
