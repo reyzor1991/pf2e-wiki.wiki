@@ -1,5 +1,13 @@
 # Changelog
 
+Version 0.0.28
+- Fix Concussive Damage
+
+Version 0.0.27
+- Fix The Oscillating Wave
+- Fix Aura Bane
+- Axe Critical specialization
+
 Version 0.0.26
 - The Oscillating Wave Spells - add ignition/frostbite
 
