@@ -1,3 +1,6 @@
+PF2e Action Support Engine Handlers 0.0.28
+- Fix Concussive Damage
+
 PF2e Action Support Engine 0.0.72
 - Multiple targets - use MTB (setting option) 
 
@@ -12,7 +15,7 @@ PF2e Action Support Engine 0.0.70
 PF2e Action Support Engine 0.0.69
 - Fix Bless
 
-PF2e Action Support Engine  0.0.68
+PF2e Action Support Engine 0.0.68
 - Fix oscilating wave
 - Bane to 10ft
 
