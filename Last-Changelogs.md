@@ -1,3 +1,9 @@
+PF2e Action Support Engine 0.0.73
+- Multiple targets - Remove origin save buttons. Thank you [RoiLeaf](https://github.com/roi007leaf)
+- Update Evil Eye (Need Sync rules)
+- Raising a Shield effect from Defend exploration activity
+- Support of Helpful Halfling
+
 PF2e Action Support Engine Handlers 0.0.28
 - Fix Concussive Damage
 
