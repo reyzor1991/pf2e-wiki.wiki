@@ -1,3 +1,6 @@
+PF2e Action Support Engine Macros 0.0.22
+- Update Fortissimo Composition macro
+
 PF2e Action Support Engine 0.0.74
 - Add Song of Strength effects
 
