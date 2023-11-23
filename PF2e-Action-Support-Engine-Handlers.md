@@ -1,5 +1,8 @@
 # Changelog
 
+Version 0.0.29
+- Fix Lingering/Fortissimo Composition
+
 Version 0.0.28
 - Fix Concussive Damage
 
