@@ -1,3 +1,6 @@
+PF2e Action Support Engine 0.0.74
+- Add Song of Strength effects
+
 PF2e Action Support Engine 0.0.73
 - Multiple targets - Remove origin save buttons. Thank you [RoiLeaf](https://github.com/roi007leaf)
 - Update Evil Eye (Need Sync rules)
