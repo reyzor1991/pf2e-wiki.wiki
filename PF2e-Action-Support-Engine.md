@@ -29,6 +29,9 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/44e55bb8-d9f8-4814-a4e8-d
 
 # Changelog
 
+Version 0.0.74
+- Add Song of Strength effects
+
 Version 0.0.73
 - Multiple targets - Remove origin save buttons. Thank you [RoiLeaf](https://github.com/roi007leaf)
 - Update Evil Eye (Need Sync rules)
