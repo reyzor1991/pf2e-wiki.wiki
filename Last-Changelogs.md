@@ -1,3 +1,6 @@
+PF2e Action Support Engine Handlers 0.0.29
+- Fix Lingering/Fortissimo Composition
+
 PF2e Action Support Engine Macros 0.0.22
 - Update Fortissimo Composition macro
 
