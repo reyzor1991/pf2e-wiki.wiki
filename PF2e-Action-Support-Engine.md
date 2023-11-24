@@ -29,6 +29,10 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/44e55bb8-d9f8-4814-a4e8-d
 
 # Changelog
 
+Version 0.0.75
+- Fix display affliction
+- Add roll for Search
+
 Version 0.0.74
 - Add Song of Strength effects
 
