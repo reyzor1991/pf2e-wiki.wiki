@@ -1,3 +1,6 @@
+PF2e Action Support Engine Macros 0.0.23
+- Fix Fortissimo Composition (decrease focus points)
+
 PF2e Action Support Engine Handlers 0.0.29
 - Fix Lingering/Fortissimo Composition
 
