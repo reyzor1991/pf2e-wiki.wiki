@@ -1,3 +1,7 @@
+PF2e Action Support Engine 0.0.75
+- Fix display affliction
+- Add roll for Search
+
 PF2e Action Support Engine Macros 0.0.23
 - Fix Fortissimo Composition (decrease focus points)
 
