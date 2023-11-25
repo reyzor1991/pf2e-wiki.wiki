@@ -52,6 +52,12 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/c89e9243-b928-4a74-ac65-a
 
 # Changelog
 
+Version 0.0.46
+-  Hide information about race/class/sex at Party sheet (setting option)
+
+Version 0.0.45
+-  Focus points / Spell Info (setting option)
+
 Version 0.0.44
 -  Improve css Focus points
 
