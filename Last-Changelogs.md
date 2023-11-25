@@ -1,3 +1,6 @@
+PF2e Party Sheet Helper 0.0.46
+-  Hide information about race/class/sex at Party sheet (setting option)
+
 PF2e Action Support Engine 0.0.75
 - Fix display affliction
 - Add roll for Search
