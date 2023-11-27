@@ -29,10 +29,10 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/44e55bb8-d9f8-4814-a4e8-d
 
 # Changelog
 
-## Version 0.0.77
+Version 0.0.77
 - Fix target damage
 
-## Version 0.0.76
+Version 0.0.76
 - Display affliction at actor sheet
 
 Version 0.0.75
