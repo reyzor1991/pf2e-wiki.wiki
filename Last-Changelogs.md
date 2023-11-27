@@ -1,3 +1,9 @@
+PF2e Action Support Engine 0.0.77
+- Fix target damage
+
+PF2e Action Support Engine 0.0.76
+- Display affliction at actor sheet
+
 PF2e Party Sheet Helper 0.0.46
 -  Hide information about race/class/sex at Party sheet (setting option)
 
