@@ -1,3 +1,5 @@
+Module add possibility to add missed modificators to attack/damage roll
+
 # Add buttons
 
 https://github.com/reyzor1991/pf2e-wiki/assets/6688366/2da4f3b8-ac26-4f12-826b-e504de5486a5
