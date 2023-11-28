@@ -1,3 +1,5 @@
+PF2e Action Support Engine - module for automate actions. Set effect automatically, when fail saving throw/crit specialization/cast spell
+
 When module was installed, need to press Sync Rules button to apply new rules to system
 
 If new rules are added in new updates, need to repeat process  
