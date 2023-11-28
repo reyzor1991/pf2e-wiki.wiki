@@ -1,3 +1,5 @@
+Module handle logic about Create troop/Form up/and handle hp of troop
+
 # Changelog
 
 Version 0.0.3
