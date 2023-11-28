@@ -1,3 +1,5 @@
+Add-on for ASE, module which handle more complex logic like sources bloodline
+
 # Changelog
 
 Version 0.0.29
