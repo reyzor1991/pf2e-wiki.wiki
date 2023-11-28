@@ -1,3 +1,5 @@
+Module contains few feature to improve Party Sheet
+
 # Roll template
 Create roll template when click on skill secret if Meta/Ctrl) (copy check if Shift)
 
