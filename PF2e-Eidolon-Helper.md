@@ -1,3 +1,5 @@
+Module which sync hp handling logic between Summoner and Eidolon 
+
 # Base steps
 - Turn on option in settings
 
