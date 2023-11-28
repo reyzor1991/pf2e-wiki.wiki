@@ -1,3 +1,5 @@
+Module to notify that actor can use reaction:
+
 # Changelog
 
 Version 0.2.51
