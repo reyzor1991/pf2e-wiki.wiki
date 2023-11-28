@@ -1,3 +1,5 @@
+Module for handle dying conditions
+
 # Changelog
 
 Version 0.0.11
