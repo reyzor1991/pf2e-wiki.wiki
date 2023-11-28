@@ -1,4 +1,8 @@
-PF2e Action Support Engine 0.0.77
+PF2e Action Support Engine 0.0.79
+- Multiple targets - update UI
+- Fix updating effect with badge
+
+PF2e Action Support Engine 0.0.77,78
 - Fix target damage
 
 PF2e Action Support Engine 0.0.76
