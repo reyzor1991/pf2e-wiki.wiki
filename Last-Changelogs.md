@@ -1,3 +1,6 @@
+PF2e Action Support Engine Measure Helper 0.0.16
+- Difficult terrain spells(not finished)
+
 PF2e Action Support Engine 0.0.81
 - Multiple targets - small UI fixes
 - Multiple targets - add hover/select for saving-throw 
