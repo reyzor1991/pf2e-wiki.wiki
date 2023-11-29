@@ -33,6 +33,15 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/44e55bb8-d9f8-4814-a4e8-d
 
 # Changelog
 
+Version 0.0.81
+- Multiple targets - small UI fixes
+- Multiple targets - add hover/select for saving-throw 
+- Multiple targets - add separate menu, display options
+
+Version 0.0.80
+- Multiple targets - fix scroll to spell
+- Multiple targets - fix updating colors
+
 Version 0.0.79
 - Multiple targets - update UI
 - Fix updating effect with badge
