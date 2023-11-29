@@ -1,3 +1,12 @@
+PF2e Action Support Engine 0.0.81
+- Multiple targets - small UI fixes
+- Multiple targets - add hover/select for saving-throw 
+- Multiple targets - add separate menu, display options
+
+PF2e Action Support Engine 0.0.80
+- Multiple targets - fix scroll to spell
+- Multiple targets - fix updating colors
+
 PF2e Action Support Engine 0.0.79
 - Multiple targets - update UI
 - Fix updating effect with badge
