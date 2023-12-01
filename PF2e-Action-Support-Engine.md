@@ -33,6 +33,19 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/44e55bb8-d9f8-4814-a4e8-d
 
 # Changelog
 
+Version 0.0.85
+- Fix updating saving throws when use MTB
+- Roll damage when all actor roll saving throws (setting options)
+
+Version 0.0.84
+- Update Untamed Form
+
+Version 0.0.83
+- Small fix updating message
+
+Version 0.0.82
+- RK(Workbench macro) auto-roll for Investigate exploration activity
+
 Version 0.0.81
 - Multiple targets - small UI fixes
 - Multiple targets - add hover/select for saving-throw 
