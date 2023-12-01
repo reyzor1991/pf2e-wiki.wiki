@@ -1,3 +1,10 @@
+PF2e Action Support Engine 0.0.82-85
+- Fix updating saving throws when use MTB
+- Roll damage when all actor roll saving throws (setting options)
+- RK(Workbench macro) auto-roll for Investigate exploration activity
+- Update Untamed Form
+- Small fix updating message
+
 PF2e Action Support Engine Measure Helper 0.0.16
 - Difficult terrain spells(not finished)
 
