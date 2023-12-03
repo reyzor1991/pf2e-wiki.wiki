@@ -1,3 +1,6 @@
+PF2e Action Support Engine Macros 0.0.24
+- Add exploration activities macro
+
 PF2e Action Support Engine 0.0.87
 - Fix investigate
 - Fix handling message
