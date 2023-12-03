@@ -1,3 +1,12 @@
+PF2e Action Support Engine 0.0.87
+- Fix investigate
+- Fix handling message
+- Fix desync message
+- Stealth as Initiative - use only last hour rolls 
+
+PF2e Action Support Engine 0.0.86
+- Multiple targets - Fix Workbench 
+
 PF2e Action Support Engine 0.0.82-85
 - Fix updating saving throws when use MTB
 - Roll damage when all actor roll saving throws (setting options)
