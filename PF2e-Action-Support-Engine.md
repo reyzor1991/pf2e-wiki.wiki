@@ -15,7 +15,26 @@ You could manually edit any rules or deactivate it for specific cases
 
 # Target Damage
 
+Shift+click - update targets
+click - add targets
+
+<img width="288" alt="Screenshot 2023-12-04 at 09 57 13" src="https://github.com/reyzor1991/pf2e-wiki/assets/6688366/990bbd74-e0cb-49f9-9ca5-525180840eda">
+
 https://github.com/reyzor1991/pf2e-wiki/assets/6688366/6b119068-544f-4cbc-a85b-707bc6665627
+
+
+<img width="677" alt="Screenshot 2023-12-04 at 09 23 38" src="https://github.com/reyzor1991/pf2e-wiki/assets/6688366/04545f1d-83be-40f5-9eea-87a25e312282">
+<img width="372" alt="Screenshot 2023-12-04 at 09 24 01" src="https://github.com/reyzor1991/pf2e-wiki/assets/6688366/bb51f0c2-6261-4cee-b635-f1bcbb42d856">
+
+
+<img width="282" alt="Screenshot 2023-12-04 at 09 26 02" src="https://github.com/reyzor1991/pf2e-wiki/assets/6688366/3086e69a-6a7c-4c54-94ec-f3e920e26407">
+<img width="280" alt="Screenshot 2023-12-04 at 09 29 32" src="https://github.com/reyzor1991/pf2e-wiki/assets/6688366/53471111-9d87-4a95-9c1a-7035be9f3ab9">
+<img width="276" alt="Screenshot 2023-12-04 at 09 30 02" src="https://github.com/reyzor1991/pf2e-wiki/assets/6688366/591ffdef-7785-44ce-b9a0-e36b07c14f9d">
+<img width="280" alt="Screenshot 2023-12-04 at 09 30 35" src="https://github.com/reyzor1991/pf2e-wiki/assets/6688366/242575f0-6adc-4c63-bcde-d909ce707bf9">
+<img width="286" alt="Screenshot 2023-12-04 at 09 31 06" src="https://github.com/reyzor1991/pf2e-wiki/assets/6688366/30c8ae81-4f7d-465a-9d81-0b8bb9bf8d75">
+<img width="298" alt="Screenshot 2023-12-04 at 09 32 39" src="https://github.com/reyzor1991/pf2e-wiki/assets/6688366/f09258bb-b555-48fe-ae31-4ad90cc6a7ea">
+
+
 
 # Multiple targets -NPC auto roll saving throws
 <img width="706" alt="Screenshot 2023-11-18 at 08 18 21" src="https://github.com/reyzor1991/pf2e-wiki/assets/6688366/7a0ab72b-566e-467c-af86-680fa0a313b6">
@@ -25,6 +44,10 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/397c7048-1832-4d65-9cf6-3
 
 
 https://github.com/reyzor1991/pf2e-wiki/assets/6688366/7ac931ae-96a3-458c-98ab-80b25af909eb
+
+
+
+
 
 
 # Avoid notice
