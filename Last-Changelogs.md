@@ -1,3 +1,26 @@
+PF2e Action Support Engine  0.0.93
+- Add Laughing Fit ([RoiLeaf](https://github.com/roi007leaf))
+
+PF2e Action Support Engine  0.0.92
+- Fix updating condition
+
+PF2e Action Support Engine  0.0.91
+- Fix create spell with targets
+
+PF2e Action Support Engine  0.0.90
+- Fix css damage roll
+- Fix updating condition
+
+PF2e Action Support Engine  0.0.89
+- Fix double roll damage
+- Update tooltip
+- Fix css
+
+PF2e Action Support Engine  0.0.88
+- New roll damage option
+- Hide result for Workbench spell message
+- Multiple targets - Add display option (colored row)
+
 PF2e Action Support Engine Macros 0.0.24
 - Add exploration activities macro
 
