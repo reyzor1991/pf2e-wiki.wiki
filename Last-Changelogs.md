@@ -1,3 +1,7 @@
+PF2e Action Support Engine Measure Helper 0.0.18
+- Ignore selecting hidden hazards (setting option)
+- Ignore selecting loot actor
+
 PF2e Action Support Engine Measure Helper 0.0.17
 - Skip hidden templates for selecting targets
 
