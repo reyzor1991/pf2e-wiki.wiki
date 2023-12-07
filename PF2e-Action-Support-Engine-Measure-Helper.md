@@ -11,6 +11,10 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/ac3ee8df-285f-4182-a8f6-f
 
 # Changelog
 
+Version 0.0.18
+- Ignore selecting hidden hazards (setting option)
+- Ignore selecting loot actor
+
 Version 0.0.17
 - Skip hidden templates for selecting targets
 
