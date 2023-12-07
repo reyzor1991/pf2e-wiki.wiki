@@ -1,3 +1,6 @@
+PF2e Action Support Engine Measure Helper 0.0.17
+- Skip hidden templates for selecting targets
+
 PF2e Action Support Engine  0.0.93
 - Add Laughing Fit ([RoiLeaf](https://github.com/roi007leaf))
 
