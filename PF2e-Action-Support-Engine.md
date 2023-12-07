@@ -56,6 +56,29 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/44e55bb8-d9f8-4814-a4e8-d
 
 # Changelog
 
+Version 0.0.93
+- Add Laughing Fit ([RoiLeaf](https://github.com/roi007leaf))
+
+Version 0.0.92
+- Fix updating condition
+
+Version 0.0.91
+- Fix create spell with targets
+
+Version 0.0.90
+- Fix css damage roll
+- Fix updating condition
+
+Version 0.0.89
+- Fix double roll damage
+- Update tooltip
+- Fix css
+
+Version 0.0.88
+- New roll damage option
+- Hide result for Workbench spell message
+- Multiple targets - Add display option (colored row)
+
 Version 0.0.87
 - Fix investigate
 - Fix handling message
