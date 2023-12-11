@@ -1,5 +1,12 @@
+PF2e Action Support Engine 0.0.95
+- Hide roll result from PC
+
 PF2e Party Sheet Helper 0.0.49
 -  Change logic of Inline sub-system checks
+
+PF2e Action Support Engine 0.0.94
+- Reroll for rules self add effect/condition
+- Auto add targets to spell card when template is created (setting option)
 
 PF2e Action Support Engine Measure Helper 0.0.18
 - Ignore selecting hidden hazards (setting option)
@@ -8,7 +15,7 @@ PF2e Action Support Engine Measure Helper 0.0.18
 PF2e Action Support Engine Measure Helper 0.0.17
 - Skip hidden templates for selecting targets
 
-PF2e Action Support Engine  0.0.93
+PF2e Action Support Engine 0.0.93
 - Add Laughing Fit ([RoiLeaf](https://github.com/roi007leaf))
 
 PF2e Action Support Engine  0.0.92
