@@ -46,10 +46,19 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/c89e9243-b928-4a74-ac65-a
 <img width="514" alt="Screenshot 2023-10-24 at 19 34 52" src="https://github.com/reyzor1991/pf2e-wiki/assets/6688366/491e4820-9f1f-42ba-968f-a1f9e88b7ed2">
 
 # Inline Influence checks
-```@Check[type:diplomacy|dc:33|traits:action:influence,influence-npc-name:NPC 1]{Make impression on an NPC 1}```
+```@Check[type:diplomacy|dc:33|traits:action:influence,npc-name:NPC 1]{Make impression on an NPC 1}```
+
+```@Check[type:diplomacy|dc:15|traits:action:chases,npc-name:Sajan]{Sajan scares crowd}```
 
 - action:influence - necessary to trigger skill check
-- influence-npc-name:NPC 1 - necessary to write to subsystem npc name
+- npc-name:NPC 1 - necessary to write to subsystem npc name
+
+Points of result
+
+    criticalFailure: -1
+    failure: 0
+    success: 1
+    criticalSuccess: 2
 
 
 # Changelog
