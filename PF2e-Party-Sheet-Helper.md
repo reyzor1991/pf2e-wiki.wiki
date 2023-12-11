@@ -63,8 +63,20 @@ Points of result
 
 # Changelog
 
+
+
+Version 0.0.49
+-  Change logic of Inline sub-system checks
+
+Version 0.0.48
+-  Show stamina in party sheet
+- Add tooltip to hp/sp values
+
+Version 0.0.47
+-  New print option (show price), print loot actor
+
 Version 0.0.46
--  Hide information about race/class/sex at Party sheet (setting option)
+-  Hide information about race/class/sex at Party sheet (setting option) 
 
 Version 0.0.45
 -  Focus points / Spell Info (setting option)
