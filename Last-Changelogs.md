@@ -1,3 +1,6 @@
+PF2e Party Sheet Helper 0.0.49
+-  Change logic of Inline sub-system checks
+
 PF2e Action Support Engine Measure Helper 0.0.18
 - Ignore selecting hidden hazards (setting option)
 - Ignore selecting loot actor
