@@ -56,6 +56,13 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/44e55bb8-d9f8-4814-a4e8-d
 
 # Changelog
 
+Version 0.0.95
+- Hide roll result from PC
+
+Version 0.0.94
+- Reroll for rules self add effect/condition
+- Auto add targets to spell card when template is created (setting option)
+
 Version 0.0.93
 - Add Laughing Fit ([RoiLeaf](https://github.com/roi007leaf))
 
