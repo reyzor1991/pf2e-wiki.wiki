@@ -45,6 +45,7 @@ GM have possibility add save details to Feat
 <img width="683" alt="Screenshot 2023-12-13 at 02 12 21" src="https://github.com/reyzor1991/pf2e-wiki/assets/6688366/363f00ae-97da-4156-8f81-12debcedf91c">
 <img width="495" alt="Screenshot 2023-12-13 at 02 13 03" src="https://github.com/reyzor1991/pf2e-wiki/assets/6688366/fb85323b-88dd-44b4-aa7d-ec76056f2f5d">
 <img width="500" alt="Screenshot 2023-12-13 at 02 12 12" src="https://github.com/reyzor1991/pf2e-wiki/assets/6688366/02b29094-8b9e-4736-80f5-c67e484e8018">
+<img width="233" alt="Screenshot 2023-12-13 at 02 14 57" src="https://github.com/reyzor1991/pf2e-wiki/assets/6688366/84db791e-362f-44fe-b4fa-8e8935d9c71e">
 
 
 
