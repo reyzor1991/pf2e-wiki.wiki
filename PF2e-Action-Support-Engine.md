@@ -16,7 +16,10 @@ You could manually edit any rules or deactivate it for specific cases
 # Target Damage
 
 Shift+click - update targets
+
 click - add targets
+
+Shift+db-click - delete target
 
 <img width="288" alt="Screenshot 2023-12-04 at 09 57 13" src="https://github.com/reyzor1991/pf2e-wiki/assets/6688366/990bbd74-e0cb-49f9-9ca5-525180840eda">
 
@@ -34,6 +37,16 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/6b119068-544f-4cbc-a85b-7
 <img width="286" alt="Screenshot 2023-12-04 at 09 31 06" src="https://github.com/reyzor1991/pf2e-wiki/assets/6688366/30c8ae81-4f7d-465a-9d81-0b8bb9bf8d75">
 <img width="298" alt="Screenshot 2023-12-04 at 09 32 39" src="https://github.com/reyzor1991/pf2e-wiki/assets/6688366/f09258bb-b555-48fe-ae31-4ad90cc6a7ea">
 
+# Add Saving Throws details to Feat
+GM have possibility add save details to Feat
+- Save type (Fortitude/Reflex/Will)
+- Save value (number or dynamic value based on class DC)
+
+<img width="683" alt="Screenshot 2023-12-13 at 02 12 21" src="https://github.com/reyzor1991/pf2e-wiki/assets/6688366/363f00ae-97da-4156-8f81-12debcedf91c">
+<img width="495" alt="Screenshot 2023-12-13 at 02 13 03" src="https://github.com/reyzor1991/pf2e-wiki/assets/6688366/fb85323b-88dd-44b4-aa7d-ec76056f2f5d">
+<img width="500" alt="Screenshot 2023-12-13 at 02 12 12" src="https://github.com/reyzor1991/pf2e-wiki/assets/6688366/02b29094-8b9e-4736-80f5-c67e484e8018">
+
+
 
 
 # Multiple targets -NPC auto roll saving throws
@@ -44,10 +57,6 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/397c7048-1832-4d65-9cf6-3
 
 
 https://github.com/reyzor1991/pf2e-wiki/assets/6688366/7ac931ae-96a3-458c-98ab-80b25af909eb
-
-
-
-
 
 
 # Avoid notice
