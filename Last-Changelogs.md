@@ -1,3 +1,6 @@
+PF2e Action Support Engine 0.0.96
+- Fix handling Feat damage
+
 PF2e Action Support Engine 0.0.95
 - Hide roll result from PC
 
