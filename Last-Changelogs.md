@@ -1,3 +1,6 @@
+PF2e Action Support Engine 0.0.98
+- Add rules for Hammer/Flail Critical Specialization
+
 PF2e Action Support Engine 0.0.97
 - Add handling Actions targets
 - Auto detect DC/Save type for feat/action based on description
