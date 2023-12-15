@@ -1,3 +1,7 @@
+PF2e Action Support Engine 0.0.97
+- Add handling Actions targets
+- Auto detect DC/Save type for feat/action based on description
+
 PF2e Action Support Engine 0.0.96
 - Fix handling Feat damage
 
