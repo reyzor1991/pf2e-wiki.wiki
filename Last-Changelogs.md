@@ -1,3 +1,6 @@
+PF2e Weapon Trait Options 0.0.6
+- Forceful trait (without adding modifiers)
+
 PF2e Action Support Engine Handlers 0.0.34
 - Handling Hammer/Flail Critical Specialization
 
