@@ -66,6 +66,11 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/44e55bb8-d9f8-4814-a4e8-d
 
 # Changelog
 
+Version 0.0.97
+- Add handling Actions targets
+- Auto detect DC/Save type for feat/action based on description
+- Fix Treat Wounds
+
 Version 0.0.96
 - Fix handling Feat damage
 
