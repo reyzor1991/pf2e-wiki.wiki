@@ -2,6 +2,21 @@ Add-on for ASE, module which handle more complex logic like sources bloodline
 
 # Changelog
 
+Version 0.0.34
+- Handling Hammer/Flail Critical Specialization
+
+Version 0.0.33
+- Add refocus exploration activity effect
+
+Version 0.0.32
+- delete cantrips from bloodline spells
+
+Version 0.0.31
+- fix call lingeringComposition
+
+Version 0.0.30
+- Fix ranger check first attack
+
 Version 0.0.29
 - Fix Lingering/Fortissimo Composition
 
