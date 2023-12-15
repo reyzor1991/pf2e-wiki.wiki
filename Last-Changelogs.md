@@ -1,3 +1,6 @@
+PF2e Action Support Engine Handlers 0.0.34
+- Handling Hammer/Flail Critical Specialization
+
 PF2e Action Support Engine 0.0.98
 - Add rules for Hammer/Flail Critical Specialization
 
