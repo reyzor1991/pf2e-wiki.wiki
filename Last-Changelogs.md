@@ -1,3 +1,11 @@
+PF2e Action Support Engine 0.1.0
+- Add Paralyze spell
+- Handling Blind NPC Action similar to Workbench private spell
+- Handle unintelligible modifier for demoralize
+
+PF2e Action Support Engine Handlers 0.0.35,36
+- Fix Critical Specialization Axe
+
 PF2e Weapon Trait Options 0.0.6
 - Forceful trait (without adding modifiers)
 
