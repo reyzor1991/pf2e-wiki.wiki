@@ -2,6 +2,9 @@ Add-on for ASE, module which handle more complex logic like sources bloodline
 
 # Changelog
 
+Version 0.0.35,36
+- Fix Critical Specialization Axe
+
 Version 0.0.34
 - Handling Hammer/Flail Critical Specialization
 
