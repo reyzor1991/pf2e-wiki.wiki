@@ -7,6 +7,13 @@ Delete spell template when spell duration ends
 
 https://github.com/reyzor1991/pf2e-wiki/assets/6688366/ac3ee8df-285f-4182-a8f6-fe054a7842f3
 
+# Auras
+
+- Setting option (Post Aura Action on start turn of Actor)
+
+https://github.com/reyzor1991/pf2e-wiki/assets/6688366/7292c02d-2e16-48b7-9c7a-f8fbdf590482
+
+
 
 
 # Changelog
