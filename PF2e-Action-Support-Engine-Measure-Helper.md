@@ -18,6 +18,9 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/7292c02d-2e16-48b7-9c7a-f
 
 # Changelog
 
+Version 0.0.19
+- New feature (setting option). Post aura action if Actor starts turn in aura
+
 Version 0.0.18
 - Ignore selecting hidden hazards (setting option)
 - Ignore selecting loot actor
