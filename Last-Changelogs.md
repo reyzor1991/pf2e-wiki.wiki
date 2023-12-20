@@ -1,3 +1,6 @@
+PF2e Action Support Engine Measure Helper 0.0.19
+- New feature (setting option). Post aura action if Actor starts turn in aura
+
 PF2e Action Support Engine 0.1.0
 - Add Paralyze spell
 - Handling Blind NPC Action similar to Workbench private spell
