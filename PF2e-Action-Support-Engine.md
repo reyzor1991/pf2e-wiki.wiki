@@ -66,6 +66,13 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/44e55bb8-d9f8-4814-a4e8-d
 
 # Changelog
 
+Version 0.1.9
+- Not delete origin message for flat checks
+- Add fail message hint 
+
+Version 0.1.8
+- Fix targeting with overlays spells
+
 Version 0.1.7
 - Add Concealed/Hidden/Undetected to flat checks
 
