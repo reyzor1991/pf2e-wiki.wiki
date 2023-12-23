@@ -1,3 +1,10 @@
+PF2e Action Support Engine  0.1.9
+- Not delete origin message for flat checks
+- Add fail message hint 
+
+PF2e Action Support Engine 0.1.8
+- Fix targeting with overlays spells
+
 PF2e Action Support Engine 0.1.7
 - Add Concealed/Hidden/Undetected to flat checks
 
