@@ -66,6 +66,12 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/44e55bb8-d9f8-4814-a4e8-d
 
 # Changelog
 
+ Version 0.1.11
+- Add spell flat checks
+
+Version 0.1.10
+- Prevent adding failed spells effects
+
 Version 0.1.9
 - Not delete origin message for flat checks
 - Add fail message hint 
