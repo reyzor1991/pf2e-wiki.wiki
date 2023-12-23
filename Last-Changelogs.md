@@ -1,3 +1,26 @@
+PF2e Action Support Engine 0.1.7
+- Add Concealed/Hidden/Undetected to flat checks
+
+PF2e Action Support Engine 0.1.6
+- Roll basic flat checks (setting option)
+
+PF2e Action Support Engine 0.1.5
+- Add Nudge Fate Effect
+
+PF2e Action Support Engine 0.1.4
+- Fix show targets
+
+PF2e Action Support Engine 0.1.3
+- Add active character
+
+PF2e Action Support Engine 0.1.2
+- Fix show names
+
+PF2e Action Support Engine 0.1.1
+- Add Effect Stumbling Stance Off-guard
+- Handling Dynamic saves for target actions
+- Add create item handler
+
 PF2e Action Support Engine Measure Helper 0.0.19
 - New feature (setting option). Post aura action if Actor starts turn in aura
 
