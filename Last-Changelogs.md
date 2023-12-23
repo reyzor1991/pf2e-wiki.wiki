@@ -1,3 +1,9 @@
+PF2e Action Support Engine 0.1.11
+- Add spell flat checks
+
+PF2e Action Support Engine 0.1.10
+- Prevent adding failed spells effects
+
 PF2e Action Support Engine  0.1.9
 - Not delete origin message for flat checks
 - Add fail message hint 
