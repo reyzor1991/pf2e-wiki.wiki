@@ -66,6 +66,29 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/44e55bb8-d9f8-4814-a4e8-d
 
 # Changelog
 
+Version 0.1.7
+- Add Concealed/Hidden/Undetected to flat checks
+
+Version 0.1.6
+- Roll basic flat checks (setting option)
+
+Version 0.1.5
+- Add Nudge Fate Effect
+
+Version 0.1.4
+- Fix show targets
+
+Version 0.1.3
+- Add active character
+
+Version 0.1.2
+- Fix show names
+
+Version 0.1.1
+- Add Effect Stumbling Stance Off-guard
+- Handling Dynamic saves for target actions
+- Add create item handler
+
 Version 0.1.0
 - Add Paralyze spell
 - Handling Blind NPC Action similar to Workbench private spell
