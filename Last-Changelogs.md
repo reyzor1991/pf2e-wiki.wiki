@@ -1,5 +1,6 @@
 PF2e Action Support Engine 0.1.12
 - Add rule - Braggart Exemplary Finisher
+- Add rule - Fencer Exemplary Finisher
 
 PF2e Gatewalkers Helper 0.0.9
 - Handle effects of Strained Metabolism
