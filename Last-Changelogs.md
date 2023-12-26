@@ -1,3 +1,7 @@
+PF2e Gatewalkers Helper 0.0.9
+- Handle effects of Strained Metabolism
+- Skip rerolls
+
 PF2e Action Support Engine 0.1.11
 - Add spell flat checks
 
