@@ -1,3 +1,6 @@
+PF2e Action Support Engine 0.1.13
+- Auto assign character (setting option)
+
 PF2e Action Support Engine 0.1.12
 - Add rule - Braggart Exemplary Finisher
 - Add rule - Fencer Exemplary Finisher
