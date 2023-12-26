@@ -68,6 +68,7 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/44e55bb8-d9f8-4814-a4e8-d
 
 Version 0.1.12
 - Add rule - Braggart Exemplary Finisher
+- Add rule - Fencer Exemplary Finisher
 
  Version 0.1.11
 - Add spell flat checks
