@@ -1,4 +1,4 @@
-Module for handle dying conditions
+Module for handling dying condition and related logic
 
 
 Download link
