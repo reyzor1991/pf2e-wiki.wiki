@@ -1,3 +1,41 @@
+PF2e Action Support Engine  0.1.16
+- Add effects for Familiar of Balanced Luck
+
+PF2e Dying  0.0.13
+- Rotate token
+
+PF2e Party Sheet Helper 0.0.53
+- Prepare senses to new release
+- Health Estimate - show HP/SP as combined label
+
+PF2e Action Support Engine Handlers 0.0.42
+- Fix Message description
+
+PF2e Party Sheet Helper 0.0.52
+- Fix showing effects
+
+PF2e Message Editor 0.0.1
+- Edit message in chat
+
+PF2e Action Support Engine Macros 0.0.29
+- Add Certain Strike
+
+PF2e Weapon Trait Options 0.0.8
+- Optimize Forceful trait
+- Add Forceful only to MAP rolls
+
+PF2e Action Support Engine Macros 0.0.30
+- fix Certain Strike
+
+PF2e Action Support Engine 0.1.15
+- Add rules for Numbing Tonic/Antidote/Antiplague. Thank you RaymerGames
+
+PF2e Action Support Engine Macros 0.0.28
+- Add new Aid DCs
+
+PF2e Action Support Engine  0.1.14
+- Fix concealed flat check
+
 PF2e Action Support Engine 0.1.13
 - Auto assign character (setting option)
 
