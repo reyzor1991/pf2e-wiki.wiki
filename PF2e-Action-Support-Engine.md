@@ -66,6 +66,15 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/44e55bb8-d9f8-4814-a4e8-d
 
 # Changelog
 
+Version 0.1.16
+- Add effects for Familiar of Balanced Luck
+
+Version 0.1.15
+- Add rules for Numbing Tonic/Antidote/Antiplague. Thank you RaymerGames
+
+ Version 0.1.14
+- Fix concealed flat check
+
 Version 0.1.13
 - Auto assign character (setting option)
 
@@ -73,7 +82,7 @@ Version 0.1.12
 - Add rule - Braggart Exemplary Finisher
 - Add rule - Fencer Exemplary Finisher
 
- Version 0.1.11
+Version 0.1.11
 - Add spell flat checks
 
 Version 0.1.10
