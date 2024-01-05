@@ -1,5 +1,10 @@
 Module for handle dying conditions
 
+
+Download link
+https://drive.usercontent.google.com/download?id=1bC8VoYF4hQu65LqXhtdl6llYjlDCHhWG
+
+
 # Changelog
 
 Version 0.0.11
