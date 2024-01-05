@@ -7,6 +7,13 @@ https://drive.usercontent.google.com/download?id=1bC8VoYF4hQu65LqXhtdl6llYjlDCHh
 
 # Changelog
 
+
+Version 0.0.13
+- Rotate token
+
+Version 0.0.12
+- Message when about max dying
+
 Version 0.0.11
 - Fix permissions
 
