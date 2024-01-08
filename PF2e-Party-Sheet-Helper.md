@@ -60,10 +60,28 @@ Points of result
     success: 1
     criticalSuccess: 2
 
+# Damage All
+<img width="313" alt="Screenshot 2024-01-08 at 10 08 53" src="https://github.com/reyzor1991/pf2e-wiki/assets/6688366/3b9365ee-0d77-4c6f-8e80-b9ee6edd3c0b">
+
+
 
 # Changelog
 
+Version 0.0.54
+-  Damage all button
 
+Version 0.0.53
+-  Prepare senses to new release 
+-  Health Estimate - show HP/SP as combined label
+
+Version 0.0.52
+-  Fix showing effects
+
+Version 0.0.51
+-  Fix add to combat
+
+Version 0.0.50
+-  Fix inventory css
 
 Version 0.0.49
 -  Change logic of Inline sub-system checks
