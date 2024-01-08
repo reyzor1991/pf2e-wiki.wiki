@@ -1,3 +1,6 @@
+PF2e Party Sheet Helper  0.0.54
+-  Damage all button
+
 PF2e Action Support Engine  0.1.16
 - Add effects for Familiar of Balanced Luck
 
