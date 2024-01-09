@@ -66,6 +66,27 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/44e55bb8-d9f8-4814-a4e8-d
 
 # Changelog
 
+Version 0.1.18
+- Add Blindness rule
+- Add Lodestone Bomb effect
+- Add Never Mind rule
+- Add Darkened Sight rule
+- Add Ill Omen rule
+- Add Fear the Sun rule
+- Add Befuddle rule
+- Add Weapon Surge rule
+- Add Deafness rule
+- Fix stealth initiative
+- Update Goblin Pox affliction
+- Add Half Effect Healing effect
+- Add No Effect Healing effect
+- Update Ghoul Fever Affliction
+
+Version 0.1.17
+- Add ping btn
+- Fix stealth initiative
+- Pause game while moving PC tokens (setting)
+
 Version 0.1.16
 - Add effects for Familiar of Balanced Luck
 
