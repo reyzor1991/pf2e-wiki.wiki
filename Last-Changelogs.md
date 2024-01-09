@@ -1,5 +1,26 @@
+PF2e Action Support Engine 0.1.18
+- Add Blindness rule
+- Add Lodestone Bomb effect
+- Add Never Mind rule
+- Add Darkened Sight rule
+- Add Ill Omen rule
+- Add Fear the Sun rule
+- Add Befuddle rule
+- Add Weapon Surge rule
+- Add Deafness rule
+- Fix stealth initiative
+- Update Goblin Pox affliction
+- Add Half Effect Healing effect
+- Add No Effect Healing effect
+- Update Ghoul Fever Affliction
+
 PF2e Party Sheet Helper  0.0.54
 -  Damage all button
+
+PF2e Action Support Engine 0.1.17
+- Add ping btn
+- Fix stealth initiative
+- Pause game while moving PC tokens (setting)
 
 PF2e Action Support Engine  0.1.16
 - Add effects for Familiar of Balanced Luck
