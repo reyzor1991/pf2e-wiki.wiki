@@ -1,3 +1,9 @@
+PF2e Action Support Engine 0.1.20
+- Fix incapacitation for xdy private spells
+
+PF2e Action Support Engine 0.1.19
+- Add missing traits to saving throw rolls
+
 PF2e Action Support Engine 0.1.18
 - Add Blindness rule
 - Add Lodestone Bomb effect
