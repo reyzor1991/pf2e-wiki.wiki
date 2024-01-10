@@ -1,3 +1,6 @@
+PF2e Party Sheet Helper 0.0.55
+-  Add Achievements
+
 PF2e Action Support Engine 0.1.20
 - Fix incapacitation for xdy private spells
 
