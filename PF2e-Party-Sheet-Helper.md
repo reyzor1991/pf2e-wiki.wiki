@@ -72,6 +72,9 @@ Points of result
 
 # Changelog
 
+Version 0.0.55
+-  Add Achievements
+
 Version 0.0.54
 -  Damage all button
 
