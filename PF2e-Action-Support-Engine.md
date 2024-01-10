@@ -66,6 +66,12 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/44e55bb8-d9f8-4814-a4e8-d
 
 # Changelog
 
+Version 0.1.20
+- Fix incapacitation for xdy private spells
+
+Version 0.1.19
+- Add missing traits to saving throw rolls
+
 Version 0.1.18
 - Add Blindness rule
 - Add Lodestone Bomb effect
