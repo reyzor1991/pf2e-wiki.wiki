@@ -1,3 +1,6 @@
+PF2e Action Support Engine 0.1.23
+- Add setting option - Delete Scouting effect when combat ends
+
 PF2e Action Support Engine 0.1.22
 - Add ASE Target - Run Macro
 
