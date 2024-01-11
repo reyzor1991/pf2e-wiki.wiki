@@ -1,3 +1,18 @@
+PF2e Action Support Engine 0.1.22
+- Add ASE Target - Run Macro
+
+PF2e Action Support Engine Handlers 0.0.45
+- Support of Martial Performance
+
+PF2e Action Support Engine 0.1.21
+Add Song of Strength Aura
+
+PF2e Action Support Engine Measure Helper 0.0.21
+Add new measure spells
+Song of Strength
+Courageous Anthem
+Rallying Anthem
+
 PF2e Party Sheet Helper 0.0.55
 -  Add Achievements
 
