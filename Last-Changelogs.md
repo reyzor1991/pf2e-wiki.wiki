@@ -1,3 +1,7 @@
+PF2e Troops Helper 0.0.6
+- Change logic of macro - possibility to add up to 16 tokens
+- Button on panel create 16 tokens
+
 PF2e Action Support Engine 0.1.23
 - Add setting option - Delete Scouting effect when combat ends
 
