@@ -66,6 +66,11 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/44e55bb8-d9f8-4814-a4e8-d
 
 # Changelog
 
+Version 0.1.24
+- Flat check - avoid duplication when cast spell
+- Hide crit success result from damage message (setting option)
+- Add support of Familiar of Flowing Script
+
 Version 0.1.23
 - Add setting option - Delete Scouting effect when combat ends
 
