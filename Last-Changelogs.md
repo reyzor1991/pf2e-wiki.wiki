@@ -1,3 +1,11 @@
+PF2e Action Support Engine 0.1.24
+- Flat check - avoid duplication when cast spell
+- Hide crit success result from damage message (setting option)
+- Add support of Familiar of Flowing Script
+
+PF2e Action Support Engine Handlers 0.0.46
+- Add Witch Familiar actions
+
 PF2e Action Support Engine Measure Helper 0.0.22
 - Notification about toxic cloud
 
