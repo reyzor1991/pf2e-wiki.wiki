@@ -2,7 +2,36 @@ Add-on for ASE, module which handle more complex logic like sources bloodline
 
 # Changelog
 
-Version 0.0.35,36
+Version 0.0.46
+- Add Witch Familiar actions
+
+Version 0.0.45
+- Support of Martial Performance
+
+Version 0.0.44
+- Handle Goblin Pox Critical Failure
+- Handle Abyssal Plague Critical Failure
+
+Version 0.0.43
+- Handle Familiar of Balanced Luck
+
+Version 0.0.42
+- Fix Message description
+
+Version 0.0.41
+- Fix Debilitating Strike
+
+Version 0.0.40
+- Debilitating Strike - handle addition effects
+
+Version 0.0.39
+- Add Debilitating Strike
+
+Version 0.0.38
+- Add refocus
+- Add Stumbling Stance (Off-guard)
+
+Version 0.0.35,36,37
 - Fix Critical Specialization Axe
 
 Version 0.0.34
