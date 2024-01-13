@@ -1,3 +1,6 @@
+PF2e Action Support Engine Macros 0.0.34
+- Add details to Certain strike
+
 PF2e Action Support Engine Measure Helper 0.0.23
 - Fix aura message
 
