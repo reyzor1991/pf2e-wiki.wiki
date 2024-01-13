@@ -1,3 +1,9 @@
+PF2e Action Support Engine Measure Helper 0.0.23
+- Fix aura message
+
+PF2e Action Support Engine 0.1.25
+- Fix sustain spell message duplication
+
 PF2e Action Support Engine 0.1.24
 - Flat check - avoid duplication when cast spell
 - Hide crit success result from damage message (setting option)
