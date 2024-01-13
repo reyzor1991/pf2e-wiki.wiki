@@ -13,6 +13,36 @@ Weapon on top (setting)
 
 # Changelog
 
+Version 0.0.34
+- Add details to Certain strike
+
+Version 0.0.33
+- Fix Double Slice
+
+Version 0.0.32
+- Fix Flurry of Blows
+
+Version 0.0.31
+- Certain Strike - set correct info about MAP
+
+ Version 0.0.30
+- fix Certain Strike
+
+ Version 0.0.29
+- Add Certain Strike
+
+ Version 0.0.28
+- Add new Aid DCs
+
+ Version 0.0.27
+- Optimization
+
+ Version 0.0.26
+- Add refocus to macro
+
+Version 0.0.25
+- Small optimization
+
 Version 0.0.24
 - Add exploration activities macro
 
