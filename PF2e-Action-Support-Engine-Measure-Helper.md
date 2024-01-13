@@ -18,6 +18,9 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/7292c02d-2e16-48b7-9c7a-f
 
 # Changelog
 
+Version 0.0.23
+- Fix aura message
+
 Version 0.0.22
 - Notification about toxic cloud
 
