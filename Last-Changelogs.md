@@ -1,5 +1,6 @@
 PF2e Action Support Engine 0.1.27
 - Fix traits in private action message 
+- Add Impose Order (Psychic) effect
 
 PF2e Action Support Engine 0.1.26
 - Add traits to private action message
