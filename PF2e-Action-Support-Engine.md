@@ -67,7 +67,8 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/44e55bb8-d9f8-4814-a4e8-d
 # Changelog
 
 Version 0.1.27
-- Fix traits in private action message 
+- Fix traits in private action message
+- Add Impose Order (Psychic) effect
 
 Version 0.1.26
 - Add traits to private action message
