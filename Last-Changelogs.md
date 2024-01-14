@@ -1,3 +1,6 @@
+PF2e Action Support Engine 0.1.26
+- Add traits to private action message
+
 PF2e Action Support Engine Macros 0.0.34
 - Add details to Certain strike
 
