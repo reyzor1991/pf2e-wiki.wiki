@@ -1,3 +1,6 @@
+PF2e Action Support Engine 0.1.28
+- Add Blade Ally rule
+
 PF2e Action Support Engine 0.1.27
 - Fix traits in private action message 
 - Handle Impose Order (Psychic) (effect + temporary setting for testing)
