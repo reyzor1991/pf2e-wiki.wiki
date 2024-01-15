@@ -68,6 +68,7 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/44e55bb8-d9f8-4814-a4e8-d
 
 Version 0.1.28
 - Add Blade Ally rule
+- Optimization target saving throws
 
 Version 0.1.27
 - Fix traits in private action message
