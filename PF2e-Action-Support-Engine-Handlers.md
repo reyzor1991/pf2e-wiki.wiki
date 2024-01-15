@@ -2,6 +2,9 @@ Add-on for ASE, module which handle more complex logic like sources bloodline
 
 # Changelog
 
+Version 0.0.47
+- Small automation for Hunt Prey
+
 Version 0.0.46
 - Add Witch Familiar actions
 
