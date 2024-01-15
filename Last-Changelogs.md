@@ -1,3 +1,6 @@
+PF2e Action Support Engine Handlers 0.0.47
+- Small automation for Hunt Prey
+
 PF2e Action Support Engine 0.1.29
 - Small automation for Target is your Hunted Prey
 
