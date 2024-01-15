@@ -1,3 +1,6 @@
+PF2e Action Support Engine Macros 0.0.35
+- Add more details to Certain strike
+
 PF2e Action Support Engine Handlers 0.0.48
 - Add Blessing of Defiance - 3 action
 
