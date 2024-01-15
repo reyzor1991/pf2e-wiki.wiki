@@ -2,6 +2,9 @@ Add-on for ASE, module which handle more complex logic like sources bloodline
 
 # Changelog
 
+Version 0.0.48
+- Add Blessing of Defiance - 3 action
+
 Version 0.0.47
 - Small automation for Hunt Prey
 
