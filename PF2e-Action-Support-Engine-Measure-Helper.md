@@ -24,6 +24,15 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/7292c02d-2e16-48b7-9c7a-f
 
 
 
+https://github.com/reyzor1991/pf2e-wiki/assets/6688366/87ab266b-711c-4595-9cd0-2583e29ddf7d
+
+
+
+https://github.com/reyzor1991/pf2e-wiki/assets/6688366/85298d0a-58bc-4654-a399-bab4711a6cc3
+
+
+
+
 # Changelog
 
 Version 0.0.23
