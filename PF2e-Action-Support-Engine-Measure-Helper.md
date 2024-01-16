@@ -17,6 +17,8 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/7292c02d-2e16-48b7-9c7a-f
 
 # Detect magic
 
+Need to turn on setting option
+
 <img width="223" alt="Screenshot 2024-01-17 at 00 34 08" src="https://github.com/reyzor1991/pf2e-wiki/assets/6688366/0df7f2a2-1668-4254-96a9-5dc60581e785">
 
 
