@@ -66,6 +66,28 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/44e55bb8-d9f8-4814-a4e8-d
 
 # Changelog
 
+Version 0.1.34
+- Fix showing message with targets
+- Fix render flat check
+- Fix stealth roll
+- Add Aura Immunity rules
+- Add Aura Immunity effects
+
+Version 0.1.33
+- Update setting names
+- Auto assign character - exclude GM
+
+ Version 0.1.32
+- Roll Flat Check for spells when under Deafened condition (new setting option)
+- Add Raise a Tome rule
+
+Version 0.1.31
+- setting option - notify PC when not hidden Actor use Action
+- change private message text to "Someone used an action"
+
+Version 0.1.30
+- New Requirement type - Actor name is
+
 Version 0.1.29
 - Small automation for Target is your Hunted Prey
 
