@@ -1,3 +1,26 @@
+PF2e Action Support Engine 0.1.34
+- Fix showing message with targets
+- Fix render flat check
+- Fix stealth roll
+- Add Aura Immunity rules
+- Add Aura Immunity effects
+
+
+PF2e Action Support Engine 0.1.33
+- Update setting names
+- Auto assign character - exclude GM
+
+PF2e Action Support Engine 0.1.32
+- Roll Flat Check for spells when under Deafened condition (new setting option)
+- Add Raise a Tome rule
+
+PF2e Action Support Engine 0.1.31
+- setting option - notify PC when not hidden Actor use Action
+- change private message text to "Someone used an action"
+
+PF2e Action Support Engine 0.1.30
+- New Requirement type - Actor name is
+
 PF2e Action Support Engine Macros 0.0.35
 - Add more details to Certain strike
 
