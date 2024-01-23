@@ -72,6 +72,7 @@ Version 0.1.34
 - Fix stealth roll
 - Add Aura Immunity rules
 - Add Aura Immunity effects
+- Fix setting description (flat check)
 
 Version 0.1.33
 - Update setting names
