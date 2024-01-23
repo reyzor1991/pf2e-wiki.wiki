@@ -4,6 +4,7 @@ PF2e Action Support Engine 0.1.34
 - Fix stealth roll
 - Add Aura Immunity rules
 - Add Aura Immunity effects
+- Fix setting description (flat check)
 
 
 PF2e Action Support Engine 0.1.33
