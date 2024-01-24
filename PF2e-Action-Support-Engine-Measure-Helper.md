@@ -46,6 +46,21 @@ Detect magic (notes)
 
 # Changelog
 
+Version 0.0.28
+- Detect magic - add notes
+
+Version 0.0.27
+- Skip posting aura if actor has immunity
+
+Version 0.0.26
+- Fix posting Aura
+
+Version 0.0.25
+- Detect magic
+
+Version 0.0.24
+- Small fix templates on gridless scene
+
 Version 0.0.23
 - Fix aura message
 
