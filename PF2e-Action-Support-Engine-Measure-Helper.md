@@ -32,6 +32,15 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/87ab266b-711c-4595-9cd0-2
 
 https://github.com/reyzor1991/pf2e-wiki/assets/6688366/85298d0a-58bc-4654-a399-bab4711a6cc3
 
+Detect magic (notes)
+* Text should contains word
+* * "magical" to be added to list as 1 level magic "item" 
+* * "magical-{number} level" as magic item of specific level
+
+<img width="980" alt="Screenshot 2024-01-24 at 19 40 12" src="https://github.com/reyzor1991/pf2e-wiki/assets/6688366/16bc9452-d3cc-4ce6-a1c1-22fff3e2fb72">
+
+
+<img width="265" alt="Screenshot 2024-01-24 at 19 40 02" src="https://github.com/reyzor1991/pf2e-wiki/assets/6688366/e02a30f0-bed1-4ce1-9685-4344d10554dc">
 
 
 
