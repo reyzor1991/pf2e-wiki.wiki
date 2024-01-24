@@ -1,3 +1,6 @@
+PF2e Action Support Engine Measure Helper 0.0.28
+- Detect magic - add notes
+
 PF2e Action Support Engine 0.1.34
 - Fix showing message with targets
 - Fix render flat check
