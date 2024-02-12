@@ -13,4 +13,5 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/58fe5bc4-c7f7-4530-a72e-7
 Download link
 
 
-https://drive.usercontent.google.com/download?id=1W6kSCzBoDUcGbpk_hc0uu12gwGhr_Pou
+Enhanced Terrain Layer
+https://www.dropbox.com/scl/fi/5rzbxxkkx1d8gjxnaz2vp/module.json?rlkey=zebt9h3shiqx5v9ubf8npxtm9&dl=1
