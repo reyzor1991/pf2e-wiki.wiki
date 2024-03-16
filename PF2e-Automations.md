@@ -1,4 +1,4 @@
-### Module for automate action/feats/spells.
+# Module for automate action/feats/spells.
 
 Apply effect/condition automatically, when fail saving throw/crit specialization/cast spell.
 
