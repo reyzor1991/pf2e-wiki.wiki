@@ -1,2 +1,19 @@
 # Avoid Notice
 https://github.com/reyzor1991/pf2e-wiki/assets/6688366/44e55bb8-d9f8-4814-a4e8-db791a841fe2
+
+# Flat checks
+
+# Decrease frequency
+Decrease Frequency of Action/Spell/Feat
+
+# Blind roll
+All skill checks as blind roll
+
+# Stealth Roll as Initiative
+Use last Stealth Roll as initiative
+
+# Ping Message
+Add ping button to all chat cards
+
+# Delete exploration
+ Delete exploration activities when combat start
