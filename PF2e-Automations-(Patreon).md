@@ -19,3 +19,827 @@ Hooks.on('ready', function () {
     }
 });
 ```
+
+### List of features:
+- Aberrant Form
+- Aberrant Whispers
+- Aberrant Whispers (Immunity)
+- Absorb Memories
+- Accelerating Touch
+- Accept Echo
+- Acknowledge Fan
+- Activate Defenses
+- Adapt Self
+- Adaptive Ablation
+- Adaptive Strike
+- Aerial Form
+- Agile Feet
+- Agonizing Cries Immunity
+- Agonizing Despair
+- Aid
+- Alchemical Crossbow
+- Alchemical Strike
+- Aldori Parry
+- Alien Presence Immunity
+- Allegro
+- Allergen Aura Immunity
+- Alluring Scent Immunity
+- Anadi Venom
+- Ancestral Form
+- Ancestral Journey
+- Ancestral Response
+- Ancestral Touch
+- Angel Form
+- Angelic Halo
+- Angelic Wings
+- Animal Feature
+- Animal Feature (Heightened)
+- Animal Form
+- Animus Mine
+- Anoint Ally
+- Ant Haul
+- Anticipate Peril
+- Antidote (Greater)
+- Antidote (Lesser)
+- Antidote (Major)
+- Antidote (Moderate)
+- Antiplague (Greater)
+- Antiplague (Lesser)
+- Antiplague (Major)
+- Antiplague (Moderate)
+- Apex Companion
+- Appetizing Aroma Immunity
+- Applereed Mutagen Greater
+- Applereed Mutagen Lesser
+- Applereed Mutagen Moderate
+- Apricot Of Bestial Might
+- Aqueous Blast
+- Arcane Cascade
+- Arcane Countermeasure
+- Arcane Propulsion
+- Armor of Bones
+- Aromatic Lure
+- Artificer's Command
+- Ash Cloud
+- Ashen Wind
+- Assimilate Lava
+- Athletic Rush
+- Augment Summoning / Fortify Summoning
+- Aura Of Command
+- Aura of Angry Crystals Immunity
+- Aura of Blinding Light Immunity
+- Aura of Charm Immunity
+- Aura of Doom Immunity
+- Aura of Forgetfulness Immunity
+- Aura of Peace Immunity
+- Aura of Protection Immunity
+- Aura of Sobs Immunity
+- Aura of Whispers Immunity
+- Avenge In Glory
+- Avoid Notice
+- Baleful Glare Immunity
+- Bane
+- Barbed Net
+- Battle Cry
+- Battle Medicine
+- Battlefield Persistence
+- Battlemage's Apotheosis
+- Become Shadow
+- Befuddle
+- Bend Time
+- Bestial Mutagen Greater
+- Bestial Mutagen Lesser
+- Bestial Mutagen Major
+- Bestial Mutagen Moderate
+- Blade Ally
+- Blade Barrage
+- Bless
+- Blessing Of Defiance
+- Blight Immunity
+- Blinding Aura Immunity
+- Blinding Halo Immunity
+- Blindness
+- Blindness (CriticalFailure)
+- Blink/Flicker
+- Blizzard Evasion
+- Blood Frenzy
+- Blood Fury
+- Blood Magic
+- Blood Soak
+- Blood Ward
+- Bloodthirsty Rune
+- Bloom Regeneration
+- Blur
+- Bodyguard's Defense
+- Bon Mot
+- Bond In Light
+- Bone Spikes
+- Bone Swarm
+- Boost Eidolon
+- Bottle The Storm
+- Bottled Lightning
+- Boulder Seed (Critical Hit)
+- Braggart Exemplary Finisher
+- Brawling Critical Specialization
+- Breath of Silt Immunity
+- Breath of the Bog Immunity
+- Brilliant
+- Briny Bolt
+- Brutal Rally
+- Buckler Dance
+- Bullet Dancer Stance
+- Bullhorn
+- Bully The Departed
+- Bully's Rage
+- Bullying Bluster Immunity
+- Calculate Threats
+- Call Upon the Brightness
+- Calming Presence Immunity
+- Cat Nap
+- Catfolk Dance
+- Catharsis
+- Caustic Belch
+- Celestial Brand
+- Ceremony Of Protection
+- Change Shape Beastkin
+- Channel Elements
+- Channel The Godmind
+- Chattering Teeth Immunity
+- Choker Arm Mutagen Greater
+- Choker Arm Mutagen Lesser
+- Choker Arm Mutagen Major
+- Choker Arm Mutagen Moderate
+- Chromatic Armor
+- Cinder Gaze
+- Clan's Edge
+- Clawsong
+- Clue In
+- Cobra Stance
+- Cognitive Mutagen Greater
+- Cognitive Mutagen Lesser
+- Cognitive Mutagen Major
+- Cognitive Mutagen Moderate
+- Combat Grab
+- Commanding Presence Immunity
+- Competitive Edge
+- Concussive Damage
+- Conduct Energy
+- Conductive Weapon
+- Consolidated Overlay Panopticon
+- Consult The Stars
+- Core Cannon
+- Cosmic Form
+- Countless Eyes
+- Cover Tracks
+- Crane Stance
+- Crawl
+- Crimson Shroud
+- Critical Debilitation
+- Critical Specialization Roll Saving Throw
+- Critical Specialization axe
+- Critical Specialization bow
+- Critical Specialization spear
+- Critical Specialization sword
+- Crushing Rune
+- Cunning Fervor
+- Curtain of Calm Immunity
+- Cut From The Air
+- Cute But Deadly Immunity
+- Daemon Form
+- Daily Obedience
+- Dancing Shield
+- Darkened Sight
+- Darkvision
+- Darkvision (Heightened 3)
+- Darkvision (Heightened 5)
+- Daydream Trance
+- Daze
+- Deadweight Mutagen Greater
+- Deadweight Mutagen Lesser
+- Deadweight Mutagen Major
+- Deadweight Mutagen Moderate
+- Deafness
+- Deafness (Immunity)
+- Death Stench Immunity
+- Death Ward
+- Debilitating Strike
+- Deepest Fear Immunity
+- Defend
+- Defensive Instincts
+- Defensive Recovery
+- Deific Conduit
+- Delete Effects After Damage
+- Delete Effects After Roll
+- Delete Feint Effects
+- Delete Intimidation Strike
+- Delete Shield Effect
+- Demon Form
+- Demoralize
+- Desert Wind
+- Desiccation Aura Immunity
+- Despair Immunity
+- Destabilizing Field Immunity
+- Destined Kill
+- Detect Magic
+- Devil Form
+- Devise A Stratagem - Didactic Strike
+- Devise a Stratagem
+- Diabolic Edict
+- Die Another Day
+- Dinosaur Form
+- Dirge of Doom
+- Disarm
+- Disarming Stance
+- Discern Secrets
+- Disorienting Faces Immunity
+- Disrupting Rune
+- Disrupting Strikes
+- Disrupting Weapons / Infuse Vitality
+- Disruptive Stance
+- Divine Aegis
+- Divine Strategy
+- Divine Wrath
+- Dragon Claws
+- Dragon Form
+- Dragon Stance
+- Dragon's Rage Wings
+- Dragonslayer Oath (Liberator)
+- Draining Presence Immunity
+- Drakeheart Mutagen Greater
+- Drakeheart Mutagen Lesser
+- Drakeheart Mutagen Major
+- Drakeheart Mutagen Moderate
+- Dread Ampoule (Greater)
+- Dread Ampoule (Lesser)
+- Dread Ampoule (Major)
+- Dread Ampoule (Moderate)
+- Dread Aura
+- Dread Flickering Immunity
+- Drop Prone
+- Dualborn
+- Dueling Dance (Fighter)
+- Dueling Dance (Swashbuckler)
+- Dueling Parry (Fighter)
+- Dueling Parry (Swashbuckler)
+- Dueling Parry Fighter
+- Dueling Parry Swashbuckler
+- Duelist's Challenge
+- Eagle Eye Elixir (Greater)
+- Eagle Eye Elixir (Lesser)
+- Eagle Eye Elixir (Major)
+- Eagle Eye Elixir (Moderate)
+- Eat Fire
+- Ecstatic Hunger Immunity
+- Effect Hag Blood Magic
+- Element Embodied
+- Elemental Absorption
+- Elemental Assault
+- Elemental Fervor (Damage)
+- Elemental Fervor (Ghost Touch)
+- Elemental Fervor (Resistance)
+- Elemental Fervor (Saves)
+- Elemental Form
+- Elemental Gift
+- Elemental Motion
+- Elementalist Dedication
+- Elephant Form
+- Elixir of Life (Greater)
+- Elixir of Life (Lesser)
+- Elixir of Life (Major)
+- Elixir of Life (Minor)
+- Elixir of Life (Moderate)
+- Emblazon Armament
+- Embrace The Pit
+- Endure
+- Enduring Might
+- Energize Wings
+- Energy Absorption
+- Energy Aegis
+- Energy Mutagen Greater
+- Energy Mutagen Lesser
+- Energy Mutagen Major
+- Energy Mutagen Moderate
+- Energy Shot
+- Enforce Oath
+- Enlarge
+- Enlarge (Heightened 4)
+- Enlarge (Heightened 6)
+- Entity's Resurgence
+- Entropic Wheel
+- Envenom Companion
+- Envenom Fangs
+- Escape
+- Esoteric Oath (Liberator)
+- Euphoric Renewal
+- Everstand Stance
+- Evil Eye
+- Evolution Surge
+- Excommunication
+- Extract Poison
+- Eye Of The Arclords
+- Eye of the Arclords
+- Face In The Crowd
+- Fade Into Daydreams
+- False Authority Immunity
+- False Life
+- Familiar of Balanced Luck
+- Familiar of Flowing Script
+- Familiar of Freezing Rime
+- Familiar of Keen Senses
+- Familiar of Restored Spirit
+- Fane's Fourberie
+- Fascination of Flame Immunity
+- Favorable Winds
+- Fear
+- Fear the Sun
+- Fearsome Rune
+- Feint
+- Fencer Exemplary Finisher
+- Ferrous Form
+- Fey Form
+- Fiendish Wings
+- Fiendsbane Oath (Liberator)
+- Fiery Body
+- Fiery Body (9th Level)
+- Fire Shield
+- Firearm Critical Specialization
+- Flail Critical Specialization
+- Flame Barrier
+- Flame Dancer
+- Flame Wisp
+- Flashy Disappearance
+- Fleet Step
+- Fly
+- Follow The Expert
+- Forbidding Ward
+- Foresight
+- Forever Furious
+- Fortify Shield
+- Fortissimo Composition
+- Frightful Presence
+- Frightful Presence Immunity
+- Frost Rune
+- Frost Vial (Greater)
+- Frost Vial (Lesser)
+- Frost Vial (Major)
+- Frost Vial (Moderate)
+- Frostbite
+- Frostbite Amped
+- Fulminating Shot
+- Furious Anatomy
+- Furnace Form
+- Gathering Moss
+- Gentle Facade Immunity
+- Geologic Attunement
+- Ghost Charge (Enfeebled 2)
+- Ghost Charge (Enfeebled)
+- Ghost Strike
+- Ghost Wrangler
+- Ghostbane Fulu
+- Ghostly Shift
+- Ghostly Weapon
+- Ghosts in the Storm
+- Giant's Lunge
+- Giant's Stature
+- Gibbering Immunity
+- Glass Form
+- Glass Shield
+- Glimpse Weakness
+- Glue Bomb (Critical Hit)
+- Glue Bomb (Greater)
+- Glue Bomb (Lesser)
+- Glue Bomb (Major)
+- Glue Bomb (Moderate)
+- Gluttons Jaw
+- Gorilla Stance
+- Gory Finish
+- Grab
+- Graceful Poise
+- Grapple
+- Gravity Weapon
+- Gray Shadow
+- Great Despair Immunity
+- Greater Thundering Rune
+- Grieving Aura Immunity
+- Guardian's Deflection (Fighter)
+- Guardian's Deflection (Swashbuckler)
+- Guardian's Embrace
+- Guidance
+- Guided Introspection
+- Guided Skill
+- Guided by the Stars
+- Hallucinatory Scale Dust Immunity
+- Hammer Critical Specialization
+- Harden Flesh
+- Harrow The Fiend
+- Harrower Dedication
+- Haste
+- Haste (Heightened)
+- Healer's Blessing
+- Heaven's Thunder
+- Heavy Aura Immunity
+- Heraldic Statue
+- Heroic Recovery
+- Heroism
+- Hidden Mind
+- Hunt Prey
+- Hustle
+- Hydraulic Deflection
+- Hymn Of Healing
+- Ill Omen
+- Ill Omen Immunity
+- Illusory Disguise
+- Illusory Shroud
+- Impassable Wall Stance
+- Impose Order (Psychic)
+- Impose Order Psy
+- Infectious Enthusiasm
+- Ink Spray inkSpray
+- Inscrutable Mask
+- Insect Form
+- Inside Ropes (3rd level)
+- Inspire Courage / Courageous Anthem
+- Inspire Defense / Rallying Anthem
+- Instant Armor
+- Intimidating Strike
+- Investigate
+- Iron Gut
+- Iron Gut (3rd Level)
+- Ironblood
+- Ironblood Stance
+- Jellyfish Stance
+- Jinx
+- Juggernaut Mutagen Greater
+- Juggernaut Mutagen Lesser
+- Juggernaut Mutagen Major
+- Juggernaut Mutagen Moderate
+- Juvenile Companion
+- Juvenile Flight
+- Ki Form
+- Ki Rush
+- Ki Strike
+- Kip Up
+- Known Weaknesses
+- Lashunta's Life Bubble
+- Lashunta's Life Bubble (Heightened 6th)
+- Lashunta's Life Bubble (Heightened 8th)
+- Laughing Fit
+- Lay on Hands
+- Lay on Hands (Vs. Undead)
+- Levitate
+- Liberating Step
+- Lichen's Tenacity
+- Life Boost
+- Life Connection
+- Life Giving Form
+- Life Giving Magic
+- Life-Giving Magic
+- Lifelink Surge
+- Light
+- Light Aura Immunity
+- Lingering Composition
+- Lingering Fury
+- Litany Of Depravity
+- Litany Of Righteousness
+- Loathsome Stench Immunity
+- Lucky Number
+- Luminous Lure Immunity
+- Lunging Stance
+- Maddening Cacophony Immunity
+- Magic Hide
+- Magic Stone
+- Magic's Vessel
+- Magic-Warping Aura Immunity
+- Maiden's Mending
+- Malevolent Mishaps Immunity
+- Malignant Sustenance
+- Malodorous Smoke Immunity
+- Marshal Dedication
+- Martial Performance martialPerformance
+- Masked Intentions Immunity
+- Masquerade of Seasons Stance
+- Master Strike
+- Menacing Guardian Immunity
+- Metal Carapace
+- Metallic Skin
+- Miasma Immunity
+- Miasma of Pollution Immunity
+- Mimic Undead
+- Mind Blank
+- Mindfog Aura Immunity
+- Mirror Image
+- Mobile Shot Stance
+- Mocking Laughter Immunity
+- Monastic Archer Stance
+- Monster Warden
+- Monstrosity Form
+- Moon Frenzy
+- Mountain Resilience
+- Mountain Stance
+- Mountain Stronghold
+- Multishot Stance
+- Musical Accompaniment
+- Musk Immunity
+- Mutate Weapon
+- Mystic Armor
+- Nanite Surge
+- Nature Incarnate
+- Necromancer's Generosity
+- Necrotic Bomb (Greater)
+- Necrotic Bomb (Lesser)
+- Necrotic Bomb (Major)
+- Necrotic Bomb (Moderate)
+- Necrotic Runoff Immunity
+- Never Mind
+- Noxious Scent Immunity
+- Nudge Fate
+- Nudge The Odds
+- Numbing Tonic (Greater)
+- Numbing Tonic (Lesser)
+- Numbing Tonic (Major)
+- Numbing Tonic (Minor)
+- Numbing Tonic (Moderate)
+- Numbing Tonic (True)
+- Nymphs Token
+- Oaken Resilience
+- Object Memory
+- Odor of Rot Immunity
+- Ominous Footsteps Immunity
+- One With The Land
+- Ooze Form
+- Orchard's Endurance
+- Organsight
+- Overdrive
+- Overpowering Fervor
+- Pacifying Aura Immunity
+- Pained Muttering Immunity
+- Painful Vibrations
+- Panache (Bon Mot)
+- Panache (Create a Diversion)
+- Panache (Demoralize)
+- Panache (Feint)
+- Panache (Grapple)
+- Panache (Perform)
+- Panache (Shove)
+- Panache (Trip)
+- Panache (Tumble Through)
+- Paragon's Guard
+- Paralyze
+- Paralyzed
+- Peaceful Aura Immunity
+- Peafowl Stance
+- Penumbral Disguise
+- Perfume Aura Immunity
+- Pest Form
+- Phase Familiar
+- Phoenix Ward
+- Physical Boost
+- Pistol Twirl
+- Plant Form
+- Pocket Library
+- Point Blank Shot
+- Point-Blank Shot
+- Poison Weapon
+- Powder Punch Stance
+- Powerful Stench Immunity
+- Practice Makes Perfect
+- Prayer-Touched Weapon
+- Precious Arrow
+- Predatory Aura Immunity
+- Predictable
+- Prevailing Position
+- Primal Summons
+- Prismatic Armor
+- Prismatic Shield
+- Prone When Critical Fails Acrobatic Skill
+- Propulsive Leap
+- Protect Companion
+- Protection
+- Protective Ward
+- Protector's Sphere
+- Psi Strikes
+- Psychic Rapport
+- Psychogenic Secretions Immunity
+- Pungent Aura Immunity
+- Putrid Stench Immunity
+- Quicksilver Mutagen Greater
+- Quicksilver Mutagen Lesser
+- Quicksilver Mutagen Major
+- Quicksilver Mutagen Moderate
+- Radiant Circuitry
+- Radiant Infusion
+- Rage
+- Rain of Embers Stance
+- Raise a Tome
+- Rapid Adaptation
+- Reactive Shield
+- Read The Air
+- Recall Under Pressure
+- Reckless Abandon (Barbarian)
+- Reckless Abandon (Goblin)
+- Reflective Ripple Stance
+- Regenerate
+- Reinforce Eidolon
+- Renewed Vigor
+- Repair Module
+- Repeat A Spell
+- Repel Metal
+- Replenishment Of War
+- Resist Energy
+- Resist Energy (Heightened 4)
+- Resist Energy (Heightened 7)
+- Retributive Strike
+- Return The Favor
+- Ricochet Stance (Fighter)
+- Ricochet Stance Fighter
+- Ricochet Stance Rogue
+- Righteous Might
+- Ripping Gaze Immunity
+- Root Magic
+- Rooting Rune
+- Rose’s Tranquility
+- Rotting Stench Immunity
+- Rough Terrain Stance
+- Rousing Splash
+- Rousing Splash (Immunity)
+- Runic Body
+- Runic Weapon
+- Safeguard Secret
+- Sand Form
+- Saoc Astrology
+- Scarecrow's Leer Immunity
+- Scintillating Aura Immunity
+- Scout
+- Screaming Skull
+- Scrutinizing Presence Immunity
+- Sea Glass Guardians
+- Search
+- See the Unseen
+- See the Unseen (Heightened)
+- Seedpod
+- Self Effect Messages
+- Selfish Shield
+- Serene Mutagen Greater
+- Serene Mutagen Lesser
+- Serene Mutagen Major
+- Serene Mutagen Moderate
+- Serrate
+- Shadow Sight
+- Shared Prey
+- Shattershields
+- Shatterstone
+- Sheathed in Light
+- Shed Tail
+- Shield
+- Shield Warden
+- Shifting Form
+- Shillelagh
+- Shining Oath (Liberator)
+- Shooting Stars Stance
+- Shrink
+- Sibilant Whispers Immunity
+- Silence
+- Silversheen
+- Silvertongue Mutagen Greater
+- Silvertongue Mutagen Lesser
+- Silvertongue Mutagen Major
+- Silvertongue Mutagen Moderate
+- Six Pillars Stance
+- Skunk Bomb
+- Sky and Heaven Stance
+- Sling Critical Specialization
+- Smite Evil
+- Smoke Immunity
+- Smoldering Haze Immunity
+- Smoldering Stench Immunity
+- Sniping Duo Dedication
+- Soaring Flight
+- Song of Strength
+- Soothe
+- Soothing Words
+- Sorcerer Bloodlines
+- Sorcerous Sweets Candy
+- Sorcerous Sweets sorcerousSweets
+- Speaking Sky
+- Spider Climb/Gecko Grip
+- Spike Skin
+- Spin Tale
+- Spirit Empathy
+- Stabilize
+- Stand
+- Starlight Armor
+- Stench Immunity
+- Stinky Sweat Immunity
+- Stoke The Heart
+- Stoked Flame Stance
+- Stone Body
+- Stone Body Mutagen Greater
+- Stone Body Mutagen Lesser
+- Stone Body Mutagen Moderate
+- Stoney Deflection
+- Stormbreaker Fulu
+- Stormwind Flight
+- Striking Retribution
+- Stumbling Stance
+- Stupefy
+- Subsist
+- Summoners Visage
+- Swarm Form
+- Sweet Dream
+- Tail Toxin
+- Tailwind
+- Take Root
+- Tamper
+- Tangled Forest Stance
+- Tanglefoot Bag (Critical Hit)
+- Tanglefoot Bag (Greater)
+- Tanglefoot Bag (Lesser)
+- Tanglefoot Bag (Major)
+- Tanglefoot Bag (Moderate)
+- Tempest Cloak
+- Tempest Form
+- Tempt Fate
+- Tenacious Stance
+- Terrifying Gaze Immunity
+- Terrorspores Immunity
+- The Oscillating Wave
+- Thermal Nimbus
+- Thermal Remedy
+- Thermal Stasis
+- Thicket Of Knives
+- Thundering Dominance
+- Thundering Rune
+- Thunderstone
+- Tidal Shield
+- Tiger Stance
+- Titanic Rage
+- Toggle First Attack
+- Toggle Gravity Weapon
+- Touch Of Corruption
+- Touch Of The Moon
+- Towering Presence
+- Track
+- Translocate
+- Travelers Transit
+- Treat Disease
+- Treat Wounds
+- Tremor
+- Tremorsense
+- Trip
+- Triple Time
+- True Strike / Sure Strike
+- Trueshape Bomb
+- Tumble Behind Rogue
+- Tunnel Wall
+- Turn Of Fate
+- Twinned Defense (Fighter)
+- Twinned Defense (Swashbuckler)
+- Twinned Defense Fighter
+- Twinned Defense Swashbuckler
+- Tympanic Heartbeat Immunity
+- Unblinking Flame Aura
+- Unblinking Flame Ignition
+- Unbreaking Wave Vapor
+- Unfathomable Infinity Immunity
+- Unleash Psyche
+- Unluck Aura Immunity
+- Unnerving Presence Immunity
+- Unrest Aura Immunity
+- Untamed Form
+- Untwisting Iron Augmentation
+- Untwisting Iron Pillar
+- Unusual Anatomy
+- Ursine Avenger Form
+- Utter Despair Immunity
+- Vapor Form
+- Victorious Vigor
+- Vision Of Weakness
+- Vital Beacon
+- Vital Luminance
+- Vitality Manipulating Stance
+- Vitality-Manipulating Stance
+- Vivacious Bravado
+- Volatile Rage
+- Walking the Cardinal Paths
+- War Blood Mutagen Greater
+- War Blood Mutagen Lesser
+- War Blood Mutagen Major
+- War Blood Mutagen Moderate
+- Wardens Boon
+- Wash Your Luck
+- Watchful Gaze
+- Water Pressure Immunity
+- Weapon Infusion
+- Weapon Runes
+- Weapon Surge
+- Weeping Aura Immunity
+- Whirling Blade Stance
+- Whirlwind Stance
+- Wild Morph
+- Wind Jump
+- Wings Of Air
+- Wolf Jaws
+- Wolf Stance
+- Wooden Fists
+- World-Shaking Throw
+- Zealous Conviction
