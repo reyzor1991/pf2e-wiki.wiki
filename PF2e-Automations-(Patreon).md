@@ -843,3 +843,6 @@ Hooks.on('ready', function () {
 - Wooden Fists
 - World-Shaking Throw
 - Zealous Conviction
+- Additional Attack Effects - Grab
+- Additional Attack Effects - Improved Grab
+- Grapple weapon trait
