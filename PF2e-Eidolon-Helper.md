@@ -32,6 +32,12 @@ Restore HP when Rest For The Night
 https://github.com/reyzor1991/foundry-vtt-pf2e-action-support/assets/6688366/b4be339a-7c83-4bde-a2e4-a5650252e1af
 
 
+# Runes:
+
+
+https://github.com/reyzor1991/pf2e-wiki/assets/6688366/0b3df2d6-b70d-4f81-8a07-60832c8f7152
+
+
 
 
 
