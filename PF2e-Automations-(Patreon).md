@@ -9,6 +9,12 @@ When module was installed, need to press Sync Rules button to apply new rules to
 <img width="998" alt="Screenshot 2024-03-12 at 17 30 10" src="https://github.com/reyzor1991/pf2e-automations/assets/6688366/a1fddfe5-0d2c-4b87-9f24-d6353f335fdc">
 
 
+
+https://github.com/reyzor1991/pf2e-wiki/assets/6688366/ecf98ff9-9c70-4b6e-89a2-9fa433a6162f
+
+
+
+
 Example how to add own handler
 ```
 Hooks.on('ready', function () {
