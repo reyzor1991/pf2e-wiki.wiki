@@ -1,3 +1,9 @@
+# Fast healing
+
+https://github.com/reyzor1991/pf2e-wiki/assets/6688366/7d1b1a8f-90a0-476b-9953-b4a247815459
+
+
+
 # Avoid Notice
 https://github.com/reyzor1991/pf2e-wiki/assets/6688366/44e55bb8-d9f8-4814-a4e8-db791a841fe2
 
