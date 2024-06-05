@@ -1,3 +1,7 @@
+Module is is abandoned
+
+Difficult Terrain would be part of PF2e in 6v
+
 ETL for v11 cover base features
 
 <img width="585" alt="Screenshot 2023-12-13 at 22 28 23" src="https://github.com/reyzor1991/pf2e-wiki/assets/6688366/3b1bc01f-a230-4cd0-9bb6-e240d648470d">
