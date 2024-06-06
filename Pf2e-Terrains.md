@@ -1,5 +1,19 @@
+# Uneven Ground
+
+Roll balance in Area
 
 https://github.com/reyzor1991/pf2e-wiki/assets/6688366/9aee38c6-c0a3-4814-89ea-38eea65a5624
 
 
+# Hazardous Terrain
+
+
+https://github.com/reyzor1991/pf2e-wiki/assets/6688366/d4c64ee0-00e1-4eaa-85ef-a2d93eaa76f9
+
+
+
+# Attack Area
+
+
+https://github.com/reyzor1991/pf2e-wiki/assets/6688366/0f82534e-1cfa-4364-8f5e-cd332455c403
 
