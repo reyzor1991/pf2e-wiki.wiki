@@ -841,7 +841,7 @@ Hooks.on('ready', function () {
 - Weeping Aura Immunity
 - Whirling Blade Stance
 - Whirlwind Stance
-- Wild Morph
+
 - Wind Jump
 - Wings Of Air
 - Wolf Jaws
@@ -852,3 +852,14 @@ Hooks.on('ready', function () {
 - Additional Attack Effects - Grab
 - Additional Attack Effects - Improved Grab
 - Grapple weapon trait
+- Hardwood Armor
+- Stunning Fist
+- Unfettered Movement
+- Channeling Block
+- Synesthesia
+- Smite Good
+- Fresh Produce
+- Earth Impulse Junction
+- Spiral Sworn
+- Deity's Protection
+
