@@ -34,6 +34,8 @@ https://github.com/reyzor1991/foundry-vtt-pf2e-action-support/assets/6688366/b4b
 
 # Runes:
 
+Check eidolon feats - sometimes feat provide item bonus to ac need to change type to untyped
+
 
 https://github.com/reyzor1991/pf2e-wiki/assets/6688366/0b3df2d6-b70d-4f81-8a07-60832c8f7152
 
