@@ -1,5 +1,10 @@
-# Set DC of sickened
-<img width="536" alt="image" src="https://github.com/reyzor1991/pf2e-wiki/assets/6688366/ed043b5e-0d9e-4202-aada-af520a3a924c">
+# Set DC of condition
+<img width="547" alt="image" src="https://github.com/reyzor1991/pf2e-wiki/assets/6688366/3bf86ad1-bf1c-4fc6-9a5e-20b586691475">
+
+
+https://github.com/reyzor1991/pf2e-wiki/assets/6688366/35954fce-202a-422f-9f7e-8504eef1a511
+
+
 
 
 # Fast healing
