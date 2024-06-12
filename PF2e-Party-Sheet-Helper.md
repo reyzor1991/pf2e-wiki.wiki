@@ -32,6 +32,11 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/45dc1fcc-3d75-4b54-be67-9
 
 
 
+https://github.com/reyzor1991/pf2e-wiki/assets/6688366/382a5958-10d2-443a-93c4-03f8165554ec
+
+
+
+
 # Show Actor Effects
 <img width="723" alt="Screenshot 2023-10-24 at 19 29 18" src="https://github.com/reyzor1991/pf2e-wiki/assets/6688366/3b199b2a-17c5-486c-ac3c-33bace168881">
 
