@@ -5,16 +5,11 @@
 https://github.com/reyzor1991/pf2e-wiki/assets/6688366/8d7dfd45-782a-4fce-9785-f6f55791a087
 
 
-
-
-
 # Set DC of condition
 <img width="547" alt="image" src="https://github.com/reyzor1991/pf2e-wiki/assets/6688366/3bf86ad1-bf1c-4fc6-9a5e-20b586691475">
 
 
 https://github.com/reyzor1991/pf2e-wiki/assets/6688366/35954fce-202a-422f-9f7e-8504eef1a511
-
-
 
 
 # Fast healing
@@ -42,3 +37,8 @@ Add ping button to all chat cards
 
 # Delete exploration
  Delete exploration activities when combat start
+
+# Show Effect Relationship
+<img width="438" alt="image11" src="https://github.com/reyzor1991/pf2e-wiki/assets/6688366/0ed87bed-0e10-43a4-b4df-a4d1688a4d03">
+
+<img width="645" alt="image22" src="https://github.com/reyzor1991/pf2e-wiki/assets/6688366/465ced1b-b86e-4d18-b8dc-f5c771b37482">
