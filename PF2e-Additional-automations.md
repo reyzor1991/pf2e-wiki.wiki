@@ -42,3 +42,6 @@ Add ping button to all chat cards
 <img width="438" alt="image11" src="https://github.com/reyzor1991/pf2e-wiki/assets/6688366/0ed87bed-0e10-43a4-b4df-a4d1688a4d03">
 
 <img width="645" alt="image22" src="https://github.com/reyzor1991/pf2e-wiki/assets/6688366/465ced1b-b86e-4d18-b8dc-f5c771b37482">
+
+# Open NPC Sheet during encounter
+Open NPC Sheet when its turn happens and close when ends
