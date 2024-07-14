@@ -18,5 +18,8 @@ After:
 <img width="683" alt="image" src="https://github.com/user-attachments/assets/36fed799-0e53-44d8-9ca8-f69cca35b543">
 
 # Action description
-<img width="571" alt="image11222" src="https://github.com/user-attachments/assets/ad58cab9-0a28-4c9f-9da4-a6bb4db2a1e0">
+
+<img width="620" alt="image1122" src="https://github.com/user-attachments/assets/dd2bb5e5-ccfb-4a95-9b4a-90ee00a526f0">
+
+
 
