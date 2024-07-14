@@ -10,25 +10,10 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/34de0215-c41d-40de-b77f-5
 https://github.com/reyzor1991/pf2e-wiki/assets/6688366/17acf022-1b5b-403d-895c-39a04b92d515
 
 
+# Form Up
 
-# Changelog
+<img width="310" alt="Screenshot 2024-07-14 at 08 41 08" src="https://github.com/user-attachments/assets/9c4441ee-7c64-49e2-afea-1ba83910c9f3">
 
-Version 0.0.6
-- Change logic of macro - possibility to add up to 16 tokens
-- Button on panel create 16 tokens
 
-Version 0.0.5
-- Use correct scene
+https://github.com/user-attachments/assets/bc677993-a98e-4cb9-adff-a3aea563b0fe
 
- Version 0.0.4
-- Add check for existing token
-
-Version 0.0.3
-- Add check to avoid deleting troop token from combat tracker
-
-Version 0.0.2
-- Add case when were added massive damage to decrease to 1/3
-
-Version 0.0.1
-- Create troop macro
-- Form up troop macro
