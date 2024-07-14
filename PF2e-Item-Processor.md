@@ -3,8 +3,8 @@ Module handles:
 * attacks vs broken armor
 * shadow rune
 * handling adding materials to armor/weapon
-* Add rune description to armor/weapon description
-
+* Add rune description to armor/weapon description (setting)
+* Add item description to action description (setting)
 
 
 
@@ -16,3 +16,7 @@ Before:
 After:
 
 <img width="683" alt="image" src="https://github.com/user-attachments/assets/36fed799-0e53-44d8-9ca8-f69cca35b543">
+
+# Action description
+<img width="571" alt="image11222" src="https://github.com/user-attachments/assets/ad58cab9-0a28-4c9f-9da4-a6bb4db2a1e0">
+
