@@ -78,3 +78,8 @@ Points of result
 
 
 <img width="718" alt="Screenshot 2024-01-10 at 12 41 42" src="https://github.com/reyzor1991/pf2e-wiki/assets/6688366/ffd29ff1-60e6-45a2-b2bb-6009f4872e28">
+
+
+# Afflictions
+<img width="1333" alt="351043611-c722a096-e192-4c86-9540-de9d14555d95" src="https://github.com/user-attachments/assets/6db2fd95-9de3-4bff-8184-ab5058f614c5">
+
