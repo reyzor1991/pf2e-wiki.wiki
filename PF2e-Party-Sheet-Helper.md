@@ -43,7 +43,7 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/382a5958-10d2-443a-93c4-0
 # Food/Water Tracker
 <img width="195" alt="Screenshot 2023-10-24 at 19 30 20" src="https://github.com/reyzor1991/pf2e-wiki/assets/6688366/93cad6e3-132d-4927-9aca-c849e820e619">
 
-# Party Sharing
+# Party Sharing (works in v12)
 
 https://github.com/reyzor1991/pf2e-wiki/assets/6688366/c89e9243-b928-4a74-ac65-ac631174817d
 
