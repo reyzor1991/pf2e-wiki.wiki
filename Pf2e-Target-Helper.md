@@ -6,7 +6,11 @@ click — add targets
 
 Shift+db-click — delete target
 
-<img width="288" alt="Screenshot 2023-12-04 at 09 57 13" src="https://github.com/reyzor1991/pf2e-wiki/assets/6688366/990bbd74-e0cb-49f9-9ca5-525180840eda">
+Thank you Liquid-Sonic
+
+https://github.com/user-attachments/assets/f59e131c-4fae-429f-b28d-409f3287a5b3
+
+
 
 https://github.com/reyzor1991/pf2e-wiki/assets/6688366/6b119068-544f-4cbc-a85b-707bc6665627
 
