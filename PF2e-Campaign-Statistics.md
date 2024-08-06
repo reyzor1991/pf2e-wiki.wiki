@@ -1,8 +1,9 @@
 Module for saving encounter statistics
 
-- statistic is saved when encounter ends
+- statistic is saved when encounter starts and any changes happens during encounter
 - statistic is saved to Journal
 - each encounter has own page
+- non combat actions are saved to separated page
 
 <img width="1206" alt="image" src="https://github.com/user-attachments/assets/c5339c83-1b16-4650-bb96-39f3b8949e5f">
 
