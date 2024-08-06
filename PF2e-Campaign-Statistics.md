@@ -20,3 +20,8 @@ Module for saving encounter statistics
 
 
 <img width="606" alt="Screenshot 2024-07-30 at 09 59 08" src="https://github.com/user-attachments/assets/3d76168b-3546-40a5-a4a7-ec76ca8743f3">
+
+
+
+<img width="636" alt="image" src="https://github.com/user-attachments/assets/524d5fa5-8667-4cf7-b107-37e906ca3d3d">
+
