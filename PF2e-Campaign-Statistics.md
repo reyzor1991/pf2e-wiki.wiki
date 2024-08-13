@@ -25,3 +25,6 @@ Module for saving encounter statistics
 
 <img width="636" alt="image" src="https://github.com/user-attachments/assets/524d5fa5-8667-4cf7-b107-37e906ca3d3d">
 
+
+
+<img width="946" alt="image" src="https://github.com/user-attachments/assets/ba15365e-d3a9-48ec-9f89-eda6579bf091">
