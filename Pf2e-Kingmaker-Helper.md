@@ -19,7 +19,13 @@ GM/PC views. PC see only resources with checkbox “Show Camps and Commodities t
 
 <img width="508" alt="image-1111" src="https://github.com/user-attachments/assets/3e1926e8-5b05-4475-87f3-29300646297c">
 
+
 <img width="561" alt="image-2222" src="https://github.com/user-attachments/assets/a878b78a-c5c6-4589-a3b5-2e53324b8430">
+
+
+# Features
+
+<img width="670" alt="image-333" src="https://github.com/user-attachments/assets/8da6c69d-a1e8-4897-8c4e-fba2d73eec89">
 
 
 
