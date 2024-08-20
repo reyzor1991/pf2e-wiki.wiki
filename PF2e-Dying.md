@@ -1,4 +1,4 @@
-Module for handling dying condition and related logic
+Module for handling dying condition and related logic. Auto apply/delete dying/wounded/unconscious conditions
 
 
 Download link
