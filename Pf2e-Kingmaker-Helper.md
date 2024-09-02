@@ -31,4 +31,4 @@ GM/PC views. PC see only resources with checkbox “Show Camps and Commodities t
 
 # Download link
 
-`https://www.dropbox.com/scl/fi/0xptmhlku2xkk51tb3ih9/module.json?rlkey=hk0giwtnw8rr01xu51me5e8zx&st=yjkzl5o4&dl=1`
+`-`
