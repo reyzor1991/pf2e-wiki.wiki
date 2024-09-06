@@ -28,6 +28,15 @@ GM/PC views. PC see only resources with checkbox “Show Camps and Commodities t
 <img width="670" alt="image-333" src="https://github.com/user-attachments/assets/8da6c69d-a1e8-4897-8c4e-fba2d73eec89">
 
 
+# Prepare Campsite
+
+<img width="438" alt="Screenshot 2024-09-06 at 23 13 03" src="https://github.com/user-attachments/assets/5d8b7b7f-6f7c-4d18-8d46-028b6a6fdd45">
+
+<img width="301" alt="Screenshot 2024-09-06 at 23 09 28" src="https://github.com/user-attachments/assets/665f80f6-43d4-4247-9c43-eed525a3aa04">
+
+<img width="433" alt="Screenshot 2024-09-06 at 23 13 19" src="https://github.com/user-attachments/assets/e0f35b2d-301c-4186-93e9-6f9be63a7e63">
+
+
 
 # Download link
 
