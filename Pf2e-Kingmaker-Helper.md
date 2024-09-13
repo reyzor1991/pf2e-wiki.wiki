@@ -10,7 +10,7 @@ Show colored hexes when Hex Controls is active:
 
 # Settings 
 
-<img width="554" alt="image" src="https://github.com/user-attachments/assets/7318581b-413f-4c06-8ae4-8c0f0cd07923">
+<img width="550" alt="image" src="https://github.com/user-attachments/assets/1a69319b-7733-48a1-a175-66e52c54b026">
 
 
 # Resources
