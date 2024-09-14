@@ -1,6 +1,6 @@
 # Colored Hexes
 
-Show colored hexes when Hex Controls is active:
+Show colored hexes (toggled btn) :
 - Reconnoitered as green (default setting)
 - Mapped as blue (default setting)
 
