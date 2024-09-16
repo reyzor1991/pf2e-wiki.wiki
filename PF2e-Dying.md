@@ -14,3 +14,10 @@ Heroic Recovery Macro - Handle https://2e.aonprd.com/Rules.aspx?ID=382
 
 Rotate token when condition is set/unset to actor
 <img width="550" alt="image" src="https://github.com/reyzor1991/pf2e-wiki/assets/6688366/11893df7-5e3a-4efc-ad0d-1645fc634ffe">
+
+# Errors
+
+If you have issue with unconscious layer (status effect) run inc console to delete it and turn off setting
+`_token.actor.effects.find(a=>a.statuses.has('unconscious'))?.delete()`
+
+Contact me via github/discord to avoid this issue in future
