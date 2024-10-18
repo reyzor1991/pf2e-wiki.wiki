@@ -1,9 +1,3 @@
-# Difficult terrain
-
-
-
-https://github.com/user-attachments/assets/01303f71-5a74-4c8f-bd6a-e21629f211a1
-
 
 
 # Uneven Ground
