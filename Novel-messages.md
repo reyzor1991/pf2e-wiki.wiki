@@ -12,3 +12,12 @@ List of emotions:
 * disgust
 
 To post with emotion, need to start message with ```|emotion ``` 
+
+
+
+***
+
+Maximum height of token image (setting)
+- 110 (left, default)     70 right
+
+<img width="726" alt="image111" src="https://github.com/user-attachments/assets/e82a8dff-6b68-4fba-b180-80ee03bcf9da">
