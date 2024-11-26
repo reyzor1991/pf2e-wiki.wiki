@@ -1,3 +1,7 @@
+Small helper for adventure module
+
+
+
 # Colored Hexes
 
 Show colored hexes (toggled btn) :
