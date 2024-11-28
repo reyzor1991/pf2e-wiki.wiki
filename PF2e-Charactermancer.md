@@ -21,3 +21,8 @@ Module for comfortable level up of character
 # Level up character
 
 <img width="990" alt="image" src="https://github.com/user-attachments/assets/61331b6c-6eba-468b-8fe6-08a577c9f4a8">
+
+
+
+# Download link
+https://www.dropbox.com/scl/fi/zvolgc4ja3fg4awqld126/module.json?rlkey=fc8n95mut697nv37cpd7uleon&st=5ccsibq1&dl=1
