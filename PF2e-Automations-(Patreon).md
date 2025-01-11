@@ -31,6 +31,9 @@ Hooks.on('ready', function () {
 <details>
 <summary>Spells list</summary>
 
+* Buzzing Bites
+* Synesthesia
+* Entropic Wheel
 * Darkvision
 * Darkened Sight
 * Tremorsense
@@ -270,6 +273,10 @@ Hooks.on('ready', function () {
 * Detect Magic
 * Primal Summons
 * Moon Frenzy
+* Lingering Composition
+* Fortissimo Composition
+* Extend Boost
+* Reactive Shield
 
 </details>
 
@@ -339,6 +346,8 @@ Hooks.on('ready', function () {
 * Calm
 * Ashen Wind
 * Lay on Hands (Vs. Undead)
+* Bane Save
+* Trueshape
 
 </details>
 
@@ -381,6 +390,13 @@ Hooks.on('ready', function () {
 <details>
   <summary>Skill checks</summary>
 
+* Knockdown
+* Push
+* Escape
+* Grab/Improved Grab/Grapple
+* Demoralize
+* Disarm
+* Feint
 * Subsist
 * Tumble Behind
 * Treat Disease
@@ -397,6 +413,8 @@ Hooks.on('ready', function () {
 * Catfolk Dance
 * Trip
 * Predictable
+* Treat Wounds
+* Battle Medicine
 
 </details>
 
@@ -722,6 +740,52 @@ Hooks.on('ready', function () {
 * Gathering Moss
 * Earth Impulse Junction
 * Fencer Exemplary Finisher
+* Furious Anatomy
+* Sorcerer Bloodlines
+* Hunt Prey
+* Master Strike
+* Self Effect
+* Toggle Gravity Weapon
+* Toggle First Attack
+* Hag Blood Magic
+* Known Weaknesses
+* Delete Shield Effect
+* Critical Specialization
+* Stunning Fist/Stunning Blows
+* Delete Effects After Damage/Roll
+* Delete Feint Effects
+* Stumbling Stance
+* Wardens Boon
+* Shared Prey
+* Caustic Belch
+* The Oscillating Wave
+* Shield Warden
+* Weapon Runes
+* Debilitating Strike
+* Martial Performance
+* Familiar actions
+* Sorcerous Sweets
+* Impose Order Psy
+* Channeling Block
+* Forcible Energy
+* Tamper
+* Roll Initiative actions/feats
+* Conjure Bullet
+* Pinpoint Poisoner
+* Extend Smite
+* Apparition Sense
+* Winter Sleet
+* Dash of Herbs
+* Game Hunter
+* Shields of the Spirit Damage
+* Doubling Rings
+* Red-Gold Mortality
+* Exploration Effects
+* Bag of Devouring
+* Bag of Weasels
+* Refocus
+* Blessing of Defiance
+
 
 </details>
 
