@@ -28,6 +28,21 @@ Hooks.on('ready', function () {
 
 ### List of features:
 
+
+<details>
+  <summary>Attacks</summary>
+
+* Glue Bomb
+* Rooting Rune
+* Braggart Exemplary Finisher
+* Briny Bolt
+* Aqueous Blast
+* Wolf Jaws
+* Decrease Alchemical Crossbow Missed Attacks
+
+</details>
+
+
 <details>
 <summary>Spells list</summary>
 
@@ -348,19 +363,6 @@ Hooks.on('ready', function () {
 * Lay on Hands (Vs. Undead)
 * Bane Save
 * Trueshape
-
-</details>
-
-<details>
-  <summary>Attacks</summary>
-
-* Glue Bomb
-* Rooting Rune
-* Braggart Exemplary Finisher
-* Briny Bolt
-* Aqueous Blast
-* Wolf Jaws
-* Decrease Alchemical Crossbow Missed Attacks
 
 </details>
 
