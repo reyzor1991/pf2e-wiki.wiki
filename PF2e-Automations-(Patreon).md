@@ -29,765 +29,852 @@ Hooks.on('ready', function () {
 ### List of features:
 
 
+
 <details>
   <summary>Attacks</summary>
 
-* Glue Bomb
-* Rooting Rune
+* Aqueous Blast
 * Braggart Exemplary Finisher
 * Briny Bolt
-* Aqueous Blast
-* Wolf Jaws
 * Decrease Alchemical Crossbow Missed Attacks
-
-</details>
-
-
-<details>
-<summary>Spells list</summary>
-
-* Buzzing Bites
-* Synesthesia
-* Entropic Wheel
-* Darkvision
-* Darkened Sight
-* Tremorsense
-* Blessing of Defiance
-* One with the Land
-* Angelic Wings
-* Sacred Form
-* Energy Aegis
-* Unblinking Flame Ignition
-* Flashy Disappearance
-* Qi Rush
-* Thicket of Knives
-* Levitate
-* Shifting Form
-* Organsight
-* Magic Hide
-* Channeling Block
-* Silence
-* Serrate
-* Life-Giving Form
-* Mirror Image
-* Energy Absorption
-* Angel Form
-* Phase Familiar
-* Plant Form
-* Shrink
-* Blood Ward
-* Dragon Form
-* Unusual Anatomy
-* Flicker
-* Hidebound
-* Celestial Brand
-* Dancing Shield
-* Tempt Fate
-* Fire Shield
-* Embrace the Pit
-* Song of Strength
-* Lucky Number
-* Read the Air
-* Physical Boost
-* Lashunta's Life Bubble
-* Gecko Grip
-* Infectious Enthusiasm
-* Tailwind
-* Animal Form
-* Unfettered Movement
-* Resist Energy
-* Shields of the Spirit
-* Untamed Form
-* Phoenix Ward
-* Elephant Form
-* Runic Body
-* Elemental Motion
-* Claws of the Otter
-* Infuse Vitality
-* Musical Accompaniment
-* Chromatic Armor
-* Thermal Remedy
-* Dinosaur Form
-* Death Ward
-* Element Embodied
-* Bless
-* Runic Weapon
-* Stabilize
-* Life Link
-* Forbidding Ward
-* Guided Introspection
-* Touch of the Void
-* Bind Undead
-* Gravity Weapon
-* Anticipate Peril
-* Monstrosity Form
-* Fey Form
-* Albatross Curse
-* Enduring Might
-* Discern Secrets
-* Ghostly Weapon
-* Foresight
-* Malignant Sustenance
-* Light
-* Life Boost
-* Touch of the Moon
-* Elemental Form
-* Cinder Gaze
-* Nudge the Odds
-* Mountain Resilience
-* Share Life
-* Hymn of Healing
-* Ooze Form
-* Dirge of Doom
-* Allegro
-* Adaptive Ablation
-* Tempest Cloak
-* Conductive Weapon
-* Iron Gut
-* Penumbral Disguise
-* Prismatic Shield
-* Aberrant Form
-* Flurry of Claws
-* Euphoric Renewal
-* Speaking Sky
-* Devil Form
-* Unbreaking Wave Vapor
-* Necromancer's Generosity
-* Shillelagh
-* Vital Beacon
-* Aerial Form
-* Healer's Blessing
-* Protector's Sphere
-* Regenerate
-* Pocket Library
-* Extract Poison
-* Flame Dancer
-* Fly
-* Protect Companion
-* Flame Barrier
-* Return the Favor
-* Bane
-* Illusory Disguise
-* Eat Fire
-* Fiery Body
-* Stormwind Flight
-* Life Connection
-* Apex Companion
-* Spiral of Horrors
-* Battlefield Persistence
-* Safeguard Secret
-* Magic's Vessel
-* Thermal Stasis
-* Guidance
-* Agile Feet
-* Rapid Adaptation
-* Nymph's Token
-* Sure Strike
-* Angelic Halo
-* Envenom Companion
-* Endure
-* Warp Step
-* Arcane Countermeasure
-* Glutton's Jaws
-* Glass Form
-* Accelerating Touch
-* Face in the Crowd
-* Untwisting Iron Augmentation
-* Weapon Surge
-* Wash Your Luck
-* Nudge Fate
-* Glimpse Weakness
-* Flame Wisp
-* Sand Form
-* Pest Form
-* Protection
-* Demon Form
-* Bullhorn
-* Ant Haul
-* Blur
-* Qi Form
-* Spirit Sense
-* Protective Ward
-* Evolution Surge
-* Competitive Edge
-* Ancestral Form
-* Hidden Mind
-* Wooden Fists
-* Zealous Conviction
-* Elemental Gift
-* Oaken Resilience
-* Stoke the Heart
-* Sweet Dream
-* Vital Luminance
-* Diabolic Edict
-* Adapt Self
-* Thundering Dominance
-* Daemon Form
-* Take Root
-* Nature Incarnate
-* Courageous Anthem
-* Bottle the Storm
-* Insect Form
-* Traveler's Transit
-* Practice Makes Perfect
-* Animal Feature
-* Heroism
-* Juvenile Companion
-* Ash Form
-* Shield
-* Fleet Step
-* Inner Upheaval
-* Soothing Words
-* Object Memory
-* Illusory Shroud
-* Tailwind 8 hours
-* Mystic Armor
-* Gray Shadow
-* Untamed Shift
-* Soothe
-* Wind Jump
-* Ghostly Shift
-* Lifelink Surge
-* Reinforce Eidolon
-* Prismatic Armor
-* Armor of Bones
-* Cloak of Light
-* Vapor Form
-* Magic Stone
-* Rallying Anthem
-* Enlarge
-* Devouring Dark Form
-* Athletic Rush
-* Divine Infusion From Spell
-* Countless Eyes
-* Glass Shield
-* Cosmic Form
-* Ancestral Memories
-* Summoner's Visage
-* Elemental Absorption
-* Inscrutable Mask
-* Rousing Splash
-* Boost Eidolon
-* Deep Sight
-* Vision of Weakness
-* See the Unseen
-* Untwisting Iron Pillar
-* Tempest Form
-* Clawsong
-* Triple Time
-* Instant Armor
-* Haste
-* Swarm Form
-* Fortify Summoning
-* Translocate
-* Ferrous Form
-* Canopy Crawler
-* Mimic Undead
-* False Vitality
-* Repel Metal
-* Detect Magic
-* Primal Summons
-* Moon Frenzy
-* Lingering Composition
-* Fortissimo Composition
-* Extend Boost
-* Reactive Shield
-
-</details>
-
-<details>
-  <summary>Saving Throws</summary>
-
-* Ill Omen
-* Never Mind
-* Fear Fleeing
-* Phantom Pain
-* Frostbite
-* Skunk Bomb
-* Blood Vendetta
-* Acknowledge Fan
-* World-Shaking Throw
-* Daze
-* Fear the Sun
-* Blindpepper Bomb
-* Ash Cloud
-* Skunk Bomb Blinded
-* Divine Wrath
-* Blasting Stone
-* Brawling Critical Specialization
-* Curse of Boiling Blood
-* Laughing Fit
-* Critical Debilitation
-* Flail Critical Specialization
-* Greater Thundering Rune
-* Agonizing Despair
-* Albatross Curse
-* Frost Rune
-* Blindpepper Bomb Dazzled
-* Divine Decree
-* Fear
-* Shatterstone
-* Blindness
-* Petrify
-* Game Hunter Dedication
-* Stupefy
-* Jinx
-* Dehydrate
-* Aromatic Lure
-* Brilliant
-* Hammer Critical Specialization
-* Blindpepper Bomb Blinded
-* The Desert
-* Stunning Blows
-* Deafness
-* Bestial Curse
-* Ancestral Touch
-* Firearm Critical Specialization
-* Tremor
-* Aberrant Whispers
-* Evil Eye
-* Gory Finish
-* Slow
-* Thundering Rune
-* Painful Vibrations Deafened
-* Painful Vibrations Sickened
-* Frightful Presence
-* Daze Amped
-* Befuddle
-* Animus Mine
-* Synesthesia
-* Paralyze
-* Sling Critical Specialization
-* Calm
-* Ashen Wind
-* Lay on Hands (Vs. Undead)
-* Bane Save
-* Trueshape
+* Glue Bomb
+* Rooting Rune
+* Shining Ammunition
+* Wolf Jaws
 
 </details>
 
 <details>
   <summary>Damage</summary>
 
-* Intimidating Strike
 * Bloodthirsty Rune
-* Dread Ampoule Critical Hit
-* Lay on Hands
-* Fearsome Rune
-* Dread Ampoule Hit
-* Frost Vial
-* Ghost Charge (Enfeebled)
 * Bottled Lightning
-* Necrotic Bomb
-* Ghost Charge (Enfeebled 2)
+* Boulder Seed
 * Crushing Rune
-* Seedpod
-* Disrupting Rune
 * Decrease Alchemical Crossbow
-* Boulder Seed (Critical Hit)
+* Disrupting Rune
+* Dread Ampoule Critical Hit
+* Dread Ampoule Hit
+* Fearsome Rune
+* Frost Vial
+* Ghost Charge
+* Intimidating Strike
+* Lay on Hands
+* Necrotic Bomb
 * Remove Champion's Resistance
+* Seedpod
 
 </details>
 
 <details>
-  <summary>Skill checks</summary>
+<summary>Skills</summary>
 
-* Knockdown
-* Push
-* Escape
-* Grab/Improved Grab/Grapple
-* Demoralize
-* Disarm
-* Feint
-* Subsist
-* Tumble Behind
-* Treat Disease
-* Goblin Song
+* Bon Mot
+* Catfolk Dance
 * Dirty Trick
-* Panache
-* Terrified Retreat
+* Disarm
+* Goblin Song
 * Grapple
-* Tamper
 * Known Weaknesses
 * Overdrive
-* Bon Mot
-* Disarm
-* Catfolk Dance
-* Trip
+* Panache
 * Predictable
-* Treat Wounds
-* Battle Medicine
+* Subsist
+* Tamper
+* Terrified Retreat
+* Treat Disease
+* Trip
+* Tumble Behind
+
+</details>
+
+<details>
+<summary>Spells</summary>
+
+* Aberrant Form
+* Accelerating Touch
+* Adapt Self
+* Adaptive Ablation
+* Aerial Form
+* Agile Feet
+* Albatross Curse
+* Allegro
+* Ancestral Form
+* Ancestral Memories
+* Angel Form
+* Angelic Halo
+* Angelic Wings
+* Animal Feature
+* Animal Form
+* Ant Haul
+* Anticipate Peril
+* Apex Companion
+* Arcane Countermeasure
+* Armor of Bones
+* Ash Form
+* Athletic Rush
+* Bane
+* Battlefield Persistence
+* Bind Undead
+* Bless
+* Blessing of Defiance
+* Blood Ward
+* Blur
+* Boost Eidolon
+* Bottle the Storm
+* Bullhorn
+* Canopy Crawler
+* Celestial Brand
+* Channeling Block
+* Chromatic Armor
+* Cinder Gaze
+* Claws of the Otter
+* Clawsong
+* Cloak of Light
+* Competitive Edge
+* Conductive Weapon
+* Cosmic Form
+* Countless Eyes
+* Courageous Anthem
+* Daemon Form
+* Dancing Shield
+* Darkened Sight
+* Darkvision
+* Death Ward
+* Deep Sight
+* Demon Form
+* Detect Magic
+* Devil Form
+* Devouring Dark Form
+* Diabolic Edict
+* Dinosaur Form
+* Dirge of Doom
+* Discern Secrets
+* Divine Infusion From Spell
+* Dragon Form
+* Eat Fire
+* Element Embodied
+* Elemental Absorption
+* Elemental Form
+* Elemental Gift
+* Elemental Motion
+* Elephant Form
+* Embrace the Pit
+* Endure
+* Enduring Might
+* Energy Absorption
+* Energy Aegis
+* Enlarge
+* Envenom Companion
+* Euphoric Renewal
+* Evolution Surge
+* Extract Poison
+* Face in the Crowd
+* False Vitality
+* Ferrous Form
+* Fey Form
+* Fiery Body
+* Fire Shield
+* Flame Barrier
+* Flame Dancer
+* Flame Wisp
+* Flashy Disappearance
+* Fleet Step
+* Flicker
+* Flurry of Claws
+* Fly
+* Forbidding Ward
+* Foresight
+* Fortify Summoning
+* Gecko Grip
+* Ghostly Shift
+* Ghostly Weapon
+* Glass Form
+* Glass Shield
+* Glimpse Weakness
+* Glutton's Jaws
+* Gravity Weapon
+* Gray Shadow
+* Guidance
+* Guided Introspection
+* Haste
+* Healer's Blessing
+* Heroism
+* Hidden Mind
+* Hidebound
+* Hymn of Healing
+* Illusory Disguise
+* Illusory Shroud
+* Infectious Enthusiasm
+* Infuse Vitality
+* Inner Upheaval
+* Inscrutable Mask
+* Insect Form
+* Inside Ropes (3rd level)
+* Instant Armor
+* Iron Gut
+* Juvenile Companion
+* Lashunta's Life Bubble
+* Levitate
+* Life Boost
+* Life Connection
+* Life Link
+* Life-Giving Form
+* Lifelink Surge
+* Light
+* Lucky Number
+* Magic Hide
+* Magic Stone
+* Magic's Vessel
+* Malignant Sustenance
+* Mimic Undead
+* Mirror Image
+* Monstrosity Form
+* Moon Frenzy
+* Mountain Resilience
+* Musical Accompaniment
+* Mystic Armor
+* Nature Incarnate
+* Necromancer's Generosity
+* Nudge Fate
+* Nudge the Odds
+* Nymph's Token
+* Oaken Resilience
+* Object Memory
+* One with the Land
+* Ooze Form
+* Organsight
+* Penumbral Disguise
+* Pest Form
+* Phase Familiar
+* Phoenix Ward
+* Physical Boost
+* Plant Form
+* Pocket Library
+* Practice Makes Perfect
+* Primal Summons
+* Prismatic Armor
+* Prismatic Shield
+* Protect Companion
+* Protection
+* Protective Ward
+* Protector's Sphere
+* Qi Form
+* Qi Rush
+* Rallying Anthem
+* Rapid Adaptation
+* Read the Air
+* Regenerate
+* Reinforce Eidolon
+* Repel Metal
+* Resist Energy
+* Return the Favor
+* Rousing Splash
+* Runic Body
+* Runic Weapon
+* Sacred Form
+* Safeguard Secret
+* Sand Form
+* See the Unseen
+* Serrate
+* Share Life
+* Shield
+* Shields of the Spirit
+* Shifting Form
+* Shillelagh
+* Shrink
+* Silence
+* Song of Strength
+* Soothe
+* Soothing Words
+* Speaking Sky
+* Spiral of Horrors
+* Spirit Sense
+* Stabilize
+* Stoke the Heart
+* Stormwind Flight
+* Summoner's Visage
+* Sure Strike
+* Swarm Form
+* Sweet Dream
+* Tailwind
+* Tailwind 8 hours
+* Take Root
+* Tempest Cloak
+* Tempest Form
+* Tempt Fate
+* Thermal Remedy
+* Thermal Stasis
+* Thicket of Knives
+* Thundering Dominance
+* Touch of the Moon
+* Touch of the Void
+* Translocate
+* Traveler's Transit
+* Tremorsense
+* Triple Time
+* Unblinking Flame Aura
+* Unblinking Flame Ignition
+* Unbreaking Wave Vapor
+* Unfettered Movement
+* Untamed Form
+* Untamed Shift
+* Untwisting Iron Augmentation
+* Untwisting Iron Pillar
+* Unusual Anatomy
+* Vapor Form
+* Vision of Weakness
+* Vital Beacon
+* Vital Luminance
+* Warp Step
+* Wash Your Luck
+* Weapon Surge
+* Wind Jump
+* Wooden Fists
+* Zealous Conviction
+
+</details>
+
+<details>
+  <summary>Saving Throw</summary>
+
+* Aberrant Whispers
+* Acknowledge Fan
+* Agonizing Cries Aura Immunity
+* Agonizing Despair
+* Albatross Curse
+* Alien Presence Aura Immunity
+* Allergen Aura Immunity
+* Alluring Scent Aura Immunity
+* Ancestral Touch
+* Animus Mine
+* Appetizing Aroma Aura Immunity
+* Aromatic Lure
+* Ash Cloud
+* Ashen Wind
+* Aura of Angry Crystals Immunity
+* Aura of Blinding Light Immunity
+* Aura of Charm Immunity
+* Aura of Doom Immunity
+* Aura of Forgetfulness Immunity
+* Aura of Peace Immunity
+* Aura of Protection Immunity
+* Aura of Sobs Immunity
+* Aura of Whispers Immunity
+* Baleful Glare Aura Immunity
+* Befuddle
+* Bestial Curse
+* Blasting Stone
+* Blight Aura Immunity
+* Blinding Aura Immunity
+* Blinding Halo Aura Immunity
+* Blindness
+* Blindpepper Bomb
+* Blindpepper Bomb Blinded
+* Blindpepper Bomb Dazzled
+* Blood Vendetta
+* Brawling Critical Specialization
+* Breath of Silt Aura Immunity
+* Breath of the Bog Aura Immunity
+* Brilliant
+* Bullying Bluster Aura Immunity
+* Calm
+* Calming Presence Aura Immunity
+* Chattering Teeth Aura Immunity
+* Commanding Presence Aura Immunity
+* Critical Debilitation
+* Curse of Boiling Blood
+* Curtain of Calm Aura Immunity
+* Cute But Deadly Aura Immunity
+* Daze
+* Daze Amped
+* Deafness
+* Deafness (Immunity)
+* Death Stench Aura Immunity
+* Deepest Fear Aura Immunity
+* Dehydrate
+* Desiccation Aura Immunity
+* Despair Aura Immunity
+* Destabilizing Field Aura Immunity
+* Disorienting Faces Aura Immunity
+* Divine Decree
+* Divine Wrath
+* Draining Presence Aura Immunity
+* Dread Flickering Aura Immunity
+* Ecstatic Hunger Aura Immunity
+* Evil Eye
+* False Authority Aura Immunity
+* Fascination of Flame Aura Immunity
+* Fear
+* Fear Fleeing
+* Fear the Sun
+* Firearm Critical Specialization
+* Flail Critical Specialization
+* Frightful Presence
+* Frightful Presence Aura Immunity
+* Frost Rune
+* Frostbite
+* Game Hunter Dedication
+* Game Hunter Dedication (Immunity)
+* Gentle Facade Aura Immunity
+* Gibbering Aura Immunity
+* Gory Finish
+* Great Despair Immunity
+* Greater Thundering Rune
+* Grieving Aura Immunity
+* Hallucinatory Scale Dust Aura Immunity
+* Hammer Critical Specialization
+* Heavy Aura Immunity
+* Ill Omen
+* Ill Omen Immunity
+* Jinx
+* Laughing Fit
+* Lay on Hands (Vs. Undead)
+* Light Aura Immunity
+* Loathsome Stench Aura Immunity
+* Luminous Lure Aura Immunity
+* Maddening Cacophony Aura Immunity
+* Magic-Warping Aura Immunity
+* Malevolent Mishaps Aura Immunity
+* Malodorous Smoke Aura Immunity
+* Masked Intentions Aura Immunity
+* Menacing Guardian Aura Immunity
+* Miasma Aura Immunity
+* Miasma of Pollution Aura Immunity
+* Mindfog Aura Immunity
+* Mocking Laughter Aura Immunity
+* Musk Aura Immunity
+* Necrotic Runoff Aura Immunity
+* Never Mind
+* Noxious Scent Aura Immunity
+* Odor of Rot Aura Immunity
+* Ominous Footsteps Aura Immunity
+* Pacifying Aura Immunity
+* Pained Muttering Aura Immunity
+* Painful Vibrations Deafened
+* Painful Vibrations Sickened
+* Paralyze
+* Peaceful Aura Immunity
+* Perfume Aura Immunity
+* Petrify
+* Phantom Pain
+* Powerful Stench Aura Immunity
+* Predatory Aura Immunity
+* Psychogenic Secretions Aura Immunity
+* Pungent Aura Immunity
+* Putrid Stench Aura Immunity
+* Ripping Gaze Aura Immunity
+* Rotting Stench Aura Immunity
+* Scarecrow's Leer Aura Immunity
+* Scintillating Aura Immunity
+* Scrutinizing Presence Aura Immunity
+* Shatterstone
+* Sibilant Whispers Aura Immunity
+* Skunk Bomb
+* Skunk Bomb Blinded
+* Sling Critical Specialization
+* Slow
+* Smoke Aura Immunity
+* Smoldering Haze Aura Immunity
+* Smoldering Stench Aura Immunity
+* Stench Immunity
+* Stinky Sweat Aura Immunity
+* Stunning Blows
+* Stupefy
+* Synesthesia
+* Terrifying Gaze Aura Immunity
+* Terrorspores Aura Immunity
+* The Desert
+* Thundering Rune
+* Tremor
+* Tympanic Heartbeat Aura Immunity
+* Unfathomable Infinity Aura Immunity
+* Unluck Aura Immunity
+* Unnerving Presence Aura Immunity
+* Unrest Aura Immunity
+* Utter Despair Aura Immunity
+* Water Pressure Aura Immunity
+* Weeping Aura Immunity
+* World-Shaking Throw
+
+</details>
+
+<details>
+  <summary>Equipment</summary>
+
+* Ablative Armor Plating
+* Antidote
+* Antiplague
+* Applereed Mutagen Greater
+* Applereed Mutagen Lesser
+* Applereed Mutagen Moderate
+* Apricot of Bestial Might
+* Assassin Vine Wine
+* Bestial Mutagen Greater
+* Bestial Mutagen Lesser
+* Bestial Mutagen Major
+* Bestial Mutagen Moderate
+* Blood Booster
+* Bloodhound Mask
+* Bomber's Eye
+* Bravo's Brew
+* Cheetah's Elixir
+* Choker Arm Mutagen Greater
+* Choker Arm Mutagen Lesser
+* Choker Arm Mutagen Major
+* Choker Arm Mutagen Moderate
+* Clandestine Cloak
+* Cloud Buns
+* Cognitive Mutagen Greater
+* Cognitive Mutagen Lesser
+* Cognitive Mutagen Major
+* Cognitive Mutagen Moderate
+* Cold Iron Blanch
+* Darkvision Elixir
+* Deadweight Mutagen Greater
+* Deadweight Mutagen Lesser
+* Deadweight Mutagen Major
+* Deadweight Mutagen Moderate
+* Dragon's Blood Pudding
+* Drakeheart Mutagen Greater
+* Drakeheart Mutagen Lesser
+* Drakeheart Mutagen Major
+* Drakeheart Mutagen Moderate
+* Eagle Eye Elixir
+* Elixir of Life
+* Elixir of Life (Minor)
+* Energy Mutagen Greater
+* Energy Mutagen Lesser
+* Energy Mutagen Major
+* Energy Mutagen Moderate
+* Eye of the Unseen
+* Feyfoul
+* Fire and Iceberg
+* Fury Cocktail
+* Hydra Mutagen
+* Ichthyosis Mutagen
+* Insight Coffee
+* Juggernaut Mutagen Greater
+* Juggernaut Mutagen Lesser
+* Juggernaut Mutagen Major
+* Juggernaut Mutagen Moderate
+* Mistform Elixir
+* Necrotic Cap
+* Numbing Tonic
+* Numbing Tonic (Minor)
+* Ommatophoric Mutagen
+* Pallesthetic Mutagen
+* Potency Crystal
+* Potion of Flying
+* Potion of Flying (Standard)
+* Potion of Sonic Resistance
+* Prey Mutagen
+* Quicksilver Mutagen Greater
+* Quicksilver Mutagen Lesser
+* Quicksilver Mutagen Major
+* Quicksilver Mutagen Moderate
+* Sanguine Mutagen
+* Sea Touch Elixir
+* Serene Mutagen Greater
+* Serene Mutagen Lesser
+* Serene Mutagen Major
+* Serene Mutagen Moderate
+* Shrinking Potion
+* Silver Crescent
+* Silver Salve
+* Silvertongue Mutagen Greater
+* Silvertongue Mutagen Lesser
+* Silvertongue Mutagen Major
+* Silvertongue Mutagen Moderate
+* Sixfingers Elixir
+* Skeptic's Elixir
+* Soothing Toddy
+* Soothing Tonic
+* Sorcerous Sweets Candy
+* Spiderfoot Brew
+* Stalk Goggles
+* Stone Body Mutagen Greater
+* Stone Body Mutagen Lesser
+* Stone Body Mutagen Moderate
+* Stone Fist Elixir
+* Theatrical Mutagen
+* Viperous Elixir
+* War Blood Mutagen Greater
+* War Blood Mutagen Lesser
+* War Blood Mutagen Major
+* War Blood Mutagen Moderate
 
 </details>
 
 <details>
   <summary>Other</summary>
 
-* Anoint Ally
-* Arcane Propulsion
-* Clue In
-* Drakeheart Mutagen Greater
-* Deity's Protection
-* Bully's Rage
-* Drakeheart Mutagen Lesser
-* Cat Nap
-* Tiller's Drive
-* Elemental Fervor
-* Alchemical Crossbow
-* Fortify Shield
-* Guardian's Embrace
-* Bestial Mutagen Lesser
-* Divine Infusion
-* Stone Body Mutagen Moderate
-* Spirit Empathy
-* Serene Mutagen Greater
-* Choker Arm Mutagen Greater
-* Harrower Dedication
-* Masterful Hunter
-* Elixir of Life
-* Avenge In Glory
-* Sorcerous Sweets Candy
-* Drakeheart Mutagen Moderate
-* Blood Frenzy
-* Dragon's Rage Wings
-* Energy Shot
-* Hydraulic Deflection
-* Cognitive Mutagen Moderate
-* Rage
-* Excommunication
-* Intimidating Strike
-* Vitality-Manipulating Stance
-* Cover Tracks
-* Forever Furious
-* Mutate Weapon
-* Peafowl Stance
-* Deadweight Mutagen Moderate
-* Channel Elements
-* Serene Mutagen Lesser
-* Consolidated Overlay Panopticon
-* Harrow the Fiend
-* Sea Glass Guardians
-* Ironblood Stance
-* Elementalist Dedication
-* Devise A Stratagem - Didactic Strike
-* Shattershields
-* Shooting Stars Stance
-* Calculate Threats
-* Smite
-* Multishot Stance
-* Quicksilver Mutagen Moderate
-* Cognitive Mutagen Lesser
-* Cognitive Mutagen Greater
-* Liberating Step
-* Rose's Tranquility
-* Choker Arm Mutagen Major
-* Ghost Wrangler
-* Security
-* Elemental Assault
-* Ricochet Stance
-* Antidote
-* Stone Body Mutagen Lesser
-* Entity's Resurgence
-* Blood Fury
-* Victorious Vigor
-* Dueling Parry
-* Silvertongue Mutagen Major
-* Deific Conduit
-* Artificer's Command
-* Blade Barrage
-* Point Blank Stance
-* Avoid Notice
-* Arcane Cascade
-* Blizzard Evasion
-* Reckless Abandon (Goblin)
-* Watchful Gaze
-* Energy Mutagen Greater
-* Drop Prone
-* Clan's Edge
-* Ghosts in the Storm
-* Gorilla Stance
-* Desert Wind
-* Impose Order (Psychic)
-* Rain of Embers Stance
-* Applereed Mutagen Greater
-* Eagle Eye Elixir
-* Cobra Stance
-* Cognitive Mutagen Major
-* Bloom Regeneration
-* Hardwood Armor
-* Applereed Mutagen Lesser
-* Soaring Flight
-* Bond In Light
-* Follow the Expert
-* Emblazon Armament
-* Bone Swarm
-* Crawl
-* Maiden's Mending
-* Apricot of Bestial Might
-* Radiant Circuitry
-* Stoney Deflection
-* Dragon Stance
-* Combat Grab
-* Poison Weapon
-* Wolf Stance
-* Volatile Rage
 * Absorb Memories
-* Life-Giving Magic
-* Quicksilver Mutagen Major
-* Paragon's Guard
-* Fresh Produce
-* Energy Mutagen Lesser
-* Harden Flesh
-* Chaotic Spell
-* Lunging Stance
-* Die Another Day
-* Tunnel Wall
-* Stone Body Mutagen Greater
-* Metal Carapace
-* Nanite Surge
-* Activate Defenses
-* Brutal Rally
-* Spark Fist
-* Hungry Goblin
-* Stumbling Stance
-* Defensive Recovery
-* Drakeheart Mutagen Major
-* Blood Magic
-* Pistol Twirl
-* Weapon Infusion
-* Vivacious Bravado
-* Rough Terrain Stance
-* Renewed Vigor
-* Ghost Strike
-* Desperate Wrath
-* Barbed Net
-* Disarming Stance
-* Ceremony of Protection
-* Ancestral Response
-* Defensive Instincts
-* Serene Mutagen Moderate
-* Battle Cry
-* Predictable
-* Extravagant Parry
-* Daily Obedience
-* Consult The Stars
-* Root Magic
-* Psychic Rapport
-* Cut from the Air
-* Marshal Dedication
-* Dualborn
-* Scout
-* Blessed Armament
-* Search
-* Six Pillars Stance
-* Unleash Psyche
-* Guided by the Stars
-* Indomitable Spirit
-* Applereed Mutagen Moderate
-* Kip Up
-* Heaven's Thunder
-* Metallic Skin
-* Monastic Archer Stance
-* Sky and Heaven Stance
-* Striking Retribution
-* Furnace Form
-* Replenishment of War
-* Bodyguard's Defense
-* Favorable Winds
-* Spin Tale
-* Antiplague
-* Bullet Dancer Stance
-* Divine Aegis
-* Mobile Shot Stance
-* Starlight Armor
-* Scout - Exploration
-* Silver Salve
-* Quicksilver Mutagen Greater
-* Blood Soak
-* Fade Into Daydreams
-* Deadweight Mutagen Greater
-* Deadweight Mutagen Lesser
-* Duelist's Challenge
-* Shed Tail
-* Wings Of Air
-* Juggernaut Mutagen Major
-* Bestial Mutagen Greater
-* Numbing Tonic
-* Masquerade of Seasons Stance
-* Grab
-* Fervor of Force
-* Juggernaut Mutagen Moderate
-* Spike Skin
-* Silvertongue Mutagen Greater
-* War Blood Mutagen Lesser
-* Destined Kill
-* Impassable Wall Stance
-* Tiger Stance
-* Jellyfish Stance
-* Ancestral Journey
-* Tidal Shield
-* Daydream Trance
-* Thermal Nimbus
-* Reflective Ripple Stance
-* Quicksilver Mutagen Lesser
-* Disrupting Strikes
-* War Blood Mutagen Moderate
-* Energy Mutagen Moderate
-* Eye of the Arclords
-* Saoc Astrology
-* Bone Spikes
-* Repair Module
-* Divine Strategy
-* Guardian's Deflection
-* Energize Wings
-* Track
-* Ghostbane Fulu
-* Energy Mutagen Major
-* Disruptive Stance
-* Aldori Parry
-* Investigate
-* Graceful Poise
-* War Blood Mutagen Major
-* Divine Wings
-* Battlemage's Apotheosis
-* Mountain Stronghold
-* Crane Stance
-* Hustle
-* Juvenile Flight
-* Towering Presence
-* Giant's Lunge
-* Whirling Blade Stance
-* Oracular Warning
-* Recall Under Pressure
-* Stoked Flame Stance
-* Psi Strikes
-* Prone When Critical Fails Acrobatic Skill
-* Crimson Shroud
-* Alchemical Strike
-* Bestial Mutagen Moderate
-* Silvertongue Mutagen Lesser
-* Selfish Shield
-* Retributive Strike
 * Accept Echo
-* Devise a Stratagem
-* Defend
-* Tangled Forest Stance
-* Prayer-Touched Weapon
-* Bestial Mutagen Major
-* Everstand Stance
-* Spiral Sworn
-* Sniping Duo Dedication
-* Choker Arm Mutagen Lesser
-* Prevailing Position
-* Raise a Tome
-* Juggernaut Mutagen Lesser
-* Sheathed in Light
-* Mistform Elixir
-* Call Upon the Brightness
-* Geologic Attunement
-* Mountain Stance
-* Silvertongue Mutagen Moderate
-* Fane's Fourberie
+* Activate Defenses
 * Adaptive Strike
-* Monster Warden
-* Buckler Dance
-* Envenom Fangs
-* Bully the Departed
-* Stormbreaker Fulu
-* Juggernaut Mutagen Greater
-* Overpowering Fervor
-* Dueling Dance
-* Twinned Defense
-* Giant's Stature
-* Lingering Fury
-* Cunning Fervor
-* Stone Body
-* Lichen's Tenacity
-* Catharsis
-* Fulminating Shot
-* Duelist's Challenge Target
-* Heroic Recovery
-* Whirlwind Stance
-* Assimilate Lava
-* Heraldic Statue
-* Deadweight Mutagen Major
-* Core Cannon
-* Bend Time
-* Tail Toxin
-* Propulsive Leap
-* Screaming Skull
-* War Blood Mutagen Greater
-* Conduct Energy
-* Channel The Godmind
-* Repeat a Spell
-* Follow the Expert (Exploration)
-* Stand
-* Ursine Avenger Form
-* Titanic Rage
-* Tenacious Stance
-* Powder Punch Stance
-* Armor in Earth
-* Bristle
 * Aid
-* Shadow Sight
-* Defensive Advance
-* Orchard's Endurance
-* Serene Mutagen Major
-* Precious Ammunition
-* Mighty Rage
-* Walking the Cardinal Paths
-* Choker Arm Mutagen Moderate
-* Guided Skill
+* Alchemical Crossbow
+* Alchemical Strike
+* Aldori Parry
 * Anadi Venom
-* Gathering Moss
+* Ancestral Journey
+* Ancestral Response
+* Anoint Ally
+* Arcane Cascade
+* Arcane Propulsion
+* Armor in Earth
+* Artificer's Command
+* Assimilate Lava
+* Aura of Command
+* Avenge In Glory
+* Avoid Notice
+* Barbed Net
+* Battle Cry
+* Battlemage's Apotheosis
+* Bend Time
+* Blade Barrage
+* Blessed Armament
+* Blizzard Evasion
+* Blood Frenzy
+* Blood Fury
+* Blood Magic
+* Blood Soak
+* Bloom Regeneration
+* Bodyguard's Defense
+* Bond In Light
+* Bone Spikes
+* Bone Swarm
+* Bristle
+* Brutal Rally
+* Buckler Dance
+* Bullet Dancer Stance
+* Bully the Departed
+* Bully's Rage
+* Calculate Threats
+* Call Upon the Brightness
+* Cat Nap
+* Catharsis
+* Ceremony of Protection
+* Channel Elements
+* Channel The Godmind
+* Chaotic Spell
+* Clan's Edge
+* Clue In
+* Cobra Stance
+* Cobra Stance (Cobra Envenom)
+* Combat Grab
+* Conduct Energy
+* Consolidated Overlay Panopticon
+* Consult The Stars
+* Core Cannon
+* Cover Tracks
+* Crane Stance
+* Crawl
+* Crimson Shroud
+* Cunning Fervor
+* Cut from the Air
+* Daily Obedience
+* Daydream Trance
+* Defend
+* Defensive Advance
+* Defensive Instincts
+* Defensive Recovery
+* Deific Conduit
+* Deity's Protection
+* Desert Wind
+* Desperate Wrath
+* Destined Kill
+* Devise A Stratagem - Didactic Strike
+* Devise a Stratagem
+* Die Another Day
+* Disarming Stance
+* Disrupting Strikes
+* Disruptive Stance
+* Divine Aegis
+* Divine Infusion
+* Divine Strategy
+* Divine Wings
+* Dragon Stance
+* Dragon's Rage Wings
+* Drop Prone
+* Dualborn
+* Dueling Dance (Fighter)
+* Dueling Dance (Swashbuckler)
+* Dueling Parry
+* Duelist's Challenge
+* Duelist's Challenge Target
 * Earth Impulse Junction
+* Elemental Assault
+* Elemental Fervor (Damage)
+* Elemental Fervor (Saves)
+* Elementalist Dedication
+* Emblazon Armament
+* Energize Wings
+* Energy Shot
+* Entity's Resurgence
+* Envenom Fangs
+* Everstand Stance
+* Excommunication
+* Extravagant Parry
+* Eye of the Arclords
+* Fade Into Daydreams
+* Fane's Fourberie
+* Favorable Winds
 * Fencer Exemplary Finisher
-* Furious Anatomy
-* Sorcerer Bloodlines
-* Hunt Prey
-* Master Strike
-* Self Effect
-* Toggle Gravity Weapon
-* Toggle First Attack
-* Hag Blood Magic
-* Known Weaknesses
-* Delete Shield Effect
-* Critical Specialization
-* Stunning Fist/Stunning Blows
-* Delete Effects After Damage/Roll
-* Delete Feint Effects
+* Fervor of Force
+* Follow the Expert
+* Forever Furious
+* Fortify Shield
+* Fresh Produce
+* Fulminating Shot
+* Furnace Form
+* Gathering Moss
+* Geologic Attunement
+* Ghost Strike
+* Ghost Wrangler
+* Ghostbane Fulu
+* Ghosts in the Storm
+* Giant's Lunge
+* Giant's Stature
+* Gorilla Stance
+* Grab
+* Graceful Poise
+* Guardian's Deflection
+* Guardian's Embrace
+* Guided Skill
+* Guided by the Stars
+* Harden Flesh
+* Hardwood Armor
+* Harrow the Fiend
+* Harrower Dedication
+* Heaven's Thunder
+* Heraldic Statue
+* Heroic Recovery
+* Hungry Goblin
+* Hustle
+* Hydraulic Deflection
+* Impassable Wall Stance
+* Impose Order (Psychic)
+* Indomitable Spirit
+* Intimidating Strike
+* Investigate
+* Ironblood Stance
+* Jellyfish Stance
+* Juvenile Flight
+* Kip Up
+* Liberating Step
+* Lichen's Tenacity
+* Life-Giving Magic
+* Lingering Fury
+* Lunging Stance
+* Maiden's Mending
+* Marshal Dedication
+* Masquerade of Seasons Stance
+* Masterful Hunter
+* Metal Carapace
+* Metallic Skin
+* Mighty Rage
+* Mobile Shot Stance
+* Monastic Archer Stance
+* Monster Warden
+* Mountain Stance
+* Mountain Stronghold
+* Multishot Stance
+* Mutate Weapon
+* Nanite Surge
+* Oracle curse
+* Oracular Warning
+* Orchard's Endurance
+* Overpowering Fervor
+* Paragon's Guard
+* Peafowl Stance
+* Pistol Twirl
+* Point Blank Stance
+* Poison Weapon
+* Powder Punch Stance
+* Prayer-Touched Weapon
+* Precious Ammunition
+* Predictable
+* Prevailing Position
+* Prone When Critical Fails Acrobatic Skill
+* Propulsive Leap
+* Psi Strikes
+* Psychic Rapport
+* Racon Form
+* Radiant Circuitry
+* Rage
+* Rain of Embers Stance
+* Raise a Tome
+* Recall Under Pressure
+* Reckless Abandon (Goblin)
+* Reflective Ripple Stance
+* Renewed Vigor
+* Repair Module
+* Repeat a Spell
+* Replenishment of War
+* Retributive Strike
+* Ricochet Stance
+* Root Magic
+* Rose's Tranquility
+* Rough Terrain Stance
+* Saoc Astrology
+* Scout
+* Scout - Exploration
+* Screaming Skull
+* Sea Glass Guardians
+* Search
+* Security
+* Selfish Shield
+* Shadow Sight
+* Shattershields
+* Sheathed in Light
+* Shed Tail
+* Shooting Stars Stance
+* Six Pillars Stance
+* Sky and Heaven Stance
+* Smite
+* Sniping Duo Dedication
+* Soaring Flight
+* Spark Fist
+* Spike Skin
+* Spin Tale
+* Spiral Sworn
+* Spirit Empathy
+* Stand
+* Starlight Armor
+* Stoked Flame Stance
+* Stone Body
+* Stoney Deflection
+* Stormbreaker Fulu
+* Striking Retribution
 * Stumbling Stance
-* Wardens Boon
-* Shared Prey
-* Caustic Belch
-* The Oscillating Wave
-* Shield Warden
-* Weapon Runes
-* Debilitating Strike
-* Martial Performance
-* Familiar actions
-* Sorcerous Sweets
-* Impose Order Psy
-* Channeling Block
-* Forcible Energy
-* Tamper
-* Roll Initiative actions/feats
-* Conjure Bullet
-* Pinpoint Poisoner
-* Extend Smite
-* Apparition Sense
-* Winter Sleet
-* Dash of Herbs
-* Game Hunter
-* Shields of the Spirit Damage
-* Doubling Rings
-* Red-Gold Mortality
-* Exploration Effects
-* Bag of Devouring
-* Bag of Weasels
-* Refocus
-* Blessing of Defiance
-
+* Tail Toxin
+* Tangled Forest Stance
+* Tenacious Stance
+* Thermal Nimbus
+* Tidal Shield
+* Tiger Stance
+* Tiller's Drive
+* Titanic Rage
+* Towering Presence
+* Track
+* Tunnel Wall
+* Twinned Defense
+* Unleash Psyche
+* Ursine Avenger Form
+* Victorious Vigor
+* Viper Rapier
+* Vitality-Manipulating Stance
+* Vivacious Bravado
+* Volatile Rage
+* Walking the Cardinal Paths
+* Watchful Gaze
+* Weapon Infusion
+* Whirling Blade Stance
+* Whirlwind Stance
+* Wings Of Air
+* Wolf Stance
 
 </details>
 
