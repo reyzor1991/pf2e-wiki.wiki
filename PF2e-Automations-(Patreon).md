@@ -31,7 +31,7 @@ Hooks.on('ready', function () {
 
 
 <details>
-  <summary>Attacks</summary>
+<summary>Attacks</summary>
 
 * Aqueous Blast
 * Braggart Exemplary Finisher
@@ -45,7 +45,7 @@ Hooks.on('ready', function () {
 </details>
 
 <details>
-  <summary>Damage</summary>
+<summary>Damage</summary>
 
 * Bloodthirsty Rune
 * Bottled Lightning
@@ -61,6 +61,7 @@ Hooks.on('ready', function () {
 * Intimidating Strike
 * Lay on Hands
 * Necrotic Bomb
+* Ooze Ammunition
 * Remove Champion's Resistance
 * Seedpod
 
@@ -336,7 +337,7 @@ Hooks.on('ready', function () {
 </details>
 
 <details>
-  <summary>Saving Throw</summary>
+<summary>Saving Throw</summary>
 
 * Aberrant Whispers
 * Acknowledge Fan
@@ -389,7 +390,6 @@ Hooks.on('ready', function () {
 * Daze
 * Daze Amped
 * Deafness
-* Deafness (Immunity)
 * Death Stench Aura Immunity
 * Deepest Fear Aura Immunity
 * Dehydrate
@@ -415,7 +415,6 @@ Hooks.on('ready', function () {
 * Frost Rune
 * Frostbite
 * Game Hunter Dedication
-* Game Hunter Dedication (Immunity)
 * Gentle Facade Aura Immunity
 * Gibbering Aura Immunity
 * Gory Finish
@@ -500,7 +499,21 @@ Hooks.on('ready', function () {
 </details>
 
 <details>
-  <summary>Equipment</summary>
+<summary>Equipment</summary>
+
+* Energy Robe of Electricity
+* Energy Robe of Fire
+* Force Shield
+* Ghost Lantern
+* Ghost Scarf
+* Tome of Restorative Cleansing
+* Viper Rapier
+* Wyrm Claw - Armor
+
+</details>
+
+<details>
+<summary>Consumable</summary>
 
 * Ablative Armor Plating
 * Antidote
@@ -536,6 +549,7 @@ Hooks.on('ready', function () {
 * Deadweight Mutagen Major
 * Deadweight Mutagen Moderate
 * Dragon's Blood Pudding
+* Dragonfly Potion
 * Drakeheart Mutagen Greater
 * Drakeheart Mutagen Lesser
 * Drakeheart Mutagen Major
@@ -543,14 +557,22 @@ Hooks.on('ready', function () {
 * Eagle Eye Elixir
 * Elixir of Life
 * Elixir of Life (Minor)
+* Elysian Dew
+* Energized Cartridge
+* Energizing Pill
 * Energy Mutagen Greater
 * Energy Mutagen Lesser
 * Energy Mutagen Major
 * Energy Mutagen Moderate
+* Escape Fulu
 * Eye of the Unseen
 * Feyfoul
 * Fire and Iceberg
 * Fury Cocktail
+* Galvanic Chew
+* Gecko Potion
+* Ghost Oil
+* Ghostbane Fulu
 * Hydra Mutagen
 * Ichthyosis Mutagen
 * Insight Coffee
@@ -558,6 +580,8 @@ Hooks.on('ready', function () {
 * Juggernaut Mutagen Lesser
 * Juggernaut Mutagen Major
 * Juggernaut Mutagen Moderate
+* Life-Boosting Oil
+* Malleable Mixture
 * Mistform Elixir
 * Necrotic Cap
 * Numbing Tonic
@@ -565,16 +589,26 @@ Hooks.on('ready', function () {
 * Ommatophoric Mutagen
 * Pallesthetic Mutagen
 * Potency Crystal
+* Potion of Acid Resistance
+* Potion of Cold Resistance
+* Potion of Electricity Resistance
+* Potion of Emergency Escape
+* Potion of Fire Resistance
 * Potion of Flying
 * Potion of Flying (Standard)
+* Potion of Minute Echoes
 * Potion of Sonic Resistance
+* Potion of Stable Form
+* Potion of Swimming
 * Prey Mutagen
 * Quicksilver Mutagen Greater
 * Quicksilver Mutagen Lesser
 * Quicksilver Mutagen Major
 * Quicksilver Mutagen Moderate
+* Red-Rib Gill Mask
 * Sanguine Mutagen
 * Sea Touch Elixir
+* Sense-Dulling Hood
 * Serene Mutagen Greater
 * Serene Mutagen Lesser
 * Serene Mutagen Major
@@ -597,7 +631,9 @@ Hooks.on('ready', function () {
 * Stone Body Mutagen Lesser
 * Stone Body Mutagen Moderate
 * Stone Fist Elixir
+* Stormbreaker Fulu
 * Theatrical Mutagen
+* Vermin Repellent Agent
 * Viperous Elixir
 * War Blood Mutagen Greater
 * War Blood Mutagen Lesser
@@ -607,7 +643,7 @@ Hooks.on('ready', function () {
 </details>
 
 <details>
-  <summary>Other</summary>
+<summary>Other</summary>
 
 * Absorb Memories
 * Accept Echo
@@ -699,8 +735,7 @@ Hooks.on('ready', function () {
 * Dragon's Rage Wings
 * Drop Prone
 * Dualborn
-* Dueling Dance (Fighter)
-* Dueling Dance (Swashbuckler)
+* Dueling Dance
 * Dueling Parry
 * Duelist's Challenge
 * Duelist's Challenge Target
@@ -733,7 +768,6 @@ Hooks.on('ready', function () {
 * Geologic Attunement
 * Ghost Strike
 * Ghost Wrangler
-* Ghostbane Fulu
 * Ghosts in the Storm
 * Giant's Lunge
 * Giant's Stature
@@ -801,7 +835,6 @@ Hooks.on('ready', function () {
 * Propulsive Leap
 * Psi Strikes
 * Psychic Rapport
-* Racon Form
 * Radiant Circuitry
 * Rage
 * Rain of Embers Stance
@@ -846,7 +879,6 @@ Hooks.on('ready', function () {
 * Stoked Flame Stance
 * Stone Body
 * Stoney Deflection
-* Stormbreaker Fulu
 * Striking Retribution
 * Stumbling Stance
 * Tail Toxin
@@ -864,7 +896,6 @@ Hooks.on('ready', function () {
 * Unleash Psyche
 * Ursine Avenger Form
 * Victorious Vigor
-* Viper Rapier
 * Vitality-Manipulating Stance
 * Vivacious Bravado
 * Volatile Rage
@@ -877,4 +908,3 @@ Hooks.on('ready', function () {
 * Wolf Stance
 
 </details>
-
