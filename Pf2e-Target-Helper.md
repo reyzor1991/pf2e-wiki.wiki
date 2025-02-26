@@ -36,7 +36,7 @@ GM have possibility add save details to Feat
 <img width="500" alt="Screenshot 2023-12-13 at 02 12 12" src="https://github.com/reyzor1991/pf2e-wiki/assets/6688366/02b29094-8b9e-4736-80f5-c67e484e8018">
 <img width="233" alt="Screenshot 2023-12-13 at 02 14 57" src="https://github.com/reyzor1991/pf2e-wiki/assets/6688366/84db791e-362f-44fe-b4fa-8e8935d9c71e">
 
-# NPC auto roll saving throws
+# Target auto roll saving throws. Sending request to PC if they present in roll
 
 
 https://github.com/reyzor1991/pf2e-wiki/assets/6688366/397c7048-1832-4d65-9cf6-34f9daa3c8fb
@@ -44,3 +44,5 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/397c7048-1832-4d65-9cf6-3
 
 https://github.com/reyzor1991/pf2e-wiki/assets/6688366/7ac931ae-96a3-458c-98ab-80b25af909eb
 
+# Suppress creating message when roll Saving throw
+ - not creating chat messages when roll saving throw
