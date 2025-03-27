@@ -22,10 +22,6 @@ When hero level ups, need to re-run macro to update hp bar
 
 
 Summoner take damage when eidolon get it
-
-https://github.com/reyzor1991/foundry-vtt-pf2e-action-support/assets/6688366/011d80eb-c6dd-4a01-b397-90bb8c55f2ca
-
-
 Eidolon take damage when summoner get it
 
 https://github.com/reyzor1991/foundry-vtt-pf2e-action-support/assets/6688366/ea3a59d3-53d6-4dfc-b4c1-8f681e0425fd
