@@ -5,7 +5,7 @@ new settings after V1 version:
 <img width="808" alt="Screenshot 2025-03-30 at 13 56 34" src="https://github.com/user-attachments/assets/99e77f34-cfd0-46df-9f73-289b7139ce5f" />
 
 
-
+Saving throw btns style
 
 
 
