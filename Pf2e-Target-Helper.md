@@ -5,11 +5,38 @@ new settings after V1 version:
 <img width="808" alt="Screenshot 2025-03-30 at 13 56 34" src="https://github.com/user-attachments/assets/99e77f34-cfd0-46df-9f73-289b7139ce5f" />
 
 
-Saving throw btns style
+## Saving throw btns style
+
+Standard btn style
+
+<img width="307" alt="Screenshot 2025-03-30 at 16 39 20" src="https://github.com/user-attachments/assets/3d01c822-a337-432f-996d-8a34641a83fb" />
+
+<img width="313" alt="Screenshot 2025-03-30 at 16 39 01" src="https://github.com/user-attachments/assets/e2bf794e-bf92-4a74-9338-6b6e0bc400b0" />
+
+
+Minimalistic style
+
+<img width="305" alt="Screenshot 2025-03-30 at 16 40 09" src="https://github.com/user-attachments/assets/bef60de6-1542-4475-818d-effe327458eb" />
+<img width="310" alt="Screenshot 2025-03-30 at 16 40 15" src="https://github.com/user-attachments/assets/fb59af51-8e51-423c-be05-4ddffa96d958" />
+
+
+Minimalistic style with outcome
+
+<img width="305" alt="Screenshot 2025-03-30 at 16 40 09" src="https://github.com/user-attachments/assets/20bbc3c7-8a99-4c89-84b6-df20a5068696" />
+<img width="315" alt="Screenshot 2025-03-30 at 16 41 11" src="https://github.com/user-attachments/assets/815fea79-1cf5-4b50-aa3a-15a1f56c02e0" />
 
 
 
 
+
+
+
+
+
+
+
+
+***
 
 
 
