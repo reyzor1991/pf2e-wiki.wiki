@@ -5,6 +5,15 @@ new settings after V1 version:
 <img width="808" alt="Screenshot 2025-03-30 at 13 56 34" src="https://github.com/user-attachments/assets/99e77f34-cfd0-46df-9f73-289b7139ce5f" />
 
 
+***
+Shift+click — update targets
+
+click — add targets
+
+Shift+db-click — delete target
+***
+
+
 ## Saving throw btns style
 
 Standard btn style
@@ -14,7 +23,7 @@ Standard btn style
 <img width="313" alt="Screenshot 2025-03-30 at 16 39 01" src="https://github.com/user-attachments/assets/e2bf794e-bf92-4a74-9338-6b6e0bc400b0" />
 
 
-Minimalistic style
+## Minimalistic style
 
 <img width="305" alt="Screenshot 2025-03-30 at 16 40 09" src="https://github.com/user-attachments/assets/bef60de6-1542-4475-818d-effe327458eb" />
 <img width="310" alt="Screenshot 2025-03-30 at 16 40 15" src="https://github.com/user-attachments/assets/fb59af51-8e51-423c-be05-4ddffa96d958" />
@@ -47,23 +56,29 @@ Small btns and name is above
 <img width="300" alt="image" src="https://github.com/user-attachments/assets/b7b21609-4f71-4008-9fad-aad35ebe6948" />
 
 
-Swap origin/target buttons
+## Swap origin/target buttons
 
 <img width="306" alt="Screenshot 2025-03-30 at 16 48 48" src="https://github.com/user-attachments/assets/2b0a6c5b-657a-4f13-9335-e121ea0f15e9" />
 <img width="302" alt="Screenshot 2025-03-30 at 16 48 55" src="https://github.com/user-attachments/assets/ee62231a-aceb-472c-921d-558b9698001e" />
 
 
 
+## Message about total damage for spells
+
+<img width="312" alt="image" src="https://github.com/user-attachments/assets/057e9fc9-1001-498e-bba8-b5195ec4fa2c" />
+
+## Notify PCs when not hidden Actor use Action
+
+<img width="306" alt="image" src="https://github.com/user-attachments/assets/8c3bee7e-4712-43cc-8314-c150ed098349" />
 
 
-
+## Suppress creating message when roll Saving throw
+ - not creating chat messages when roll saving throw
 
 
 
 
 ***
-
-
 
 
 
@@ -115,5 +130,3 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/397c7048-1832-4d65-9cf6-3
 
 https://github.com/reyzor1991/pf2e-wiki/assets/6688366/7ac931ae-96a3-458c-98ab-80b25af909eb
 
-# Suppress creating message when roll Saving throw
- - not creating chat messages when roll saving throw
