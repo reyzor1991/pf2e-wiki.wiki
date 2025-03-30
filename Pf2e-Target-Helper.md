@@ -27,9 +27,24 @@ Minimalistic style with outcome
 
 
 
+## Damage btns style
+
+Standard btn style
+
+<img width="309" alt="image" src="https://github.com/user-attachments/assets/8a8412b7-6d6a-48b4-aa32-1735d6a941cb" />
+
+Standard btns and name is above
+
+<img width="303" alt="image" src="https://github.com/user-attachments/assets/ae151727-e506-460b-831d-b7a63c941045" />
+
+Small btn style
+
+<img width="308" alt="image" src="https://github.com/user-attachments/assets/d33b5799-5e64-4bfb-b231-98543e216dec" />
 
 
+Small btns and name is above
 
+<img width="300" alt="image" src="https://github.com/user-attachments/assets/b7b21609-4f71-4008-9fad-aad35ebe6948" />
 
 
 
