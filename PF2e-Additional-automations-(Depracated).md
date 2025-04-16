@@ -1,3 +1,5 @@
+Module is Depracated. Need to use PF2e Automation Patreon V3
+
 # Basic Action Roll
 <img width="531" alt="image" src="https://github.com/reyzor1991/pf2e-wiki/assets/6688366/87693638-4763-44f2-a3c2-d8b8899a5019">
 
