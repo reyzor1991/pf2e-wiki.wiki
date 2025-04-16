@@ -1,3 +1,5 @@
+Module is Depracated. Need to use PF2e Automations Patreon V3
+
 # Module for automate action/feats/spells.
 
 Apply effect/condition automatically, when fail saving throw/crit specialization/cast spell.
