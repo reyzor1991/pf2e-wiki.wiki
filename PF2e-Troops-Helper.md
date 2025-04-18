@@ -12,8 +12,13 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/34de0215-c41d-40de-b77f-5
 https://github.com/reyzor1991/pf2e-wiki/assets/6688366/17acf022-1b5b-403d-895c-39a04b92d515
 
 First step is select type of troop
+
 Size changing - changing size of token => gargantuan-huge-large
+
 Multi tokens - change count of tokens => 16-12-8
+
+NPC Core - Create 4 large tokens, change count of tokens => 4-3-2.
+
 <img width="459" alt="image" src="https://github.com/user-attachments/assets/b8354458-7891-468e-930c-5fe94cc600fc" />
 
 
