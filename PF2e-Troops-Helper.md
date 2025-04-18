@@ -1,5 +1,7 @@
 Module handle logic about Create troop/Form up/and handle hp of troop
 
+For each troop need separated Actor, because troop is a linked actor
+
 
 # Create Troop
 
