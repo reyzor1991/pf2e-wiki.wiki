@@ -41,12 +41,6 @@ GM/PC views. PC see only resources with checkbox “Show Camps and Commodities t
 <img width="433" alt="Screenshot 2024-09-06 at 23 13 19" src="https://github.com/user-attachments/assets/e0f35b2d-301c-4186-93e9-6f9be63a7e63">
 
 
-# v13
-
-if you have issue with module need to update manually lib - Color Settings
-
-<img width="1171" alt="444480031-73002edd-3178-494f-8262-d98708b055ab" src="https://github.com/user-attachments/assets/42515d61-9ec9-4e8a-bff0-0c6542942674" />
-
 
 # Download link
 
