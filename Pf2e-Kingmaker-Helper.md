@@ -1,4 +1,4 @@
-Small helper for adventure module
+Small helper for official adventure module
 
 
 
