@@ -50,6 +50,17 @@ Open Game Settings -> PF2e Automations Patreon V3 -> Manage Rule Settings
 
 <img width="705" height="441" alt="image" src="https://github.com/user-attachments/assets/e4d54e6f-5e8d-4b08-8589-ed8445e34d5f" />
 
+Click Create Rule
+
+<img width="509" height="391" alt="image" src="https://github.com/user-attachments/assets/a6dad80b-9c1f-40d7-8554-be9984c5d0e3" />
+
+Fill fields
+
+Group - one of value : action,feat,spell,equipment,npc,other.   Unknown group name will be moved to Other tab
+Name - name of Rule for fast search
+Labels - any traits that related to this rule - for fast search (Not implemented)
+Source - link to item from compendium, to know related item for this rule
 
 
+After it need to Add base/complex rule
 
