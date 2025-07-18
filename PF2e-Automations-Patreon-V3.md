@@ -62,7 +62,9 @@ Fill fields
 * Source - link to item from compendium, to know related item for this rule
 
 
-After it need to Add base/complex rule
+After it need to Add base/complex rule and save rule
+Then need to active rule and reload game
+
 
 BASE RULE
 
