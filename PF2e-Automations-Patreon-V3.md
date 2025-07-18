@@ -56,10 +56,10 @@ Click Create Rule
 
 Fill fields
 
-Group - one of value : action,feat,spell,equipment,npc,other.   Unknown group name will be moved to Other tab
-Name - name of Rule for fast search
-Labels - any traits that related to this rule - for fast search (Not implemented)
-Source - link to item from compendium, to know related item for this rule
+* Group - one of value : action,feat,spell,equipment,npc,other.   Unknown group name will be moved to Other tab
+* Name - name of Rule for fast search
+* Labels - any traits that related to this rule - for fast search (Not implemented)
+* Source - link to item from compendium, to know related item for this rule
 
 
 After it need to Add base/complex rule
