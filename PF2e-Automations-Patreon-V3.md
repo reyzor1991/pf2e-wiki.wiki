@@ -108,7 +108,9 @@ Example
 
 
 Example
+
 <img width="732" height="452" alt="image" src="https://github.com/user-attachments/assets/771f9c64-9f2f-4255-b9f7-feedb3b4403b" />
+
 
 
 CONPLEX RULE
