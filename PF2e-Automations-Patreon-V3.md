@@ -41,3 +41,15 @@ Settings of module
 # Additional settings menu
 
 <img width="552" alt="image" src="https://github.com/user-attachments/assets/fccc6ef6-d405-4d29-bd4b-25a6a1200e6e" />
+
+
+
+# Create own rules
+
+Open Game Settings -> PF2e Automations Patreon V3 -> Manage Rule Settings
+
+<img width="705" height="441" alt="image" src="https://github.com/user-attachments/assets/e4d54e6f-5e8d-4b08-8589-ed8445e34d5f" />
+
+
+
+
