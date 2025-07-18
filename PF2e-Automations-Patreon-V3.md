@@ -64,3 +64,52 @@ Fill fields
 
 After it need to Add base/complex rule
 
+BASE RULE
+
+* Range - value of radius for specific type of target (for now only Ally within range)
+* Target - specific logic of rule
+* Trigger type - type of message for this rule
+
+* * attack-roll
+* * impulse-attack-roll
+* * damage-roll
+* * damage-taken
+* * healing-taken
+* * skill-check
+* * perception-check
+* * use
+* * postInfo
+* * create-item
+* * delete-item
+* * pre-delete-item
+* * pre-update-item
+* * start-turn
+* * end-turn
+* * spell-cast
+* * saving-throw
+* * self-effect
+
+* Value - link to item / or name of condition
+* * frightened
+* * stunned 2
+* * Compendium.pf2e.feat-effects.Item.1dxD3xsTzak6GNj5
+
+* Predicate - list of restrictions for filtering messages
+
+Example 
+```
+[{
+    "or": [
+        "outcome:failure",
+        "outcome:criticalFailure"
+    ]
+}]
+```
+
+
+Example
+<img width="732" height="452" alt="image" src="https://github.com/user-attachments/assets/771f9c64-9f2f-4255-b9f7-feedb3b4403b" />
+
+
+CONPLEX RULE
+would be later
