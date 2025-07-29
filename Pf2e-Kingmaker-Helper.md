@@ -41,6 +41,17 @@ GM/PC views. PC see only resources with checkbox “Show Camps and Commodities t
 <img width="433" alt="Screenshot 2024-09-06 at 23 13 19" src="https://github.com/user-attachments/assets/e0f35b2d-301c-4186-93e9-6f9be63a7e63">
 
 
+# Settlement Hex Colour
+It works with only with [PF2e - Kingdom Building, Camping & Weather](https://foundryvtt.com/packages/pf2e-kingmaker-tools)
+
+Need to set hexId to settlements
+
+or set hexKey to scene
+
+```scene.setFlag("pf2e-kingmaker-helper", 'hexKey', 1020)```
+
+
+
 
 # Download link
 
