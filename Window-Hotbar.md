@@ -1,0 +1,1 @@
+Module to create own clusters of hotbars
