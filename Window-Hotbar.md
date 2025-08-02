@@ -1,6 +1,6 @@
 Module to create own clusters of hotbars
 
-* Possibility to add mactors to cluster
+* Possibility to add macros to cluster
 * Saving position of cluster
 * Renaming clusters
 * Moving macros between cluster
