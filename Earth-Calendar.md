@@ -10,4 +10,4 @@ Add small calendar
 - - minutes
 - - hours
 - - days
-- - monthes
+- - months
