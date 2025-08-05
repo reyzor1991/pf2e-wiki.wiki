@@ -5,7 +5,7 @@ Add small calendar
 - set us/eu time format
 - set time zone
 - set epoch time
-- add/substact
+- add/minus
 - - seconds
 - - minutes
 - - hours
