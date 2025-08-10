@@ -11,3 +11,7 @@ Add small calendar
 - - hours
 - - days
 - - months
+
+Settings
+
+<img width="777" height="260" alt="image" src="https://github.com/user-attachments/assets/3b426d80-f068-417f-8697-0f7f812f66a6" />
