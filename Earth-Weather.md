@@ -2,12 +2,12 @@ Module use epoch time. It refers to the number of seconds that have elapsed sinc
 
 
 ### Scene config
+<img width="384" height="242" alt="scene_config" src="https://github.com/user-attachments/assets/662018cb-69d3-49cb-ba3b-7d82b598d02c" />
 
-<img width="338" height="211" alt="config" src="https://github.com/user-attachments/assets/9bbafaea-3e51-4abc-a1fa-eaa1037fdeed" />
 
 ### Search location for current scene
+<img width="338" height="211" alt="config" src="https://github.com/user-attachments/assets/9bbafaea-3e51-4abc-a1fa-eaa1037fdeed" />
 
-<img width="384" height="242" alt="scene_config" src="https://github.com/user-attachments/assets/662018cb-69d3-49cb-ba3b-7d82b598d02c" />
 
 ### Info block about weather
 
