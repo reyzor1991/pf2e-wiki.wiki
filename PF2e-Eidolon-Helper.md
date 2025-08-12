@@ -18,9 +18,6 @@ If you get error check slug of Summoner class (Actor should be Summoner)
 
 After it, macro create linked hp bar 
 
-When hero level ups, need to re-run macro to update hp bar
-
-
 Summoner take damage when eidolon get it
 Eidolon take damage when summoner get it
 
