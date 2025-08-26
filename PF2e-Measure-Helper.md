@@ -41,3 +41,12 @@ Detect magic (notes)
 
 
 <img width="265" alt="Screenshot 2024-01-24 at 19 40 02" src="https://github.com/reyzor1991/pf2e-wiki/assets/6688366/e02a30f0-bed1-4ce1-9685-4344d10554dc">
+
+
+# Difficult terrain
+
+
+
+https://github.com/user-attachments/assets/8076d1d6-ffe2-48a6-90ba-3742dd4c4462
+
+
