@@ -35,4 +35,9 @@ https://github.com/reyzor1991/pf2e-wiki/assets/6688366/0f82534e-1cfa-4364-8f5e-c
 
 <img width="492" alt="image" src="https://github.com/user-attachments/assets/c38b3b8d-38bd-4830-a617-76680d4e6807">
 
+# Difficult Terrain 
+
+
+
+https://github.com/user-attachments/assets/c6116da7-ecf7-4979-a990-07c340abc427
 
