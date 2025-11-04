@@ -123,8 +123,6 @@ would be later
 
 <details>
 <summary>List of ruls that implemented in patreon version</summary>
-
-
 * Acknowledge Fan
 * Arcane Propulsion
 * Assisting Shot
@@ -254,6 +252,7 @@ would be later
 * Sky and Heaven Stance
 * Sniping Duo Dedication
 * Soothing Vials
+* Soul Vessel Mount
 * Spark Fist
 * Spasm of the Berserker
 * Stoked Flame Stance
@@ -438,6 +437,7 @@ would be later
 * One with the Land
 * Organsight
 * Outcast's Curse
+* Parch
 * Penumbral Disguise
 * Pest Form
 * Phase Familiar
